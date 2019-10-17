@@ -11,7 +11,7 @@
     * [Parts to Machine (or buy)](https://github.com/machineagency/jubilee/wiki/Parts-to-Machine-(or-buy))
 ### Instructions
 * [Assembly Tools](https://github.com/machineagency/jubilee/wiki/Assembly-Tools)
-* [Assembly Instructions]
+* [Assembly Instructions](https://github.com/machineagency/jubilee/wiki/Assembly-Instructions)
 * [Wiring]
     * [with a Duet 2]
     * [with a Duet 3]
