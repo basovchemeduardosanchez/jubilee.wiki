@@ -1,5 +1,5 @@
 ## Safety Equipment
-Wear protective Eyewear while working with hand tools, especially while soldering, cutting springs, and using the arbor press
+Wear protective eyewear while working with hand tools, especially while soldering, cutting springs, and using the arbor press
 
 ## Tools
 The following tools/extra-materials are required for assembling Jubilee:
