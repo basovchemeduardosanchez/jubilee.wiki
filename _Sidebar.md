@@ -4,7 +4,7 @@
 
 ## Building Jubilee
 * [Specifying your Build Options]
-* [Getting Parts]
+* [Getting Parts](https://github.com/machineagency/jubilee/wiki/Getting-Parts)
     * [Parts to Buy](https://github.com/machineagency/jubilee/wiki/Parts-to-Buy)
     * [Parts to 3D Print](https://github.com/machineagency/jubilee/wiki/Parts-to-3D-Print)
     * [Parts to Laser-Cut]
