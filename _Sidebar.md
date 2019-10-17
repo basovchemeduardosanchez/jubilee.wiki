@@ -19,7 +19,7 @@
     * [with a Duet 3]
 * [Grounding]
 * [Firmware Configuration]
-* [Connecting to Jubilee]
+* [Connecting to Jubilee](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee)
 * [Slicers]
 * [Dialing in Parking Post Locations]
 * [Heater Tuning]
