@@ -1,0 +1,3 @@
+First try to establish that this issue is related to the design, not your specific hardware. If you're having trouble with your specific hardware or if you're unsure if this issue is specific to your machine, feel free to chime in on our [Discord](https://discord.gg/XkphRqb) channel to get advice from fellow community members.
+
+Once you've established that the issue is design-related, file a [Github issue](https://github.com/machineagency/jubilee/issues). Please describe the problem as best you can, and tag your issue with [labels](https://github.com/machineagency/jubilee/issues/labels) if applicable.
