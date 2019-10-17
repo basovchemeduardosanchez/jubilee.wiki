@@ -20,7 +20,8 @@
 * [Slicers]
 
 ## Maintenance
-* [Tool Plates]
+* [Tool Plate Disc Replacement]
+* [Twist Lock Disc Replacement]
 * [Avoiding Loose Screws]
 
 ## Extending Jubilee
