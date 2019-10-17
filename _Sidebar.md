@@ -1,3 +1,39 @@
-* This is a test
-* This is also a test
-    * This a deeper test.
+## Getting Started
+* [Home]
+* [Project Goals]
+
+## Building Jubilee
+* [Specifying your Build Options]
+* [Getting Parts]
+    * [Parts to Buy]
+    * [Parts to 3D Print]
+    * [Parts to Laser-Cut]
+    * [Parts to Machine (or buy)]
+### Instructions
+* [Assembly Tools]
+* [Assembly Instructions]
+* [Wiring]
+    * [with a Duet 2]
+    * [with a Duet 3]
+* [Firmware Configuration]
+* [Slicers]
+
+## Extending Jubilee
+* [Guidelines for Extension]
+### Jubilee-Compatible Bed Plates
+* [Magnetic Bed]
+### Extruder Tools
+* [Bondtech Direct-Drive Extruder]
+* [E3D Hermes]
+### Plotting Tools
+* [Passive Pen Tool]
+
+### Contributing
+* [Finding Issues]
+* [Adding a Shopping List]
+* [Adding a Tool]
+* [Adding a Bed Plate]
+* [Pushing Changes to the Hardware Design]
+
+[Acknowledgments]
+
