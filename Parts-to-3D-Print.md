@@ -37,5 +37,12 @@ Other materials, such as PETG, may also work. We welcome feedback on various mat
 * 3x [z_thrust_bearing_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/z_thrust_bearing_spacer.STL)
 
 ## Toolchanger Parts and Quantities
+* 1x [carriage_back_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_back_plate.STL)
+* 1x [carriage_center_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_center_plate.STL)
+* 1x [carriage_coupler_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_coupler_plate.STL)
+* 1x [carriage_pulley.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_pulley.STL)
 
 ## Fixture Parts and Quantities
+* 1x [coupling_plate_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/coupling_plate_pin_insertion_fixture.STL)
+* 1x [z_lift_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/z_lift_pin_insertion_fixture.STL)
+* 1x [z_lift_spring_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/z_lift_spring_pin_insertion_fixture.STL)
