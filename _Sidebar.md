@@ -10,7 +10,7 @@
     * [Parts to Laser-Cut]
     * [Parts to Machine (or buy)](https://github.com/machineagency/jubilee/wiki/Parts-to-Machine-(or-buy))
 ### Instructions
-* [Assembly Tools]
+* [Assembly Tools](https://github.com/machineagency/jubilee/wiki/Assembly-Tools)
 * [Assembly Instructions]
 * [Wiring]
     * [with a Duet 2]
