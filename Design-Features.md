@@ -1,0 +1,27 @@
+## Mechanical Motion System Design
+* 300x300x190mm build space. Designed such that the Z-axis can be adjusted to your liking.
+* Core-XY layout for high-speed printing. Rapids of 20000 mm/min and higher with tuning.
+* [Flush-Form CoreXY Belt Pattern](http://wiki.doublejumpelectric.com/index.php?title=Flush-Form_CoreXY_Design). Upper and lower belts are laid out directly on top of each other, and belts only travel perpendicular to the frame. Belt-tensioning is done conveniently with two set-screws that adjust the motor locations along slots.
+* Designed with [Exact-Constraint machine-design principles](https://hackaday.com/2019/09/11/books-you-should-read-exact-constraint-machine-design-using-kinematic-principles/)
+* Kinematically coupled bed plate
+* autotramming with 3-point bed-leveling (courtesy of the Duet)
+* *Fabricatable.* Almost all fabricated parts are 3D printable. Printed parts are intentionally kept simple and minimize the use of support material. (Exceptions: the bed plate, crossbar, and toolchanger lock must be machined. See notes in the BOM for getting these parts made for cheap.)
+* Metric fasteners everywhere.
+* Documented with a comprehensive BOM and set of assembly instructions.
+
+
+## Tool-Changing
+* Automatic Toolchanging System compatible with E3D tool plates
+* Sensored, torque-based locking system will lock down tool plates with a constant locking torque.
+
+## 3D Printing
+* Stellar print quality with direct-drive extruders. Jubilee can compete with systems at the $5K price range.
+
+## Extensibility
+* User Extensible! Jubilee can accommodate custom tools and custom bed plates for specialized 3D-printing and uses beyond 3D printing. (See the Extending section)
+
+## Testing
+* Cycle-tested. Jubilee has performed thousands of toolchanges flawlessly.
+
+## Legal
+* Completely Open-Source with a CC-BY license. Make use of the Jubilee design in ways that suit you. (STLs, STEPs, and original Solidworks assemblies are included.)
