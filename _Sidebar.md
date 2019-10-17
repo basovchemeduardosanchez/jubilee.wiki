@@ -29,7 +29,7 @@
 * [Passive Pen Tool]
 
 ### Contributing
-* [Finding Issues]
+* [FlaggingIssues](https://github.com/machineagency/jubilee/wiki/Issues)
 * [Adding a Shopping List]
 * [Adding a Tool]
 * [Adding a Bed Plate]
