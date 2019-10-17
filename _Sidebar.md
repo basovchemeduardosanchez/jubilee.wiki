@@ -17,6 +17,7 @@
 * [Wiring]
     * [with a Duet 2]
     * [with a Duet 3]
+* [Grounding]
 * [Firmware Configuration]
 * [Slicers]
 * [Dialing in Parking Post Locations]
