@@ -5,8 +5,12 @@ All laser cut parts are now offered as kits from SeeMeCNC
 * [Acrylic Ethernet-Side Side Panel](https://www.seemecnc.com/products/jubilee-ethernet-side-panel?_pos=3&_sid=7b3936e60&_ss=r)
 * [Acrylic 120v Plug Side Panel](https://www.seemecnc.com/products/jubilee-120v-side-panel?_pos=1&_sid=7b3936e60&_ss=r)
 
-## Notes on File Types
 
+## Laser Cutter Hardware
+### Cutting Delrin
+You will need at least a 60W CO2 laser cutter to cut through 1/8th in. Delrin in a single pass. For lower power lasers, multiple passes are needed.
+
+### Notes on File Types
 Two types of file versions are available:
 * [offset](https://github.com/machineagency/jubilee/tree/master/fabrication_exports/laser_cut_parts/offset)
 * [original](https://github.com/machineagency/jubilee/tree/master/fabrication_exports/laser_cut_parts/original)
