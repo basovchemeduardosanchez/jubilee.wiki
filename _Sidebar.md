@@ -42,7 +42,7 @@
 
 ### Contributing
 * [Flagging Issues](https://github.com/machineagency/jubilee/wiki/Issues)
-* [Adding to the Wiki]
+* [Adding to the Wiki](https://github.com/machineagency/jubilee/wiki/Adding-to-the-Wiki)
 * [Adding a Shopping List]
 * [Adding a Tool]
 * [Adding a Bed Plate]
