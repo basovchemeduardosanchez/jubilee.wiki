@@ -1,3 +1,10 @@
+## Kits
+All laser cut parts are now offered as kits from SeeMeCNC
+* [Delrin Piece Kit](https://www.seemecnc.com/products/jubilee-laser-cut-delrin-piece-kit?_pos=5&_sid=7b3936e60&_ss=r)
+* [Acrylic Back Panel](https://www.seemecnc.com/products/jubilee-back-side-panel?_pos=2&_sid=7b3936e60&_ss=r)
+* [Acrylic Ethernet-Side Side Panel](https://www.seemecnc.com/products/jubilee-ethernet-side-panel?_pos=3&_sid=7b3936e60&_ss=r)
+* [Acrylic 120v Plug Side Panel](https://www.seemecnc.com/products/jubilee-120v-side-panel?_pos=1&_sid=7b3936e60&_ss=r)
+
 ## Notes on File Types
 
 Two types of file versions are available:
@@ -9,6 +16,24 @@ Most laser cutters will directly trace the lines and arcs present in a DXF file.
 For the few laser cutters that perform kerf compensation, use the original files.
 
 If you are unsure, using the offset files is probably your best bet.
+
+## Delrin Laser-Cut Parts and Quantities
+### 1/16th in. Delrin
+* 2x Cinch Plate
+* 2x Back Pulley Reinforcement Plate
+* 2x Crossbar Pulley Reinforcement Plate
+* 2x Motor Pulley Reinforcement Plate
+
+### 3/32nd in. Delrin
+* 1x Spring Slide Face 
+### 1/8th in. Delrin
+* 2x Compression Flexure *per tool*
+
+## Acrylic Laser-Cut Parts and Quantities
+### 1/8in (~3mm) Acrylic
+* 1x electronics panel
+* 1x Ethernet-Side Side Panel
+* 1x 120v Plug Side Panel
 
 ## Sourcing Sheet Stock
 Delrin can be purchased in various widths from OnlineMetals.com and Eplastics.com
