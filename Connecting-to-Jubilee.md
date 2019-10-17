@@ -1,7 +1,14 @@
-Configuration and Bringup tools for a Jubilee Printer
+This page assumes you are connecting to Jubilee via an Ethernet connection, and it will guide you to setting up a machine with a fixed ip address.
 
-
-# Network Setup
+## Prerequisites
+In Jubilee's *config.g* file, you must first set a fixed IP address.
+```
+; Networking
+M552 P192.168.1.2 S1                    ; Use Ethernet with a static IP
+M554 192.168.1.3                        ; Gateway
+M553 P255.255.255.0                     ; Netmask
+M586 P2 S1                              ; Enable Telnet
+```
 
 ## on Windows:
 If you have a usb-to-ethernet dongle, plug it in now.
