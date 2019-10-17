@@ -20,6 +20,7 @@
 * [Slicers]
 
 ## Maintenance
+* [General Maintenance]
 * [Tool Plate Disc Replacement]
 * [Twist Lock Pin Replacement]
 * [Avoiding Loose Screws]
