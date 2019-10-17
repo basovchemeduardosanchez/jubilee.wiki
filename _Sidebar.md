@@ -10,6 +10,7 @@
     * [Parts to 3D Print](https://github.com/machineagency/jubilee/wiki/Parts-to-3D-Print)
     * [Parts to Laser-Cut](https://github.com/machineagency/jubilee/wiki/Parts-to-Laser-Cut)
     * [Parts to Machine (or buy)](https://github.com/machineagency/jubilee/wiki/Parts-to-Machine-(or-buy))
+
 ### Instructions
 * [Assembly Tools](https://github.com/machineagency/jubilee/wiki/Assembly-Tools)
 * [Assembly Instructions](https://github.com/machineagency/jubilee/wiki/Assembly-Instructions)
@@ -18,6 +19,8 @@
     * [with a Duet 3]
 * [Firmware Configuration]
 * [Slicers]
+* [Dialing in Parking Post Locations]
+* [Heater Tuning]
 
 ## Maintenance
 * [General Maintenance](https://github.com/machineagency/jubilee/wiki/General-Maintenance)
