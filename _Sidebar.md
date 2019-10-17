@@ -1,5 +1,5 @@
 ## Getting Started
-* [Home]
+* [Home](https://github.com/machineagency/jubilee/wiki)
 * [Project Goals](https://github.com/machineagency/jubilee/wiki/Project-Goals)
 
 ## Building Jubilee
