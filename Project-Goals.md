@@ -1,1 +1,26 @@
-test
+The Jubilee project is intended to deliver a highly reliable toolchanging motion system to anyone who puts in the effort to build one. In the last decade, a community effort has made 3D printers cheaper, more reliable, and capable of printing higher fidelity parts. Along the way, though, we've seen a host of people adapt and hack their printers for non-printing applications. With toolchanging machines on the horizon, Jubilee is a community invitation to reimagine our printers as general-purpose interfaces for motion.
+
+Jubilee isn't just a 3D printer with many heads; it's a piece of infrastructure. For the 3D printer enthusiast, it is a rock-solid monochrome and multicolor 3D printer. For the budding machine designer, it's a reference design using classic machine-design principles. For the scientist, artist, and everyone else, Jubilee is your application platform; it can be extended to accommodate a range of custom applications.
+
+## A Common Tool Library
+Jubilee's toolchanger is designed to be compatible with E3D's tool plates with the intent of establishing a library of interchangeable tools across a range of printers. This goal maximizes the utility of community-driven efforts to create new heads as the target hardware is broad, not specific.
+
+# Design Objectives
+Jubilee is designed following a number of design objectives which we list here.
+## Fabricatability
+Jubilee is designed according to a design principle that we like to call *fabricatability.* That is:
+* the design should be reproducible in single quantities without relying on high volume purchases
+* the constituent components should be broadly accessible to an international audience
+* the design should present all necessary trade-specific knowledge up-front via documentation
+* the design should be reproducible with commonly available unspecialized fabrication equipment
+
+Think of it as a specific flavor of *design-for-manufacturing* where the manufacturer is a single person, someone who may not have access to milling and turning machines or the knowledge of how to use them. This person also shouldn't have the hand-eye expertise of a craftsperson to assemble parts.
+
+Nothing is perfect, though! And Jubilee has a few minor exceptions to the guidelines above.
+
+## Other Objectives
+Apart from fabricatability, here's a few other principles that we adhered to:
+* 3D printed parts should minimize the use of support material
+* 3D printed parts should avoid features requiring support material where dimensional accuracy is also required
+* 3D printed parts should be simple enough to print correctly on a broad range of affordable (under $1000) printers.
+* the hardware design should be reproducible to the same level of fidelity by both novice and expert without relying on knowledge outside the documentation. External references are OK, however.
