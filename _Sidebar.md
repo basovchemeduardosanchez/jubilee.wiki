@@ -42,10 +42,12 @@
 
 ### Contributing
 * [Flagging Issues](https://github.com/machineagency/jubilee/wiki/Issues)
+* [Adding to the Wiki]
 * [Adding a Shopping List]
 * [Adding a Tool]
 * [Adding a Bed Plate]
 * [Pushing Changes to the Hardware Design]
+
 
 [Acknowledgments]
 
