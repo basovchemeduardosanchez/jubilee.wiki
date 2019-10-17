@@ -20,7 +20,7 @@
 
 ## Extending Jubilee
 * [Guidelines for Extension]
-### Jubilee-Compatible Bed Plates
+### Bed Plates
 * [Magnetic Bed]
 ### Extruder Tools
 * [Bondtech Direct-Drive Extruder]
