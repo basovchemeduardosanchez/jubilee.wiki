@@ -1,7 +1,7 @@
 ## Dust
 Jubilee is made from a collection of precision moving parts. Dust can cause linear rails to seize up or feel "crunchy." Be sure to inspect the linear rails from time to time to make sure that they are clean and run smoothly.
 
-## Belts
+## Belt Tensioning
 Belts may loosen after their initial tensioning. Ensure that both belts remain at proper tension.
 
 ## Compression Flexure Fatigue
