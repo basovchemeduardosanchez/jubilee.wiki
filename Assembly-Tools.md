@@ -1,3 +1,7 @@
+## Safety Equipment
+Wear protective Eyewear while working with hand tools, especially while soldering, cutting springs, and using the arbor press
+
+## Tools
 The following tools/extra-materials are required for assembling Jubilee:
 * [Budget Soldering Iron](https://www.amazon.com/Weller-SP40NUS-40-Watt-Soldering-Iron/dp/B00B3SG6UQ/ref=sr_1_34?keywords=soldering+iron&qid=1571342294&sr=8-34) for installing heat-set inserts
 * [Heat-Set Insert Installation Tip](https://www.mcmaster.com/92160a115). This one will work for M3 and M4 inserts.
