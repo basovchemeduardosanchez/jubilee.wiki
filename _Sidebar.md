@@ -6,7 +6,7 @@
 * [Specifying your Build Options]
 * [Getting Parts]
     * [Parts to Buy](https://github.com/machineagency/jubilee/wiki/Parts-to-Buy)
-    * [Parts to 3D Print]
+    * [Parts to 3D Print](https://github.com/machineagency/jubilee/wiki/Parts-to-3D-Print)
     * [Parts to Laser-Cut]
     * [Parts to Machine (or buy)]
 ### Instructions
