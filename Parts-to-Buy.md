@@ -7,6 +7,7 @@ Purchased parts for Jubilee are broken down into multiple shopping lists
 Some small-scale manufacturers are either reselling Jubilee's hard-to-make parts, consolidating parts into kits, or selling modified parts from the stock model. These vendors are:
 * [713maker](https://713maker.com/jubilee) sells Jubilee bed plates
 * [SeeMeCNC](https://www.seemecnc.com/search?q=jubilee) sells electronics panels, side panels, and pre-laser-cut Delrin components
+* [DoubleJumpElectric (Joshua Vasquez) via Tindie](https://www.tindie.com/products/doublejumpelectric/jubilee-style-twist-lock-assembly/) sells assembled Twist Locks
 
 
 ## Alternates
