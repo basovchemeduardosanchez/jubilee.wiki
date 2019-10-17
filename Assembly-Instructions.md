@@ -1,9 +1,10 @@
 ## Hardware
 For the mechanical assembly, all subassemblies are detailed with step-by-step visual instructions.
 
-### Pre-Requisite Knowledge
+### Pre-requisite Knowledge
 * [How to install Heat-Set Inserts via the *Plate Press* Technique](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/)
 * [How to use an Arbor Press]()
+* [Names of things]
 
 ### Instructions
 The instructions must be followed in the following order. Instructions shown on the same line can be done at the same time with a friend.
