@@ -1,6 +1,6 @@
 ## Getting Started
 * [Home]
-* [Project Goals]
+* [Project Goals](https://github.com/machineagency/jubilee/wiki/Project-Goals)
 
 ## Building Jubilee
 * [Specifying your Build Options]
