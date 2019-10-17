@@ -7,7 +7,6 @@ In Jubilee's *config.g* file, you must first set a fixed IP address.
 M552 P192.168.1.2 S1                    ; Use Ethernet with a static IP
 M554 192.168.1.3                        ; Gateway
 M553 P255.255.255.0                     ; Netmask
-M586 P2 S1                              ; Enable Telnet
 ```
 
 ## on Windows:
