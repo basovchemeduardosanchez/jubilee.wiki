@@ -25,17 +25,17 @@ You're setup! Power up the machine, open a browser, and navigate to the machine'
 If you have a usb-to-ethernet dongle, plug it in now.
 Open your network settings and click on the gear near the wired connection that corresponds to the dongle.
 
-![](pics/ubuntu_network_setup.png)
+![](img/ubuntu_network_setup.png)
 
 Give the connection a name.
 We called it _static\_duet\_connection_.
 
-![](pics/name_network.png)
+![](img/name_network.png)
 
 Next, set a static ip address with the following settings:
 Note that this IP address can be whatever you like, but it will need to match the gateway of the machine's config.g settings.
 
-![](pics/addresses.png)
+![](img/addresses.png)
 
 You're setup! Power up the machine, open a browser, and navigate to the machine's ip address ([this page](http://192.168.1.2) if you used the same ip address).
 
