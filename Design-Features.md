@@ -16,6 +16,8 @@
 
 ## 3D Printing
 * Stellar print quality with direct-drive extruders. Jubilee can compete with systems at the $5K price range.
+* Multicolor Printing possible *without* the need for a prime tower made possible by firmware-driven purge and wipe commands between tool changes.
+* Slicer-agnostic. All the complexity of juggling tools is handled at the GCode firmware script level. Slicers need only change to a new tool by invoking a *T0*, *T1*, etc. command.
 
 ## Extensibility
 * User Extensible! Jubilee can accommodate custom tools and custom bed plates for specialized 3D-printing and uses beyond 3D printing. (See the Extending section)
