@@ -1,4 +1,5 @@
 Most parts will work with the following print settings:
+* PLA
 * No supports
 * 0.2mm layer height
 * 6 perimeter layers
@@ -9,10 +10,32 @@ However, exceptions do exist! Please check the breakdown below for exceptions.
 
 Note that parts that peel off the bed with a small curl cannot be used. They must stick to the bed such that they remain flat.
 
+Other materials, such as PETG, may also work. We welcome feedback on various materials if others find them successful.
+
 
 ### Frame Printed Parts and Quantities
-* 1x [TODO]
-    * print with supports
-* 1x [TODO]
-* 1x [TODO]
-    * print with 0.1mm layer height
+* 1x [back_z_panel.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/back_z_panel.STL)
+* 2x [belt_clasp.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/belt_clasp.STL)
+* 1x [compact_leadscrew_retainer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/compact_leadscrew_retainer.STL)
+* 4x [corner_foot_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/corner_foot_plate.STL)
+* 1x [front_left_bed_coupling_lift.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/front_left_bed_coupling_lift.STL)
+* 1x [front_left_z_panel.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/front_left_z_panel.STL)
+* 1x [front_right_bed_coupling_lift.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/front_right_bed_coupling_lift.STL)
+* 1x [front_right_z_panel.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/front_right_z_panel.STL)
+* 1x [left_corner_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/left_corner_plate.STL)
+    * print with support material
+* 1x [left_motor_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/left_motor_plate.STL)
+* 4x [printed_pulley_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/printed_pulley_spacer.STL)
+* 1x [rear_bed_coupling_lift.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/rear_bed_coupling_lift.STL)
+* 1x [right_corner_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/right_corner_plate.STL)
+    * print with support material
+* 1x [right_motor_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/right_motor_plate.STL)
+* 1x [short_motor_corner_plate_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/short_motor_corner_plate_spacer.STL)
+* 2x [small_leadscrew_retainer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/small_leadscrew_retainer.STL)
+* 1x [tall_motor_corner_plate_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/tall_motor_corner_plate_spacer.STL)
+* 3x [z_motor_offset_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/z_motor_offset_plate.STL)
+* 3x [z_thrust_bearing_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/z_thrust_bearing_spacer.STL)
+
+## Toolchanger Parts and Quantities
+
+## Fixture Parts and Quantities
