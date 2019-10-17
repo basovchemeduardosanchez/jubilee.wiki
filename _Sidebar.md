@@ -19,6 +19,7 @@
     * [with a Duet 3]
 * [Grounding]
 * [Firmware Configuration]
+* [Connecting to Jubilee]
 * [Slicers]
 * [Dialing in Parking Post Locations]
 * [Heater Tuning]
