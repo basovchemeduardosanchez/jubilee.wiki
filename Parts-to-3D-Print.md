@@ -2,7 +2,7 @@ Most parts will work with the following print settings:
 * PLA
 * No supports
 * 0.2mm layer height
-* 6 perimeter layers
+* 6 perimeter layers (This is especially critical for parts that have heat-set inserts)
 * 20% infill
 * printable in the provided orientations.
 * 2-3mm brim recommended, but not required
