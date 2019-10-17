@@ -1,1 +1,5 @@
-Welcome to the jubilee wiki!
+Welcome to the Jubilee Project wiki!
+
+Jubilee is an extensible multi-tool motion platform capable of running GCode for non-loadbearing automation applications. Out-of-the-box, Jubilee is configured for multimaterial 3D printing and multicolor pen plotting, but we've had success with light liquid-handling and image stitching applications too. Jubilee is meant to be extended by the community. Have a new tool to add to the repository? Simply check our contributing guidlelines and submit a pull request.
+
+While Jubilee's hardware is stable, its documentation is still a work in progress. Check back over time to see the sidebar populate with links, or check out our contributing guidelines to find out how to help us write them off.
