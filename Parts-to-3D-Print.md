@@ -5,6 +5,7 @@ Most parts will work with the following print settings:
 * 6 perimeter layers
 * 20% infill
 * printable in the provided orientations.
+* 2-3mm brim recommended, but not required
 
 However, exceptions do exist! Please check the breakdown below for exceptions.
 
@@ -41,6 +42,10 @@ Other materials, such as PETG, may also work. We welcome feedback on various mat
 * 1x [carriage_center_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_center_plate.STL)
 * 1x [carriage_coupler_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_coupler_plate.STL)
 * 1x [carriage_pulley.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_pulley.STL)
+* 1x [fixed_half_pulley.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/fixed_half_pulley.STL)
+* 1x [floating_half_pulley.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/floating_half_pulley.STL)
+* 1x [lock_actuator_base_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/lock_actuator_base_plate.STL)
+* 1x [lock_actuator_motor_clip.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/lock_actuator_motor_clip.STL)
 
 ## Fixture Parts and Quantities
 * 1x [coupling_plate_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/coupling_plate_pin_insertion_fixture.STL)
