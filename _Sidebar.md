@@ -21,7 +21,7 @@
 
 ## Maintenance
 * [Tool Plate Disc Replacement]
-* [Twist Lock Disc Replacement]
+* [Twist Lock Pin Replacement]
 * [Avoiding Loose Screws]
 
 ## Extending Jubilee
