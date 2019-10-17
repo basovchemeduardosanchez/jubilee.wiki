@@ -20,7 +20,7 @@
 * [Slicers]
 
 ## Maintenance
-* [General Maintenance]
+* [General Maintenance](https://github.com/machineagency/jubilee/wiki/General-Maintenance)
 * [Tool Plate Disc Replacement]
 * [Twist Lock Pin Replacement]
 * [Avoiding Loose Screws]
