@@ -19,6 +19,10 @@
 * [Firmware Configuration]
 * [Slicers]
 
+## Maintenance
+* [Tool Plates]
+* [Avoiding Loose Screws]
+
 ## Extending Jubilee
 * [Guidelines for Extension]
 ### Bed Plates
