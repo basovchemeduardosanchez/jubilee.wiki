@@ -1,4 +1,6 @@
 The following tools/extra-materials are required for assembling Jubilee:
+* [Budget Soldering Iron](https://www.amazon.com/Weller-SP40NUS-40-Watt-Soldering-Iron/dp/B00B3SG6UQ/ref=sr_1_34?keywords=soldering+iron&qid=1571342294&sr=8-34) for installing heat-set inserts
+* [Heat-Set Insert Installation Tip](https://www.mcmaster.com/92160a115). This one will work for M3 and M4 inserts.
 * [1.5mm allen key](https://www.mcmaster.com/5497a51)
 * [2.0mm ball screw allen key](https://www.mcmaster.com/5497a52)
 * [2.5mm allen key](https://www.mcmaster.com/5497a53)
