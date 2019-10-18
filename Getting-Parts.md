@@ -11,4 +11,4 @@ All 3D printed parts were designed with the intent that they can printed on an e
 Laser cut parts are made from either Delrin (aka: acetal homopolymer) or acryclic sheets. These are listed as raw materials in the spreadsheet. If you do not have access to a laser cutter, you're in luck! Some vendors now sell pre-cut Delrin and Acrylic components as kits. Visit the [Parts to Laser Cut] page for more details.
 
 ## Machining Parts
-Jubilee requires that 3 parts be machined. If you do not have access to a machine shop, you can buy these parts from specific vendors. See [Parts to Machine] for more details.
+Jubilee requires that 3 parts be machined. If you do not have access to a machine shop, you can buy these parts from specific vendors. See [Parts to Machine](https://github.com/machineagency/jubilee/wiki/Parts-to-Machine-(or-buy)) for more details.
