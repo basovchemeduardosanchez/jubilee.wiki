@@ -25,3 +25,4 @@ Apart from fabricatability, here's a few other principles that we adhered to:
 * 3D printed parts should avoid features requiring support material where dimensional accuracy is required
 * 3D printed parts should be simple enough to print correctly on a broad range of affordable (under $1000) printers.
 * the hardware design should be reproducible to the same level of fidelity by both novice and expert without relying on knowledge outside the documentation. External references are OK, however.
+* Dimensional accuracy should be achieved through (1) *exact constraint design principles*, (2) a reliable manufacturing process, or (3) measurement/alignment tools, but not through the motor skills or judgment of the assembler. 
