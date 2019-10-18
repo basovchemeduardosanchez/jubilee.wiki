@@ -3,6 +3,8 @@ Purchased parts for Jubilee are broken down into multiple shopping lists
 * [Frame Shopping List](https://docs.google.com/spreadsheets/d/1gq5yLxlfPtb3yrGsuXR_ZLhAFGB77CzGvfcWYyYIvT4/edit#gid=0) (~$1570)
 * [2x Direct-Drive Extruder Shopping List](https://docs.google.com/spreadsheets/d/1gq5yLxlfPtb3yrGsuXR_ZLhAFGB77CzGvfcWYyYIvT4/edit#gid=1147514731) (~$200 per tool)
 
+Note that the above shopping list specifies some manufactured parts that are cut-to-length. Specifically, the extrusions are cut-to-length by the vendor Misumi. This choice is intentional as having Misumi cut these parts yields a tighter tolerance cut (within +/- 0.1mm) than relying on Jubilee builders to cut them themselves. Later sections of the Jubilee instructions assume that extrusions of the same length *are actually the same length*; otherwise the squaring techniques in the instructions will not work. Long-story short: don't cut the extrusions yourself unless you have a highly repeatable cutting setup.
+
 ## Jubilee Component Vendors
 Some small-scale manufacturers are either reselling Jubilee's hard-to-make parts, consolidating parts into kits, or selling modified parts from the stock model. These vendors are:
 * [713Maker](https://713maker.com/jubilee) sells Jubilee bed plates
