@@ -13,6 +13,7 @@ Jubilee is designed according to a design principle that we like to call *fabric
 * the constituent components should be broadly accessible to an international audience
 * the design should present all necessary trade-specific knowledge up-front via documentation
 * the design should be reproducible with commonly available unspecialized fabrication equipment
+* the design should maximize compatibility with generic stock parts where possible
 
 Think of it as a specific flavor of *design-for-manufacturing* where the manufacturer is a single person, someone who may not have access to milling and turning machines or the knowledge of how to use them. This person also shouldn't have the hand-eye expertise of a craftsperson to assemble parts.
 
