@@ -1,6 +1,6 @@
 ## Getting Started
 * [Home](https://github.com/machineagency/jubilee/wiki)
-* [Design Features]
+* [Design Features](https://github.com/machineagency/jubilee/wiki/Design-Features)
 * [Project Goals](https://github.com/machineagency/jubilee/wiki/Project-Goals)
 
 ## Building Jubilee
