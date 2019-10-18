@@ -22,6 +22,6 @@ Nothing is perfect, though! And Jubilee has a few minor exceptions to the guidel
 ## Other Objectives
 Apart from fabricatability, here's a few other principles that we adhered to:
 * 3D printed parts should minimize the use of support material
-* 3D printed parts should avoid features requiring support material where dimensional accuracy is also required
+* 3D printed parts should avoid features requiring support material where dimensional accuracy is required
 * 3D printed parts should be simple enough to print correctly on a broad range of affordable (under $1000) printers.
 * the hardware design should be reproducible to the same level of fidelity by both novice and expert without relying on knowledge outside the documentation. External references are OK, however.
