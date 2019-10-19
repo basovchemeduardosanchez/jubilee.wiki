@@ -6,3 +6,6 @@ While Jubilee's hardware is stable, its documentation is still a work in progres
 
 ## Join the Discussion
 Join us on [Discord](https://discord.gg/XkphRqb) chat to ask for assembly help, to discuss extensions, and to keep up with the bleeding edge of project updates.
+
+## Kicking off a Jubilee Build
+Ready to build? Head on over to the **Building Jubilee** pages.
