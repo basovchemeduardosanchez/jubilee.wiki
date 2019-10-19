@@ -1,5 +1,5 @@
 ## Kits
-All laser cut parts are now offered as kits from SeeMeCNC
+If you don't have laser cutter access, don't fret! All laser cut parts are now offered as kits from SeeMeCNC
 * [Delrin Piece Kit](https://www.seemecnc.com/products/jubilee-laser-cut-delrin-piece-kit?_pos=5&_sid=7b3936e60&_ss=r)
 * [Acrylic Back Panel](https://www.seemecnc.com/products/jubilee-back-side-panel?_pos=2&_sid=7b3936e60&_ss=r)
 * [Acrylic Ethernet-Side Side Panel](https://www.seemecnc.com/products/jubilee-ethernet-side-panel?_pos=3&_sid=7b3936e60&_ss=r)
