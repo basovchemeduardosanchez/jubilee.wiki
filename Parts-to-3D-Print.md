@@ -38,7 +38,7 @@ Other materials, such as PETG, may also work. We welcome feedback on various mat
 * 3x [z_thrust_bearing_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/z_thrust_bearing_spacer.STL)
 
 ### Extruder-Specific Frame Parts
-* 1x [ooze_wiper.STL] *per tool*
+* 1x [ooze_wiper.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/tools/direct_drive_bondtech_groovemount_extruder/ooze_wiper.STL) *per tool*
 * 1x [tool_cable_management.STL] *per tool*
 * 1x [parking_post_base.STL] *per tool*
 * 1x [tool_holder.STL] *per tool*
