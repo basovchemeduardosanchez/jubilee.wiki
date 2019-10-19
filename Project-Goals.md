@@ -1,11 +1,11 @@
-The Jubilee project is intended to deliver an extensible motion platform to anyone who puts the time into building one. It does so in two ways: (1) through a highly reliable toolchanging system and (2) through a hot-swappable bed platform. In this sense, Jubilee is not exclusively a multimaterial 3D printer, but rather *an API for motion*, a platform extensible enough to solve a range of non-loadbearing automation applications.
+The Jubilee project is intended to provide an open-source, extensible motion platform to anyone who puts the time into building one. It does so in two ways: (1) through a highly reliable toolchanging system and (2) through a hot-swappable bed platform. In this sense, Jubilee is not just a multimaterial 3D printer, but rather *an API for motion*, a platform extensible enough to solve a range of non-loadbearing automation applications.
 
 ![](img/jubilee_splash.png)
 
-To serve a broad audience of both novices and experts, Jubilee is designed for ease of assembly such that machine builders of all skill levels may enjoy the new advantages of automatic toolchanging. The design is kept as simple as possible without sacrificing performance or reliability.
+Jubilee is designed to be easy to assemble such that machine builders of all skill levels can enjoy the capabilities of automatic toolchanging. The design is kept as simple as possible without sacrificing performance or reliability.
 
 ## A Common Tool Library via a New Open Standard
-Jubilee's toolchanger is designed to be compatible with E3D's tool plates with the intent of establishing a library of interchangeable tools across a range of printers. This goal maximizes the utility of community-driven efforts to create new heads as a tool's target hardware is broad, not specific.
+Jubilee's toolchanger is designed to be compatible with E3D's tool plates with the intent of establishing a library of interchangeable tools across a range of printers. Striving for a common standard makes the most of community efforts to create new heads since a tool's target hardware is broad, not specific.
 
 # Design Objectives
 Jubilee is designed following a number of design objectives which we list here.
@@ -29,4 +29,4 @@ Apart from fabricatability, here's a few other principles that we adhered to:
     * As a restatement from above: where possible, parts should fit together *digitally*. That is, features where parts connect together should fully constrain both parts such that they do not require fine tuning to seat in their proper positions.
 
 ## Exceptions
-Nothing is perfect, though! And Jubilee has a few minor exceptions to the guidelines above. Specifically, three parts must be machined with metalworking tools, as reliable printed, laser-cut, or handmade parts would increase the expertise barrier to entry.
+Nothing is perfect, though! And Jubilee has a few minor exceptions to the guidelines above. Specifically, three parts must be machined with metalworking tools. While these processes do increase the expertise level and barrier to entry, we've found a small collection of community machinists who will make these parts for you at an affordable price. See the [Parts to Machine (or buy)](https://github.com/machineagency/jubilee/wiki/Parts-to-Machine-(or-buy)) section for details on how to buy these parts, rather than make them yourself.
