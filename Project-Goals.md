@@ -21,6 +21,7 @@ Think of it as a specific flavor of *design-for-manufacturing* where the manufac
 
 ## Other Objectives
 Apart from fabricatability, here's a few other principles that we adhered to:
+* *separation of concerns*. functionality for a specific tool type should be completely separate from the system that provides motion.
 * 3D printed parts should minimize the use of support material
 * 3D printed parts should avoid features requiring support material where dimensional accuracy is required
 * 3D printed parts should be simple enough to print correctly on a broad range of affordable (under $1000) printers.
