@@ -14,7 +14,7 @@ Note that parts that peel off the bed with a small curl cannot be used. They mus
 Other materials, such as PETG, may also work. We welcome feedback on various materials if others find them successful.
 
 
-### Frame Printed Parts and Quantities
+## Frame Printed Parts and Quantities
 * 1x [back_z_panel.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/back_z_panel.STL)
 * 2x [belt_clasp.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/belt_clasp.STL)
 * 1x [compact_leadscrew_retainer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/compact_leadscrew_retainer.STL)
@@ -36,6 +36,12 @@ Other materials, such as PETG, may also work. We welcome feedback on various mat
 * 1x [tall_motor_corner_plate_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/tall_motor_corner_plate_spacer.STL)
 * 3x [z_motor_offset_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/z_motor_offset_plate.STL)
 * 3x [z_thrust_bearing_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/z_thrust_bearing_spacer.STL)
+
+### Extruder-Specific Frame Parts
+* 1x [ooze_wiper.STL] *per tool*
+* 1x [tool_cable_management.STL] *per tool*
+* 1x [parking_post_base.STL] *per tool*
+* 1x [tool_holder.STL] *per tool*
 
 ## Toolchanger Parts and Quantities
 * 1x [carriage_back_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_back_plate.STL)
