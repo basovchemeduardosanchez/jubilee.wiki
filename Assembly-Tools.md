@@ -3,6 +3,7 @@ Wear protective eyewear while working with hand tools, especially while solderin
 
 ## Tools
 The following tools/extra-materials are required for assembling Jubilee:
+* Calipers, [cheap](https://www.amazon.com/Neiko-01407A-Electronic-Digital-Stainless/dp/B000GSLKIW/ref=sxin_3_ac_d_pm?ac_md=2-0-VW5kZXIgJDI1-ac_d_pm&keywords=calipers&pd_rd_i=B000GSLKIW&pd_rd_r=592b929c-da5c-4aba-9aae-2bc4f840c814&pd_rd_w=hVis4&pd_rd_wg=cuK8x&pf_rd_p=02e79b16-eab7-4369-852f-d04a58a4d9b5&pf_rd_r=K94MCVTW009GH618J119&psc=1&qid=1571461252) or [fancy](https://www.amazon.com/Mitutoyo-500-196-30-Advanced-Measuring-Resolution/dp/B00IG46NL2/ref=sr_1_3?keywords=calipers&qid=1571461252&sr=8-3). Both work.
 * [Budget Soldering Iron](https://www.amazon.com/Weller-SP40NUS-40-Watt-Soldering-Iron/dp/B00B3SG6UQ/ref=sr_1_34?keywords=soldering+iron&qid=1571342294&sr=8-34) for installing heat-set inserts
 * [Heat-Set Insert Installation Tip](https://www.mcmaster.com/92160a115). This one will work for M3 and M4 inserts.
 * [1.5mm allen key](https://www.mcmaster.com/5497a51)
