@@ -39,9 +39,9 @@ Other materials, such as PETG, may also work. We welcome feedback on various mat
 
 ### Extruder-Specific Frame Parts
 * 1x [ooze_wiper.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/tools/direct_drive_bondtech_groovemount_extruder/ooze_wiper.STL) *per tool*
-* 1x [tool_cable_management.STL] *per tool*
-* 1x [parking_post_base.STL] *per tool*
-* 1x [tool_holder.STL] *per tool*
+* 1x [tool_cable_management_bracket.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/tools/direct_drive_bondtech_groovemount_extruder/tool_cable_management_bracket.STL) *per tool*
+* 1x [parking_post_base.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/tools/direct_drive_bondtech_groovemount_extruder/parking_post_base.STL) *per tool*
+* 1x [tool_holder.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/tools/direct_drive_bondtech_groovemount_extruder/tool_holder.STL) *per tool*
 
 ## Toolchanger Parts and Quantities
 * 1x [carriage_back_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_back_plate.STL)
