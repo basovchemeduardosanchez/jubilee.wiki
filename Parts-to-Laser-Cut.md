@@ -35,9 +35,9 @@ If you are unsure, using the offset files is probably your best bet.
 
 ## Acrylic Laser-Cut Parts and Quantities
 ### 1/8in (~3mm) Acrylic
-* 1x electronics panel
-* 1x Ethernet-Side Side Panel
-* 1x 120v Plug Side Panel
+* 1x electronics panel [offset](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/laser_cut_parts/offset/0.125_acrylic_cuts/duet_2_electronics_back_panel.DXF) [original](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/laser_cut_parts/original/0.125_acrylic_cuts/duet_2_electronics_back_panel.DXF)
+* 1x Ethernet-Side Side Panel [offset](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/laser_cut_parts/offset/0.125_acrylic_cuts/ethernet_side_side_panel.DXF) [original](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/laser_cut_parts/original/0.125_acrylic_cuts/ethernet_side_side_panel.DXF)
+* 1x 120v Plug Side Panel [offset](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/laser_cut_parts/offset/0.125_acrylic_cuts/120v_side_side_panel.DXF) [original](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/laser_cut_parts/original/0.125_acrylic_cuts/120v_side_side_plates.DXF)
 
 ## Sourcing Sheet Stock
 Delrin can be purchased in various widths from OnlineMetals.com and Eplastics.com
