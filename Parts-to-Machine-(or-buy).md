@@ -15,6 +15,8 @@ The bed plate is made from 6.35mm thick MIC6 Aluminum, colloquially known as *ca
 
 The stock bed plate is [available from 713Maker.com](https://713maker.com/jubilee/jubilee-heated-bed) for $70. As this part is made in small batches on-demand, we encourage you to write them an email if it is out of stock to show your interest.
 
+If you machine the bed plate yourself, you can purchase a 14in. x 14in. x 1/4in. sheet of cast tool plate from [Midwest Steel Supply](https://www.midweststeelsupply.com/store/castaluminumplateatp5) or [OnlineMetals](https://www.onlinemetals.com/en/buy/aluminum/0-25-aluminum-plate-cast/pid/7808).
+
 ### The Crossbar
 The crossbar carries the X-axis rail and the tool carriage. The current revision is made from a 6mm thick plain-weave carbon fiber panel. Because the crossbar length is relatively short, and because Jubilee is not currently fully-enclosed, it does not experience warping issues from thermal expansion when the system heats up. Fully-enclosed systems will need their crossbars to be made from a different material that thermally expands more evenly with the attached X-rail when heated.
 
