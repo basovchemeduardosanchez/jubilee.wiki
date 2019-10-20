@@ -57,4 +57,4 @@ Other materials, such as PETG, may also work. We welcome feedback on various mat
 * 1x [coupling_plate_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/coupling_plate_pin_insertion_fixture.STL)
 * 1x [z_lift_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/z_lift_pin_insertion_fixture.STL)
 * 1x [z_lift_spring_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/z_lift_spring_pin_insertion_fixture.STL)
-* 8x [outer frame squaring plate](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/outer_frame_squaring_plate.STL)
+* 8x [outer_frame_squaring_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/outer_frame_squaring_plate.STL)
