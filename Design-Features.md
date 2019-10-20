@@ -1,3 +1,4 @@
+![](img/jubilee_dimetric_render.PNG)
 ## Mechanical Motion System Design
 * 300x300x190mm build space. Designed such that the Z-axis can be adjusted to your liking.
 * Core-XY layout for high-speed printing. Rapids of 20000 mm/min and higher with tuning.
