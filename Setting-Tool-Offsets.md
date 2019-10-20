@@ -1,5 +1,13 @@
 # Measuring Z offsets
-to be written!
+Z offsets can be measured while the bed is either hot or cold, but the temperature of your bed **must be stable**. If it has recently been heated or cooled-down, wait 3 minutes for the temperature to remain stable at the setpoint before measuring the offset as the aluminum bed plate can expand vertically up to 0.1mm during this time.
+
+To measure the Z offset, select a piece of paper. Measure it's average thickness by taking a few readings in various spots. Then slide it into the bed.
+
+Manually step the Z upwards until it just barely "snags" the paper. At this point, your tool is above the bed at a value approximately equal to the thickness of the paper. Look at your console reading for the Z axis.
+
+PICTURE HERE
+
+In the GCode window, apply this offset now (for a sanity check). Then move the Z axis up to about 5mm. Now remove the paper. Gradually lower it to about 0.1mm to confirm that the offset was applied correctly. If it was not, reinstall the paper and try again.
 
 # Measuring XY offsets
 For extruders there are two ways of measuring tool offsets
