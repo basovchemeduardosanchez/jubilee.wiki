@@ -26,7 +26,7 @@
 * [Grounding]
 * [Firmware Configuration]
 * [Connecting to Jubilee](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee)
-* [Setting Tool Offsets]
+* [Setting Tool Offsets](https://github.com/machineagency/jubilee/wiki/Setting-Tool-Offsets)
 * [Slicers]
 * [Dialing in Parking Post Locations]
 * [Heater Tuning]
