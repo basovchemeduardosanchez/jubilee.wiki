@@ -20,7 +20,7 @@
 ### Instructions
 * [Assembly Tools](https://github.com/machineagency/jubilee/wiki/Assembly-Tools)
 * [Assembly Instructions](https://github.com/machineagency/jubilee/wiki/Assembly-Instructions)
-* [Wiring]
+* [Wiring](https://github.com/machineagency/jubilee/wiki/Wiring)
     * [with a Duet 2]
     * [with a Duet 3]
 * [Grounding]
