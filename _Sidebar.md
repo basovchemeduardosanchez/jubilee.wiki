@@ -1,6 +1,6 @@
 ## Getting Started
 * [Home](https://github.com/machineagency/jubilee/wiki)
-* [Feature Breakdown](https://github.com/machineagency/jubilee/wiki/Design-Features)
+* [Feature Breakdown](https://github.com/machineagency/jubilee/wiki/Feature-Breakdown)
 
 ## Background
 * [Project Goals](https://github.com/machineagency/jubilee/wiki/Project-Goals)
@@ -26,6 +26,7 @@
 * [Grounding]
 * [Firmware Configuration]
 * [Connecting to Jubilee](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee)
+* [Setting Tool Offsets]
 * [Slicers]
 * [Dialing in Parking Post Locations]
 * [Heater Tuning]

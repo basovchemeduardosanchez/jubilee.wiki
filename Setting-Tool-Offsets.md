@@ -1,0 +1,1 @@
+![](img/nozzle_alignment.gif | width=300)
