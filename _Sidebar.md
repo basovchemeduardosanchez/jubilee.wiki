@@ -16,6 +16,7 @@
     * [Parts to 3D Print](https://github.com/machineagency/jubilee/wiki/Parts-to-3D-Print)
     * [Parts to Laser-Cut](https://github.com/machineagency/jubilee/wiki/Parts-to-Laser-Cut)
     * [Parts to Machine (or buy)](https://github.com/machineagency/jubilee/wiki/Parts-to-Machine-(or-buy))
+* [Upgrades](https://github.com/machineagency/jubilee/wiki/_new)
 
 ### Instructions
 * [Assembly Tools](https://github.com/machineagency/jubilee/wiki/Assembly-Tools)
