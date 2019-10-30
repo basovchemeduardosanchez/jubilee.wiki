@@ -52,6 +52,7 @@ Other materials, such as PETG, may also work. We welcome feedback on various mat
 * 1x [floating_half_pulley.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/floating_half_pulley.STL)
 * 1x [lock_actuator_base_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/lock_actuator_base_plate.STL)
 * 1x [lock_actuator_motor_clip.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/lock_actuator_motor_clip.STL)
+* 1x [spring_guide_anchor_block.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/spring_guide_anchor_block.STL)
 
 ## Fixture Parts and Quantities
 * 1x [coupling_plate_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/coupling_plate_pin_insertion_fixture.STL)
