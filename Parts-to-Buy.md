@@ -9,7 +9,7 @@ Note that the above shopping list specifies some manufactured parts that are cut
 The bed plate can be either [machined yourself](https://github.com/machineagency/jubilee/wiki/Parts-to-Machine-(or-buy)#the-bed-plate) or purchased from 713maker.com. The purchase options are as follows.
 
 * [MIC6 Aluminum Bed Plate](https://713maker.com/jubilee/jubilee-heated-bed). Note that to use a magnetic flexplate you will need to additionally purchase the [12" x 12" Buildtak Flexplate System]()
-* [MIC6 Aluminum Bed Plate with Integrated Magnets]. The following flex plates are compatible:
+* [MIC6 Aluminum Bed Plate with Integrated Magnets](https://713maker.com/jubilee/jubilee-magnetic-heated-bed). The following flex plates are compatible:
     * [Spare BuildTak Flexplate (12" x 12")](https://www.buildtak.com/product/flexplate-surface/).
     * [Energetic3D](https://energetic3d.aliexpress.com/store/4542004?spm=a2g0s.9042311.0.0.c10a4c4d784nwo). For the correct size bed plate, order a 310x310mm size *but specify 305x305mm in the order comments section*. These plates are thinner and have less holding force than Buildtak, but they are perfectly functional.
     * [Fablam Flexplate]. coming soon!
