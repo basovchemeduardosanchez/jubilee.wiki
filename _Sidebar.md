@@ -54,7 +54,7 @@
 * [Adding a Shopping List]
 * [Adding a Tool]
 * [Adding a Bed Plate]
-* [Pushing Changes to the Hardware Design]
+* [Pushing Changes to the Hardware Design](https://github.com/machineagency/jubilee/wiki/Pushing-Changes-to-the-Hardware-Design)
 
 
 [Acknowledgments]
