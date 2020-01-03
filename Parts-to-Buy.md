@@ -16,9 +16,10 @@ The bed plate can be either [machined yourself](https://github.com/machineagency
 
 ## Jubilee Component Vendors
 Some small-scale manufacturers are either reselling Jubilee's hard-to-make parts, consolidating parts into kits, or selling modified parts from the stock model. These vendors are:
-* [713Maker](https://713maker.com/jubilee) sells Jubilee bed plates
-* [SeeMeCNC](https://www.seemecnc.com/search?q=jubilee) sells electronics panels, side panels, and pre-laser-cut Delrin components
+* [713Maker](https://713maker.com/jubilee) sells Jubilee [magnetic bed plates](https://713maker.com/jubilee/jubilee-magnetic-heated-bed) and [non-magnetic bed plates](https://713maker.com/jubilee/jubilee-heated-bed)
+* [SeeMeCNC](https://www.seemecnc.com/search?q=jubilee) sells [Jubilee V1 Back Panels](https://www.seemecnc.com/products/jubilee-back-side-panel?_pos=2&_sid=51372dc9d&_ss=r), Jubilee V1 [ethernet](https://www.seemecnc.com/products/jubilee-ethernet-side-panel?_pos=1&_sid=51372dc9d&_ss=r) and [120V](https://www.seemecnc.com/products/jubilee-120v-side-panel?_pos=3&_sid=51372dc9d&_ss=r) side panels, [magnetic bed plates](https://www.seemecnc.com/products/jubilee-magnetic-aluminum-bed-plate?_pos=10&_sid=53e04bf67&_ss=r), [non-magnetic bed plates](https://www.seemecnc.com/products/jubilee-aluminum-bed-plate-kit-non-magnetic?_pos=1&_sid=53e04bf67&_ss=r), [Twist Locks](https://www.seemecnc.com/products/jubilee-twist-lock-assembly?_pos=1&_sid=8211d2411&_ss=r), and [pre-laser-cut Delrin components](https://www.seemecnc.com/products/jubilee-laser-cut-delrin-piece-kit?_pos=5&_sid=51372dc9d&_ss=r)
 * [Double Jump Electric (Joshua Vasquez)](https://www.tindie.com/products/doublejumpelectric/jubilee-style-twist-lock-assembly/) sells assembled Twist Locks
+* Luke's Laboratory sells [cut-to-length spring guide](https://www.lukeslab.online/shop/jubilee-spring-guide), [mechanical "vitamin kits" for just the toolchanger (V1)](https://www.lukeslab.online/shop/jubilee-toolchanger-hardware-only-kit), [assembled Twist Locks](https://www.lukeslab.online/shop/jubilee-twist-lock), and [pre-laser-cut Delrin components for the toolchanger only](https://www.lukeslab.online/shop/laser-cut-delrin-toolchanger-peices).
 
 
 ## Alternates
