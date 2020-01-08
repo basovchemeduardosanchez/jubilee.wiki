@@ -27,7 +27,7 @@ The main idea is that we will use the first tool's X/Y location as a reference (
 Note that it is **extremely** important that the usb microscope **does not move** during this time. Tugging on the wire, leaning on the frame, and even moving the bed up-and-down during calibration will all mess with the calibration.
 
 ## The Procedure
-First check your existing configuration file and ensure that now XYZ offsets are being applied to any tools yet. We can identify these as **G10** commands.
+First check your existing configuration file and ensure that no XYZ offsets are being applied to any tools yet. We can identify these as **G10** commands.
 
 Pick up tool 0 and position it over a reference position. We chose 150x150 for this example.
 
