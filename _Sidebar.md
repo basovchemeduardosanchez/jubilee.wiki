@@ -4,10 +4,6 @@
 
 ## Background
 * [Project Goals](https://github.com/machineagency/jubilee/wiki/Project-Goals)
-### Design Patterns
-* [Remotely-Driven Toolchanger Lock]
-* [Kinematic Bed Plate Mounting]
-* [Flush-Form CoreXY]
 
 ## Building Jubilee
 * [Specifying your Build Options]
