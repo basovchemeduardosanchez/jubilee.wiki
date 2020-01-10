@@ -18,7 +18,7 @@
     * [Parts to Machine (or buy)](https://github.com/machineagency/jubilee/wiki/Parts-to-Machine-(or-buy))
 * [Upgrades](https://github.com/machineagency/jubilee/wiki/_new)
 
-### Instructions
+### Assembly Instructions
 * [Assembly Tools](https://github.com/machineagency/jubilee/wiki/Assembly-Tools)
 * [Assembly Instructions](https://github.com/machineagency/jubilee/wiki/Assembly-Instructions)
 * [Wiring](https://github.com/machineagency/jubilee/wiki/Wiring)
@@ -26,11 +26,15 @@
     * [with a Duet 3]
 * [Grounding]
 * [Firmware Configuration]
-* [Connecting to Jubilee](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee)
-* [Setting Tool Offsets](https://github.com/machineagency/jubilee/wiki/Setting-Tool-Offsets)
-* [Slicers]
+
+## Tuning Jubilee
 * [Dialing in Parking Post Locations]
 * [Heater Tuning]
+* [Connecting to Jubilee](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee)
+* [Setting Tool Offsets](https://github.com/machineagency/jubilee/wiki/Setting-Tool-Offsets)
+
+## Using Jubilee
+* [Using Jubilee for 3D Printing]
 
 ## Maintenance
 * [General Maintenance](https://github.com/machineagency/jubilee/wiki/General-Maintenance)
