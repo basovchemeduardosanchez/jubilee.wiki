@@ -1,0 +1,23 @@
+## When to Calibrate the Bed Heater
+You should recalibrate the bed heater
+* if you have just built a Jubilee
+* if you have replaced the silicone heated pad
+* if you have replaced the thermistor
+
+## Steps
+Open Jubilee's web page and navigate to the GCode Console. Ensure that your bed temperature sensor is plugged in and is reading believable results. If the bed is hot, wait for it to cool to an ambient temperature. Then enter:
+
+    M303 H0 S100
+
+to start an auto-tuning procedure. (Note, if you changed the heater index in your config file, your heater might be H1, H2, etc.)
+
+This procedure takes about 5 minutes and ramps the bed up to 100C. Be warned that exceeding 130C will permanently damage the magnets in the magnetic build plate. When the procedure is done, the console will report back with a message describing the heater parameters and listing any warnings.
+
+When the machine is done calibrating, enter
+
+    M500
+
+to save the tuning results to the config-override.g file on the SD card.
+
+## References
+* [Duet Bed Heater Tuning Guidelines](https://duet3d.dozuki.com/Wiki/Tuning_the_heater_temperature_control)
