@@ -1,6 +1,6 @@
 Other Slicer packages can be made compatible with Jubilee, provided that they respect the following nuances.
 
-## GCode style
+## GCode Style
 Jubilee uses "Marlin-flavored" GCode accepting absolute travel command moves but relative extruder command moves.
 
 ## Changing Tools
