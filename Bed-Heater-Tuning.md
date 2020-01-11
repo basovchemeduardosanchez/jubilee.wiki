@@ -1,8 +1,8 @@
 ## When to Calibrate the Bed Heater
 You should recalibrate the bed heater
 * if you have just built a Jubilee
-* if you have replaced the silicone heated pad
-* if you have replaced the thermistor
+* if you replaced the silicone heated pad
+* if you replaced the thermistor
 
 ## Steps
 Open Jubilee's web page and navigate to the GCode Console. Ensure that your bed temperature sensor is plugged in and is reading believable results. If the bed is hot, wait for it to cool to an ambient temperature. Then enter:
