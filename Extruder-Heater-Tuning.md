@@ -12,7 +12,7 @@ Open Jubilee's web page and navigate to the GCode Console. Tell Jubilee to picku
 
     M303 Hx S250
 
-Where _x_ is the extruder's corresponding heater index. If you did not change the config, the heater index follows the convention of 1 + _extruder\_index_.
+Where _x_ is the extruder's corresponding heater index. If you did not change the config, the heater index follows the convention of 1 + _extruder\_index_. Also note that extruders are numbered starting from 0.
 
 This procedure takes about 5 minutes and ramps the extruder heater up to 250C and then back down to near-ambient temperature. When the procedure is done, the console will report back with a message describing the heater parameters and listing any warnings.
 
