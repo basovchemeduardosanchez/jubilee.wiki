@@ -11,7 +11,7 @@ Open Jubilee's web page and navigate to the GCode Console. Ensure that your bed 
 
 to start an auto-tuning procedure. (Note, if you changed the heater index in your config file, your heater might be H1, H2, etc.)
 
-This procedure takes about 5 minutes and ramps the bed up to 100C. Be warned that exceeding 130C will permanently damage the magnets in the magnetic build plate. When the procedure is done, the console will report back with a message describing the heater parameters and listing any warnings.
+This procedure takes about 15-20 minutes and ramps the bed up to 100C. Be warned that exceeding 130C will permanently damage the magnets in the magnetic build plate. When the procedure is done, the console will report back with a message describing the heater parameters and listing any warnings.
 
 When the machine is done calibrating, enter
 
