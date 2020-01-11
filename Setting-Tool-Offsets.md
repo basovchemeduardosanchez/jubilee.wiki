@@ -19,14 +19,16 @@ First clear any existing offsets for the tool you wish to calibrate.
 
 where _x_ is the tool index.
 
-Now, lower the bed (increase Z) such that the tool will not crash into the bed when it's picked up.
+Lower the bed (increase Z) such that the tool will not crash into the bed when it's picked up. Then pickup the tool. If it's an extruder, heat it up to printing temperature and do a retraction (about 10mm) so it doesn't ooze. Clean any residual ooze if any emerges. Now move it to the apprximate center of the bed with
 
+    G0 X150 Y150
 
-To measure the Z offset, select a piece of paper. Measure it's average thickness by taking a few readings in various spots. Then slide it into the bed.
+To measure the Z offset, select a piece of paper. Measure it's average thickness by taking a few readings in various spots. Remember that number. Then slide it into the bed above the tool.
 
-Manually step the Z upwards until it just barely "snags" the paper. At this point, your tool is above the bed at a value approximately equal to the thickness of the paper. Look at your console reading for the Z axis.
+Manually step the Z upwards until it just barely "snags" the paper. At this point, your tool is above the bed at a value approximately equal to the thickness of the paper.
 
-PICTURE HERE
+TODO: FINISH THIS PART.
+
 
 In the GCode window, apply this offset now (for a sanity check). Then move the Z axis up to about 5mm. Now remove the paper. Gradually lower it to about 0.1mm to confirm that the offset was applied correctly. If it was not, reinstall the paper and try again.
 
