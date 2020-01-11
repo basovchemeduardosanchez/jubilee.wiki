@@ -30,7 +30,6 @@ Manually step the Z upwards until it just barely "snags" the paper. At this poin
 TODO: FINISH THIS PART.
 
 
-In the GCode window, apply this offset now (for a sanity check). Then move the Z axis up to about 5mm. Now remove the paper. Gradually lower it to about 0.1mm to confirm that the offset was applied correctly. If it was not, reinstall the paper and try again.
 
 ## Measuring XY offsets
 For extruders there are two ways of measuring tool offsets
