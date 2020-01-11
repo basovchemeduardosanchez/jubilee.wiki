@@ -1,5 +1,5 @@
 ## Prerequisites
-You must have your parking post locations dialed in such that you can automatically select the extruder heater you wish to calibrate.
+You must have your parking post locations dialed in such that you can automatically pick up the extruder with the heater you wish to calibrate.
 
 ## When to Calibrate an Extruder Heater
 You should (re)calibrate the extruder heater
