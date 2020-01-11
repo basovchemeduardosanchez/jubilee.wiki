@@ -1,7 +1,26 @@
 **This page is a draft and definitely not finished yet**
 
-# Measuring Z offsets
+## Measuring Z offsets
+This guide shows you how to set the tool height from the bed such that the lowest tip of the tool touches the bed at Z=0.
+
+### Note:
 Z offsets can be measured while the bed is either hot or cold, but the temperature of your bed **must be stable**. If it has recently been heated or cooled-down, wait 3 minutes for the temperature to remain stable at the setpoint before measuring the offset as the aluminum bed plate can expand vertically up to 0.1mm during this time.
+
+## Steps
+Have a look at the diagram below to get a sense of what we are measuring.
+
+TODO DIAGRAM HERE.
+
+The offset value is _the negative distance between tool tip and the limit switch_.
+
+First clear any existing offsets for the tool you wish to calibrate.
+
+    G10 Px
+
+where _x_ is the tool index.
+
+Now, lower the bed (increase Z) such that the tool will not crash into the bed when it's picked up.
+
 
 To measure the Z offset, select a piece of paper. Measure it's average thickness by taking a few readings in various spots. Then slide it into the bed.
 
@@ -11,22 +30,22 @@ PICTURE HERE
 
 In the GCode window, apply this offset now (for a sanity check). Then move the Z axis up to about 5mm. Now remove the paper. Gradually lower it to about 0.1mm to confirm that the offset was applied correctly. If it was not, reinstall the paper and try again.
 
-# Measuring XY offsets
+## Measuring XY offsets
 For extruders there are two ways of measuring tool offsets
 * by [printing a Vernier scale](https://www.thingiverse.com/thing:2847643)
 * using a usb microscope
 
 This page discusses the usb microscope method as it is more generalizeable across tools.
-## Measuring and Setting Offsets with a USB Microscope
+### Measuring and Setting Offsets with a USB Microscope
 
 USB Microscopes are now fairly cheap. We use [this microscope](https://www.amazon.com/Jiusion-Magnification-Endoscope-Microscope-Compatible/dp/B06WD843ZM/ref=sxin_0_ac_d_pm?ac_md=1-0-VW5kZXIgJDI1-ac_d_pm&keywords=usb+microscope&pd_rd_i=B06WD843ZM&pd_rd_r=1811b325-b820-4b6f-9fce-a85e8a277f10&pd_rd_w=MMazw&pd_rd_wg=RWvMx&pf_rd_p=02e79b16-eab7-4369-852f-d04a58a4d9b5&pf_rd_r=X51ES1ATDR7SC9P0JS8A&psc=1&qid=1571593016) ($22) for calibration.
 
-## Notes
+### Notes
 The main idea is that we will use the first tool's X/Y location as a reference (or datum) and calibrate the remaining tools relative to the first tool's location.
 
 Note that it is **extremely** important that the usb microscope **does not move** during this time. Tugging on the wire, leaning on the frame, and even moving the bed up-and-down during calibration will all mess with the calibration.
 
-## The Procedure
+### The Procedure
 First check your existing configuration file and ensure that no XYZ offsets are being applied to any tools yet. We can identify these as **G10** commands.
 
 Pick up tool 0 and position it over a reference position. We chose 150x150 for this example.
