@@ -22,5 +22,5 @@ When the machine is done calibrating, enter
 
 to save the tuning results to the config-override.g file on the SD card.
 
-## Notes
-It's possible that the wiring for a heater or sensor was accidentally connected to a different tool. The calibration will abort if the sensor reading does not rise when the heater is turned on.
+## Warnings
+* It's possible that the wiring for a heater or sensor was accidentally connected to a different tool. The calibration will abort if the sensor reading does not rise when the heater is turned on.
