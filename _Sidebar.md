@@ -25,6 +25,7 @@
 
 ## Tuning Jubilee
 * [Dialing in Parking Post Locations]
+* [Extruder Heater Tuning](https://github.com/machineagency/jubilee/wiki/Extruder-Heater-Tuning)
 * [Bed Heater Tuning](https://github.com/machineagency/jubilee/wiki/Bed-Heater-Tuning)
 * [Connecting to Jubilee](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee)
 * [Setting Tool Offsets](https://github.com/machineagency/jubilee/wiki/Setting-Tool-Offsets)
