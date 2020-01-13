@@ -1,7 +1,7 @@
 ## Versions
 
-![](img/jubilee_v2.png | width=100)
-![](img/jubilee_dimetric_render.PNG | width=100)
+![](img/jubilee_v2.png)
+<!-- ![](img/jubilee_dimetric_render.PNG | width=100) -->
 
 
 Jubilee has two stable versions. V1 was the original design, released on Thingiverse on Sept 9, 2019. V2 is an updated version of the design, released on January 15, 2020 at about the same price point.
