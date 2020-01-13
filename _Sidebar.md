@@ -41,15 +41,18 @@
 
 ## Extending Jubilee
 * [Guidelines for Extension]
-### Bed Plates
-* [Magnetic Bed]
 ### Extruder Tools
 * [Bondtech Direct-Drive Extruder]
-* [E3D Hermes]
+* [E3D Hemera]
 ### Plotting Tools
 * [Passive Pen Tool]
+### Custom Bed Plates
+* [Magnetic Bed]
 
-### Contributing
+## Troubleshooting
+* [Common 3D Printing Problems]
+
+## Contributing
 * [Flagging Issues](https://github.com/machineagency/jubilee/wiki/Issues)
 * [Adding to the Wiki](https://github.com/machineagency/jubilee/wiki/Adding-to-the-Wiki)
 * [Adding a Shopping List]
