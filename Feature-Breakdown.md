@@ -1,8 +1,8 @@
 ## Versions
 
 <p float="left">
-  <img src="img/jubilee_v2.png" height="300" />
-  <img src="img/jubilee_dimetric_render.PNG" height="300" /> 
+  <img src="img/jubilee_v2.png" height="250" />
+  <img src="img/jubilee_dimetric_render.PNG" height="250" /> 
 </p>
 _V2 left and V1 right_
 
