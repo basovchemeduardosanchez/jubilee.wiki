@@ -6,6 +6,8 @@
 
 Jubilee has two stable versions. V1 was the original design, released on Thingiverse on Sept 9, 2019. V2 is an updated version of the design, released on January 15, 2020 at about the same price point.
 
+**Important Note**: Several wiki hyperlinks point directly to part files, such as STLs, etc. (Sadly, Github wikis cannot be easily _versioned_ and paired with versions of the native repository.) As of Jan 15, 2020, those files will directly point to V2 files, not V1 files.
+
 ## V2-only Features
 * Increased Y dimension to accommodate bulkier tools and their fan shrouds.
 * Increased Z dimension for a total of 300x300x300 build space, increased from 300x300x190mm
