@@ -50,7 +50,7 @@
 * [Magnetic Bed]
 
 ## Troubleshooting
-* [Common 3D Printing Problems]
+* [Common 3D Printing Problems](https://github.com/machineagency/jubilee/wiki/Common-3D-Printing-Problems)
 
 ## Contributing
 * [Flagging Issues](https://github.com/machineagency/jubilee/wiki/Issues)

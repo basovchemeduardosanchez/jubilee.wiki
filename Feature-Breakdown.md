@@ -1,6 +1,25 @@
-![](img/jubilee_dimetric_render.PNG)
-## Mechanical Motion System Design
-* 300x300x190mm build space. Designed such that the Z-axis can be adjusted to your liking.
+## Versions
+
+<p float="left">
+  <img src="img/jubilee_v2.png" height="300" />
+  <img src="img/jubilee_dimetric_render.PNG" height="300" /> 
+</p>
+_V2 left and V1 right_
+
+Jubilee has two stable versions. V1 was the original design, released on Thingiverse on Sept 9, 2019. V2 is an updated version of the design, released on January 15, 2020 at about the same price point.
+
+## V2-only Features
+* Increased Y dimension to accommodate bulkier tools and their fan shrouds.
+* Increased Z dimension for a total of 300x300x300 build space, increased from 300x300x190mm
+* Easier to assemble than V1 with some design simplifications.
+* Marginally cheaper than V1 with a new [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1RrKvSjlSwJJhJ7NcbSV6iJUv0X0/edit#gid=0)
+* Detailed Space Specifications for adding custom tools presented in this [Tool Interface Diagram](https://github.com/machineagency/jubilee/blob/dev/jubilee_2.0/extensions/tool_interface_diagram.pdf)
+* For a play-by-play view of V2 vs V1, see the [changelog file](https://github.com/machineagency/jubilee/blob/dev/jubilee_2.0/CHANGELOG.md).
+
+## Common Features to both platforms:
+
+### Mechanical Motion System Design
+* 300x300x300mm (V2) or 300x300x190mm (V1) build space. Designed such that the Z-axis can be adjusted to your liking with no changes to the XY frame or toolchanging setup.
 * Core-XY layout for high-speed printing. Rapids of 20000 mm/min and higher with tuning.
 * [Flush-Form CoreXY Belt Pattern](http://wiki.doublejumpelectric.com/index.php?title=Flush-Form_CoreXY_Design). Upper and lower belts are laid out directly on top of each other, and belts only travel perpendicular to the frame. Belt-tensioning is done conveniently with two set-screws that adjust the motor locations along slots.
 * Designed with [Exact-Constraint machine-design principles](https://hackaday.com/2019/09/11/books-you-should-read-exact-constraint-machine-design-using-kinematic-principles/)
@@ -11,20 +30,20 @@
 * Documented with a comprehensive BOM and set of assembly instructions.
 
 
-## Tool-Changing
+#### Tool-Changing
 * Automatic Toolchanging System compatible with E3D tool plates
 * Sensored, torque-based locking system will lock down tool plates with a constant locking torque.
 
-## 3D Printing
+#### 3D Printing
 * Stellar print quality with direct-drive extruders. Jubilee can compete with systems at the $5K price range.
 * Multicolor Printing possible *without* the need for a prime tower made possible by firmware-driven purge and wipe commands between tool changes.
 * Slicer-agnostic. All the complexity of juggling tools is handled at the GCode firmware script level. Slicers need only change to a new tool by invoking a *T0*, *T1*, etc. command.
 
-## Extensibility
+#### Extensibility
 * User Extensible! Jubilee can accommodate custom tools and custom bed plates for specialized 3D-printing and uses beyond 3D printing. (See the Extending section)
 
-## Testing
+#### Testing
 * Cycle-tested. Jubilee has performed thousands of toolchanges flawlessly.
 
-## Legal
+#### Legal
 * Completely Open-Source with a CC-BY license. Make use of the Jubilee design in ways that suit you. (STLs, STEPs, and original Solidworks assemblies are included.)
