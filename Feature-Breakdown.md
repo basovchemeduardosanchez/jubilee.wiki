@@ -8,7 +8,7 @@ Jubilee has two stable versions. V1 was the original design, released on Thingiv
 
 **Important Note**: Several wiki hyperlinks point directly to part files, such as STLs, etc. As of Jan 15, 2020, those files will directly point to V2 files, not V1 files. (This is a drawback of Github wikis, as they cannot be easily _versioned_ and paired with versions of the native repository.)
 
-## V2-only Features
+### V2-only Features
 * Increased Y dimension to accommodate bulkier tools and their fan shrouds.
 * Increased Z dimension for a total of 300x300x300 build space, increased from 300x300x190mm
 * Easier to assemble than V1 with some design simplifications.
