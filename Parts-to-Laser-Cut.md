@@ -1,9 +1,8 @@
 ## Kits
-If you don't have laser cutter access, don't fret! All laser cut parts are now offered as kits from SeeMeCNC
-* [Delrin Piece Kit](https://www.seemecnc.com/products/jubilee-laser-cut-delrin-piece-kit?_pos=5&_sid=7b3936e60&_ss=r)
-* [Acrylic Back Panel](https://www.seemecnc.com/products/jubilee-back-side-panel?_pos=2&_sid=7b3936e60&_ss=r)
-* [Acrylic Ethernet-Side Side Panel](https://www.seemecnc.com/products/jubilee-ethernet-side-panel?_pos=3&_sid=7b3936e60&_ss=r)
-* [Acrylic 120v Plug Side Panel](https://www.seemecnc.com/products/jubilee-120v-side-panel?_pos=1&_sid=7b3936e60&_ss=r)
+All laser cut parts for Jubilee V1 are now offered as kits from [SeeMeCNC](seemecnc.com).
+
+## Laser Cutting Services
+Additionally, you can send the DXF files for all panels to a service that can laser cut things for you. Here's a [list of places](https://www.keebtalk.com/t/list-of-laser-cutting-services/2500) that can perform this service.
 
 
 ## Laser Cutter Hardware
