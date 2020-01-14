@@ -25,9 +25,7 @@ If you are unsure, using the offset files is probably your best bet.
 * 2x Back Pulley Reinforcement Plate
 * 2x Crossbar Pulley Reinforcement Plate
 * 2x Motor Pulley Reinforcement Plate
-
-### 3/32nd in. Delrin
-* 1x Spring Slide Face 
+ 
 ### 1/8th in. Delrin
 * 2x Compression Flexure *per tool*
 
