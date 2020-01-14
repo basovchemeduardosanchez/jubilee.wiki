@@ -5,12 +5,8 @@ All laser cut parts for Jubilee V1 are now offered as kits from [SeeMeCNC](seeme
 Additionally, you can send the DXF files for all panels to a service that can laser cut things for you. Here's a [list of places](https://www.keebtalk.com/t/list-of-laser-cutting-services/2500) that can perform this service.
 
 
-## Laser Cutter Hardware
-### Cutting Delrin
-You will need at least a 60W CO2 laser cutter to cut through 1/8th in. Delrin in a single pass. For lower power lasers, multiple passes are needed. Also ensure that your fumes are being extracted properly as cutting Delrin releases small amounts of formaldehyde.
-
-### Cutting Acrylic
-You will need at least a 40W laser cutter to cut through 1/8th in. Acrylic in a single pass. You will also need a bed that can accommodate a 24x24 piece of sheet stock.
+## Laser Cutter Hardware Requirements
+You will need at least a 40W CO2 laser cutter to cut through 1.57mm (1/16th in.) Delrin and 3mm (~1/8th in.) Acrylic in a single pass. For lower power lasers, multiple passes are needed. Also ensure that your fumes are being extracted properly as cutting Delrin releases small amounts of formaldehyde. You will also need a laser bed that can accommodate a 24x24 piece of sheet stock.
 
 ### Notes on File Types
 Two types of file versions are available:
