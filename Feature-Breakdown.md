@@ -19,7 +19,7 @@ Jubilee has two stable versions. V1 was the original design, released on Thingiv
 ## Common Features to both platforms:
 
 ### Mechanical Motion System Design
-* 300x300x300mm (V2) or 300x300x190mm (V1) build space. Designed such that the Z-axis can be adjusted to your liking with no changes to the XY frame or toolchanging setup.
+* Designed such that the Z-axis can be adjusted to your liking with no changes to the XY frame or toolchanging setup.
 * Core-XY layout for high-speed printing. Rapids of 20000 mm/min and higher with tuning.
 * [Flush-Form CoreXY Belt Pattern](http://wiki.doublejumpelectric.com/index.php?title=Flush-Form_CoreXY_Design). Upper and lower belts are laid out directly on top of each other, and belts only travel perpendicular to the frame. Belt-tensioning is done conveniently with two set-screws that adjust the motor locations along slots.
 * Designed with [Exact-Constraint machine-design principles](https://hackaday.com/2019/09/11/books-you-should-read-exact-constraint-machine-design-using-kinematic-principles/)
