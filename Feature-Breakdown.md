@@ -36,7 +36,7 @@ Jubilee has two stable versions. V1 was the original design, released on Thingiv
 
 #### 3D Printing
 * Stellar print quality with direct-drive extruders. Jubilee can compete with systems at the $5K price range.
-* Multicolor Printing possible *without* the need for a prime tower made possible by firmware-driven purge and wipe commands between tool changes.
+* Multicolor Printing possible *without* the need for a prime tower made possible by firmware-driven purge and wipe commands between tool changes. (This feature requires quite a bit of tuning to get working.)
 * Slicer-agnostic. All the complexity of juggling tools is handled at the GCode firmware script level. Slicers need only change to a new tool by invoking a *T0*, *T1*, etc. command.
 
 #### Extensibility
