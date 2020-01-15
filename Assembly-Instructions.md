@@ -32,3 +32,6 @@ Tools may be assembled out-of-order at any time.
 ## Electronics
 To be written!
 Stay tuned for a wiring diagram, wire harness lengths, pictures, and more! (Or help us by contributing them back!)
+
+## Tuning
+When you are done with the asssembly, follow the tuning instructions listed on the sidebar.
