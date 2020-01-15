@@ -1,4 +1,4 @@
-This page assumes you are connecting to Jubilee via an Ethernet connection, and it will guide you to setting up a machine with a fixed ip address.
+This page assumes you are connecting to Jubilee via an Ethernet connection, and it will guide you to setting up a machine with a fixed ip address. We connect using this [USB-to-Ethernet Dongle](https://www.amazon.com/dp/B00M77HMU0/ref=vp_m_pb_hdqs_lp_B00AQM8586_pd?_encoding=UTF8&pd_rd_i=B00M77HMU0&pd_rd_w=vMpXz&pf_rd_p=8a525c37-da06-486f-a270-5b6189e34cb1&pf_rd_r=b0bf4f97-5041-437b-9bed-4f4205049680&pd_rd_r=b0bf4f97-5041-437b-9bed-4f4205049680&pd_rd_wg=S9G9L&th=1&psc=1)
 
 ## Prerequisites
 In Jubilee's *config.g* file, you must first set a fixed IP address.
