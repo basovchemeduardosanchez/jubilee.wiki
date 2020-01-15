@@ -4,7 +4,7 @@ When you first open Prusa Slicer, the Configuration Assistant pops up.  Click "N
 
 #### How to import the PrusaSlicer config
 
-1. Save the [PrusaSlicer](https://raw.githubusercontent.com/machineagency/jubilee/master/software/slicer_settings/prusa_slic3r/jubilee_prusa_slicer_config_bundle.ini) config to a folder on your computer (**NOTE:** make sure the file is saved with the file extension `.ini`)
+1. Save the [PrusaSlicer config](https://raw.githubusercontent.com/machineagency/jubilee/master/software/slicer_settings/prusa_slic3r/jubilee_prusa_slicer_config_bundle.ini) to a folder on your computer (**NOTE:** make sure the file is saved with the file extension `.ini`)
 2. Open the PrusaSlicer application
 3. From the application menu, select: _File > Import > Import Config_
 4. Select your saved config file
