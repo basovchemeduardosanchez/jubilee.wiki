@@ -13,8 +13,8 @@ Jubilee has two stable versions. V1 was the original design, released on Thingiv
 * Increased Z dimension for a total of 300x300x300 build space, increased from 300x300x190mm
 * Easier to assemble than V1 with some design simplifications.
 * Marginally cheaper than V1 with a new [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1RrKvSjlSwJJhJ7NcbSV6iJUv0X0/edit#gid=0)
-* Detailed Space Specifications for adding custom tools presented in this [Tool Interface Diagram](https://github.com/machineagency/jubilee/blob/dev/jubilee_2.0/extensions/tool_interface_diagram.pdf)
-* For a play-by-play view of V2 vs V1, see the [changelog file](https://github.com/machineagency/jubilee/blob/dev/jubilee_2.0/CHANGELOG.md).
+* Detailed Space Specifications for adding custom tools presented in this [Tool Interface Diagram](https://github.com/machineagency/jubilee/blob/master/extensions/tool_interface_diagram.pdf)
+* For a play-by-play view of V2 vs V1, see the [changelog file](https://github.com/machineagency/jubilee/blob/master/CHANGELOG.md).
 
 ## Common Features to both platforms:
 
