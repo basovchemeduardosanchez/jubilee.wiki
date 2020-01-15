@@ -24,10 +24,10 @@
 * [Firmware Configuration]
 
 ## Tuning Jubilee
+* [Connecting to Jubilee](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee)
 * [Dialing in Parking Post Locations]
 * [Bed Heater Tuning](https://github.com/machineagency/jubilee/wiki/Bed-Heater-Tuning)
 * [Extruder Heater Tuning](https://github.com/machineagency/jubilee/wiki/Extruder-Heater-Tuning)
-* [Connecting to Jubilee](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee)
 * [Setting Tool Offsets](https://github.com/machineagency/jubilee/wiki/Setting-Tool-Offsets)
 
 ## Using Jubilee
