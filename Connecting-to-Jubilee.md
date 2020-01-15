@@ -23,6 +23,8 @@ You're setup! Power up the machine, open a browser, and navigate to the machine'
 
 ## on Mac
 
+TODO: _add how to set network config for usb-to-ethernet dongle on MacOS_
+
 ## on Ubuntu:
 If you have a usb-to-ethernet dongle, plug it in now.
 Open your network settings and click on the gear near the wired connection that corresponds to the dongle.
