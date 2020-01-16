@@ -1,3 +1,5 @@
+The [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1RrKvSjlSwJJhJ7NcbSV6iJUv0X0/edit#gid=0) assumes configuring Jubilee for 3D printing with two tool heads. Options for other parts exist, though, and they are listed here. Check back as this list grows with new upgrades.
+
 ### Electronics Options
 * Duet2 + Duex5
     * this is the default in the V2 BOM
