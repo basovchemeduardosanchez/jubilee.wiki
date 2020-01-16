@@ -4,7 +4,7 @@ For the mechanical assembly, all subassemblies are detailed with step-by-step vi
 ### Pre-requisite Knowledge
 * [How to install Heat-Set Inserts via the *Plate Press* Technique](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/)
 * [How to use an Arbor Press]
-* If you're unfamiliar with the names of nuts and bolts, print this [Fastener Reference Sheet](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/vitamin_reference_sheet.pdf) at 100% scale for an easy sanity check.
+* Tip: print this [Fastener Reference Sheet](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/vitamin_reference_sheet.pdf) at 100% scale for an easy sanity check.
 
 ### Frame Assembly Instructions
 The instructions must be completed sequentially from *Section 1* to *Section 3*. Instructions in the same section don't depend on each other, so they can be done at the same time with a friend.
