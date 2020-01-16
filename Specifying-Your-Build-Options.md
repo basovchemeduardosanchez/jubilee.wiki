@@ -2,13 +2,13 @@ The [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1R
 
 ### Electronics Options
 * Duet2 + Duex5
-    * this is the default in the V2 BOM
+    * this is the default in the V2 shopping list
 * Duet3 + Raspi +  2 Duet Expander Boards
     * this is not yet officially supported with a config file, but the back panel has a hole pattern to accomodate these boards.
 
 ### Bed Options
 * MIC6 Aluminum Plate with embedded magnets
-    * this is the default in the V2 BOM.
+    * this is the default in the V2 shopping list.
 * Vanilla Non-magnetic MIC6 Aluminum Plate
     * this is especially handy for non-printing applications.
 
