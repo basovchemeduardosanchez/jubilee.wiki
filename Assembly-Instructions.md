@@ -4,7 +4,7 @@ For the mechanical assembly, all subassemblies are detailed with step-by-step vi
 ### Pre-requisite Knowledge
 * [How to install Heat-Set Inserts via the *Plate Press* Technique](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/)
 * [How to use an Arbor Press]
-* [Names of things]
+* [Fastener Reference Sheet](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/vitamin_reference_sheet.pdf)
 
 ### Frame Assembly Instructions
 The instructions must be completed sequentially from *Phase 1* to *Phase 2* to *Phase 3*. Instructions within the same "phase" don't depend on each other, so they can be done at the same time with a friend.
