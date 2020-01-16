@@ -7,20 +7,20 @@ For the mechanical assembly, all subassemblies are detailed with step-by-step vi
 * If you're unfamiliar with the names of nuts and bolts, print this [Fastener Reference Sheet](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/vitamin_reference_sheet.pdf) at 100% scale for an easy sanity check.
 
 ### Frame Assembly Instructions
-The instructions must be completed sequentially from *Phase 1* to *Phase 2* to *Phase 3*. Instructions in the same "phase" don't depend on each other, so they can be done at the same time with a friend.
+The instructions must be completed sequentially from *Section 1* to *Section 3*. Instructions in the same section don't depend on each other, so they can be done at the same time with a friend.
 
-#### Phase I
+#### Section I
 * [Outer Frame Assembly and Alignment](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/outer_frame_assembly_and_alignment.pdf)
 * [Toolchanger Lock Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/toolchanger_mechanism/toolchanger_lock_assembly_instructions.pdf)
 * [Toolchanger Carriage Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/toolchanger_mechanism/toolchanger_carriage_assembly_instructions_draft.pdf)
 * [Build Plate Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/build_plate_assembly.pdf)
 
-#### Phase 2
+#### Section 2
 * [Lower Frame Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/lower_frame_assembly.pdf)
 * [CoreXY Frame Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/corexy_frame_assembly_instructions.pdf)
 * [Duet 2 Back Panel Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/duet2_electronics_panel_assembly.pdf) or [Duet 3 Back Panel Assembly]
 
-#### Phase 3
+#### Section 3
 * [Z Axis Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/z_axis_assembly.pdf)
 
 ### Tools
