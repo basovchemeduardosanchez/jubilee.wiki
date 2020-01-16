@@ -10,7 +10,7 @@
 * Vanilla Non-magnetic MIC6 Aluminum Plate
     * this is especially handy for non-printing applications.
 
-## Extruder Options
+### Extruder Options
 * The [Default Extruder](https://github.com/machineagency/jubilee/tree/master/cads/tools/direct_drive_bondtech_groovemount_extruder) can accommodate an E3D V6 (default) or Volcano nozzle without adjusting the heights of other components.
 
 
