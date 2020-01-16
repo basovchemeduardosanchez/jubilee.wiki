@@ -6,7 +6,7 @@
 * [Project Goals](https://github.com/machineagency/jubilee/wiki/Project-Goals)
 
 ## Building Jubilee
-* [Specifying your Build Options]
+* [Specifying Your Build Options](https://github.com/machineagency/jubilee/wiki/Specifying-Your-Build-Options)
 * [Getting Parts](https://github.com/machineagency/jubilee/wiki/Getting-Parts)
     * [Parts to Buy](https://github.com/machineagency/jubilee/wiki/Parts-to-Buy)
     * [Parts to 3D Print](https://github.com/machineagency/jubilee/wiki/Parts-to-3D-Print)
