@@ -7,7 +7,7 @@ For the mechanical assembly, all subassemblies are detailed with step-by-step vi
 * If you're unfamiliar with the names of nuts and bolts, print this [Fastener Reference Sheet](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/vitamin_reference_sheet.pdf) at 100% scale for an easy sanity check.
 
 ### Frame Assembly Instructions
-The instructions must be completed sequentially from *Phase 1* to *Phase 2* to *Phase 3*. Instructions within the same "phase" don't depend on each other, so they can be done at the same time with a friend.
+The instructions must be completed sequentially from *Phase 1* to *Phase 2* to *Phase 3*. Instructions in the same "phase" don't depend on each other, so they can be done at the same time with a friend.
 
 #### Phase I
 * [Outer Frame Assembly and Alignment](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/outer_frame_assembly_and_alignment.pdf)
