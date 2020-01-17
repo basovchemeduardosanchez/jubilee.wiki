@@ -1,5 +1,6 @@
 This page assumes you are connecting to Jubilee via an Ethernet connection, and it will guide you to setting up a machine with a fixed ip address. We connect using this [USB-to-Ethernet Dongle](https://www.amazon.com/dp/B00M77HMU0/ref=vp_m_pb_hdqs_lp_B00AQM8586_pd?_encoding=UTF8&pd_rd_i=B00M77HMU0&pd_rd_w=vMpXz&pf_rd_p=8a525c37-da06-486f-a270-5b6189e34cb1&pf_rd_r=b0bf4f97-5041-437b-9bed-4f4205049680&pd_rd_r=b0bf4f97-5041-437b-9bed-4f4205049680&pd_rd_wg=S9G9L&th=1&psc=1).
 
+
 ## Prerequisites
 In Jubilee's *config.g* file, you must first set a fixed IP address.
 ```
@@ -8,6 +9,8 @@ M554 192.168.1.3                        ; Gateway
 M553 P255.255.255.0                     ; Netmask
 ```
 This is already done for you in the [default config](https://github.com/machineagency/jubilee/blob/master/software/duet_config_files/sys/config.g) file.
+
+From here, there are separate instructions for [Windows](https://github.com/machineagency/jubilee/blob/master/software/duet_config_files/sys/config.g), [Mac](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee#on-mac), and [Linux](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee#on-ubuntu).
 
 ## on Windows:
 If you have a usb-to-ethernet dongle, plug it in now.
