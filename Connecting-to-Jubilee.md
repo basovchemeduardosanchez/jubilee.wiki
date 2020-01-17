@@ -7,7 +7,7 @@ M552 P192.168.1.2 S1                    ; Use Ethernet with a static IP
 M554 192.168.1.3                        ; Gateway
 M553 P255.255.255.0                     ; Netmask
 ```
-This is already done for you in the [default config.g](https://github.com/machineagency/jubilee/blob/master/software/duet_config_files/sys/config.g) file.
+This is already done for you in the [default config](https://github.com/machineagency/jubilee/blob/master/software/duet_config_files/sys/config.g) file.
 
 ## on Windows:
 If you have a usb-to-ethernet dongle, plug it in now.
