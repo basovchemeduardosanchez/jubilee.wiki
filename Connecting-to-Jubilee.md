@@ -15,6 +15,14 @@ Open the Control Panel. Select _Network and Internet_ and click on _Change adapt
 
 Right-Click on the network adapter for this dongle and select _Properties_.
 
+Select Internet Protocol Version 4 (TCP/IPv4).
+
+Click the Properties button.
+
+![](https://i3g4v6w8.stackpathcdn.com/wp-content/uploads/2017/09/ethernet0-properties-windows-10.jpg)
+
+Select Use the following IP address.
+
 Set the IP Address to __192.168.1.3__. (You can also change it to whatever you like, provided that this setting matches the _Gateway_ setting of the config file.) Set the netmask to __255.255.255.0__. Leave the gateway blank.
 
 Exit this window and the control panel. 
