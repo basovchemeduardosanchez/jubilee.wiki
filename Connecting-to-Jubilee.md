@@ -10,7 +10,7 @@ M553 P255.255.255.0                     ; Netmask
 ```
 This is already done for you in the [default config](https://github.com/machineagency/jubilee/blob/master/software/duet_config_files/sys/config.g) file.
 
-From here, there are separate instructions for [Windows](https://github.com/machineagency/jubilee/blob/master/software/duet_config_files/sys/config.g), [Mac](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee#on-mac), and [Linux](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee#on-ubuntu).
+From here, there are separate instructions for [Windows](https://github.com/machineagency/jubilee/blob/master/software/duet_config_files/sys/config.g), [Mac](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee#on-mac), and [Ubuntu Linux](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee#on-ubuntu).
 
 ## on Windows:
 If you have a usb-to-ethernet dongle, plug it in now.
