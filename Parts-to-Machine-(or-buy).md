@@ -6,7 +6,7 @@ The following parts must be machined:
 However, some vendors can either machine these parts for you, or they now carry them as a stock part.
 
 ### The Twist Lock
-The E3D twist lock shaft was modified to be compatible with the specifications presented in the [E3D ToolChanger](https://github.com/e3donline/ToolChanger). However, as it has slightly different features because the underlying system operates differently, it is a distinct part.
+The twist lock shaft was modified to be compatible with the specifications presented in the [E3D ToolChanger](https://github.com/e3donline/ToolChanger). However, as it has slightly different features because the underlying system operates differently, it is a distinct part.
 
 This part is available from both Joshua Vasquez via [Tindie](https://www.tindie.com/products/doublejumpelectric/jubilee-style-twist-lock-assembly/) and soon from SeeMeCNC.
 
