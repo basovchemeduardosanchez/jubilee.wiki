@@ -1,0 +1,6 @@
+These instructions assume you have a way to connect a MicroSD card to your computer, such as with an [adapter](https://www.amazon.com/s?k=micro+sd+card+adapter&ref=nb_sb_noss_2). If you do not have such a connection, you will need to establish an ethernet connection by applying the settings over the USB connection first and then uploading the config files over ethernet. Those instructions are [in Duet3d's documentation](https://duet3d.dozuki.com/Guide/1.\)+Getting+Connected+to+your+Duet/7). (Note that this second option is substantially more difficult.)
+
+## Connecting and Uploading Files
+Configuring a "Jubilee" style machine on the Duet controller is a matter of simply replacing the controllers "blank" configuration with the Jubilee configuration. Unplug the Duet2's MicroSD card and plug it into your computer.
+
+Open the SD card's file system. Overwrite all files in the *sys* and *macros* folders with Jubilee's [sys](https://github.com/machineagency/jubilee/tree/master/software/duet_config_files/sys) and [macros](https://github.com/machineagency/jubilee/tree/master/software/duet_config_files/macros) folder contents from the repository.
