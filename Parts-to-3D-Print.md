@@ -9,7 +9,7 @@ Most parts will work with the following print settings:
 
 However, exceptions do exist! Please check the breakdown below for exceptions.
 
-Note that parts that peel off the bed with a small curl cannot be used. They must stick to the bed such that they remain flat.
+Note that **parts that peel off the bed with a small curl cannot be used**. They must stick to the bed such that they remain flat.
 
 Other materials, such as PETG, may also work. We welcome feedback on various materials if others find them successful.
 
