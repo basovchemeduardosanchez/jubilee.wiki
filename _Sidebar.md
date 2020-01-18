@@ -18,7 +18,7 @@
 * [Assembly Tools](https://github.com/machineagency/jubilee/wiki/Assembly-Tools)
 * [Assembly Instructions](https://github.com/machineagency/jubilee/wiki/Assembly-Instructions)
 * [Wiring](https://github.com/machineagency/jubilee/wiki/Wiring)
-* [Uploading Firmware Configuration]
+* [Configuring the Duet Controller](https://github.com/machineagency/jubilee/wiki/Configuring-the-Duet-Controller)
 
 ## Tuning Jubilee
 * [Connecting to Jubilee](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee)
