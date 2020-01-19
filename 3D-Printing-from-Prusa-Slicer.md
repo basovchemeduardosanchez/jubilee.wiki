@@ -11,12 +11,16 @@ When you first open Prusa Slicer, the Configuration Assistant pops up.  Click "N
 
 If your config loaded correctly, you should now see the Jubilee printer listed under user presets in the PrusaSlicer settings menus. 
 
-## Configuring a print
+## Getting the machine ready for printing.
 
-Turn on Jubilee, warm up the printer to printing temp (60C for PLA), and wait 2 minutes. Then home the machine.
+Ensure the bed plate is installed and clear of debris.
+
+Turn on Jubilee and home the machine. 
 
 ### Monochrome Printing
-TODO: write this
+TODO: write the section on selecting slicer settings.
+
+Start your GCode file with the upload-and-start button on the Duet UI.
 
 ### Multimaterial Printing
 TODO: write this
