@@ -34,7 +34,6 @@ Other materials, such as PETG, may also work. We welcome feedback on various mat
 * 1x [short_motor_corner_plate_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/short_motor_corner_plate_spacer.STL)
 * 2x [small_leadscrew_retainer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/small_leadscrew_retainer.STL)
 * 1x [tall_motor_corner_plate_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/tall_motor_corner_plate_spacer.STL)
-* 3x [z_motor_offset_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/z_motor_offset_plate.STL)
 * 3x [z_thrust_bearing_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/z_thrust_bearing_spacer.STL)
 
 ### Extruder-Specific Frame Parts
