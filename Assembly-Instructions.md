@@ -9,16 +9,19 @@ For the mechanical assembly, all subassemblies are detailed with step-by-step vi
 ### Frame Assembly Instructions
 The instructions must be completed sequentially from *Section 1* to *Section 3*. Instructions in the same section don't depend on each other, so they can be done at the same time with a friend.
 
+#### Part Prep
+* [Heat Set Insert Installation]
+
 #### Section I
 * [Outer Frame Assembly and Alignment](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/outer_frame_assembly_and_alignment.pdf)
 * [Toolchanger Lock Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/toolchanger_mechanism/toolchanger_lock_assembly_instructions.pdf)
 * [Toolchanger Carriage Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/toolchanger_mechanism/toolchanger_carriage_assembly_instructions_draft.pdf)
 * [Build Plate Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/build_plate_assembly.pdf)
+* [Duet 2 Back Panel Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/duet2_electronics_panel_assembly.pdf) or [Duet 3 Back Panel Assembly]
 
 #### Section 2
 * [Lower Frame Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/lower_frame_assembly.pdf)
 * [CoreXY Frame Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/corexy_frame_assembly_instructions.pdf)
-* [Duet 2 Back Panel Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/duet2_electronics_panel_assembly.pdf) or [Duet 3 Back Panel Assembly]
 
 #### Section 3
 * [Z Axis Assembly](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/z_axis_assembly.pdf)
