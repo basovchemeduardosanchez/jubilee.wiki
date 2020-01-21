@@ -37,7 +37,7 @@
 * [Avoiding Loose Screws]
 
 ## Extending Jubilee
-* [Guidelines for Extension]
+* [Guidelines for Extension](https://github.com/machineagency/jubilee/wiki/Guidelines-for-Extension)
 ### Extruder Tools
 * [Bondtech Direct-Drive Extruder]
 * [E3D Hemera]
