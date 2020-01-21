@@ -10,7 +10,7 @@ For the mechanical assembly, all subassemblies are detailed with step-by-step vi
 The instructions must be completed sequentially from *Section 1* to *Section 3*. Instructions in the same section don't depend on each other, so they can be done at the same time with a friend.
 
 #### Part Prep
-* [Heat Set Insert Installation]
+* [Heat Set Insert Installation](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/parts_with_inserts.pdf)
 
 #### Section I
 * [Outer Frame Assembly and Alignment](https://github.com/machineagency/jubilee/blob/master/assembly_instructions/frame/outer_frame_assembly_and_alignment.pdf)
