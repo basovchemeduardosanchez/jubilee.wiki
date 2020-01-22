@@ -1,27 +1,25 @@
-The [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1RrKvSjlSwJJhJ7NcbSV6iJUv0X0/edit#gid=0) assumes configuring Jubilee for 3D printing with two tool heads. Options for other parts exist, though, and they are listed here. Check back as this list grows with new upgrades.
+The [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1RrKvSjlSwJJhJ7NcbSV6iJUv0X0/edit#gid=0) assumes configuring Jubilee for 3D printing with two tool heads, but some alternate parts might be better for different use cases. All options are listed below, and options labeled as __default__ are present in this shopping list.
 
 ## Frame Configuration
 ### Electronics Options
-* Duet2 + Duex5
-    * this is the default in the V2 shopping list
+* **Default:** Duet2 + Duex5
 * Duet3 + Raspi +  2 Duet Expander Boards
     * this is not yet officially supported with a config file, but the back panel has a hole pattern to accomodate these boards.
 
 ### Bed Options
-* MIC6 Aluminum Plate with embedded magnets
-    * this is the default in the V2 shopping list.
+* **Default:** MIC6 Aluminum Plate with embedded magnets
+    * This bed plate should be fine operating at temperatures between 120 and 150C. Check your vendor for this limit.
 * MIC6 Aluminum Plate BYOM (Bring your own magnets) Style
     * This plate has pockets for magnets, but you will need to supply your own magnets
 * Plain MIC6 Aluminum Plate
     * this is especially handy for non-printing applications.
 
 ### Crossbar Options
-* 6mm Carbon Fiber Crossbar
-    * This is the default in the V2 shopping list.
+* **Default:** 6mm Carbon Fiber Crossbar
     * Light and stiff. This option is for extremely fast rapid movement and ideal for printing materials that do not require a heated chamber.
     * ~60 grams
     * Top Speed: 20000 - 30000 mm/min.
-* **Coming Soon:** Aluminum Crossbar
+* **[Coming Soon]** Aluminum Crossbar
     * a pocketed aluminum crossbar, enabling the machine to carry heavier tools and operate at higher temperatures without warping.
     * ~140 grams
     * Top Speed: 15000 - 20000 mm/min.
@@ -34,8 +32,6 @@ The [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1R
 ## Planned Upgrades
 * [Metal Corner Plates]
     * These corner plates are stiffer and have the added benefit of acting like heatsinks for the XY motors.
-* [Aluminum Crossbar]
-    * An aluminum crossbar may be slightly heavier but would also have a similar coefficient of thermal expansion as the metal MGN12 X-axis rail. As a result, heating up the inside of the chamber would not cause the crossbar to warp.
 * [Hemera Extruder Tool]
 * [9mm Belt Upgrade]
 * [E3D Tool Plate Style Bondtech Extruder] comparable to the default extruder
