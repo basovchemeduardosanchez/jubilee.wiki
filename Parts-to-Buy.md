@@ -9,14 +9,6 @@ Purchased parts for Jubilee are broken down into multiple shopping lists
 ## Warnings About Cutting Your Own Extrusions
 The shopping list specifies that the 2020 extrusions be cut-to-length by the vendor Misumi. This choice is intentional because Misumi can cut parts better (typically within +/- 0.1mm) than most Jubilee builders can without specialized tools. Later sections of the instructions also assume that extrusions of the same length *are actually the same length*; otherwise the squaring techniques in the instructions will not work. Long-story short: don't cut the extrusions yourself unless you have a highly repeatable cutting setup.
 
-## Bed Plate and Flex Plate Options
-The bed plate can be either [machined yourself](https://github.com/machineagency/jubilee/wiki/Parts-to-Machine-(or-buy)#the-bed-plate) or purchased from 713maker.com. The purchase options are as follows.
-
-* [MIC6 Aluminum Bed Plate](https://713maker.com/jubilee/jubilee-heated-bed). Note that to use a magnetic flexplate you will need to additionally purchase the [12" x 12" Buildtak Flexplate System]()
-* [MIC6 Aluminum Bed Plate with Integrated Magnets](https://713maker.com/jubilee/jubilee-magnetic-heated-bed). The following flex plates are compatible:
-    * [Spare BuildTak Flexplate (12" x 12")](https://www.buildtak.com/product/flexplate-surface/).
-    * [Energetic3D](https://energetic3d.aliexpress.com/store/4542004?spm=a2g0s.9042311.0.0.c10a4c4d784nwo). For the correct size bed plate, order a 310x310mm size *but specify 305x305mm in the order comments section*. These plates are thinner and have less holding force than Buildtak, but they are perfectly functional.
-    * [Fablam Flexplate](https://www.seemecnc.com/products/fablam-flex-spring-steel-bed-plate-for-jubilee?_pos=10&_sid=03e741d40&_ss=r) from SeeMeCNC.
 
 ## Jubilee Component Vendors
 Some small-scale manufacturers and part vendors are either reselling Jubilee's hard-to-make parts, consolidating parts into kits, or selling modified parts from the stock model. These vendors are:
