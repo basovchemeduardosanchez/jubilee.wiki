@@ -13,7 +13,7 @@ This part is available from both Joshua Vasquez via [Tindie](https://www.tindie.
 ### The Bed Plate
 The bed plate is made from 6.35mm thick MIC6 Aluminum, colloquially known as *cast tool plate*. This tool plate arrives *surfaced*, meaning that it is extremely flat to a high degree of specification. MIC6 Aluminum also thermally expands evenly when heated, which means the plate will not warp when heated with a silicone mat as is common for 3D printers.
 
-If you machine the bed plate yourself, you can purchase a 14in. x 14in. x 1/4in. sheet of cast tool plate from [Midwest Steel Supply](https://www.midweststeelsupply.com/store/castaluminumplateatp5) or [OnlineMetals](https://www.onlinemetals.com/en/buy/aluminum/0-25-aluminum-plate-cast/pid/7808). Please refer to the[dimensioned drawing](https://github.com/machineagency/jubilee/wiki/Parts-to-Machine-(or-buy)#the-bed-plate) for hole features.
+If you machine the bed plate yourself, you can purchase a 14in. x 14in. x 1/4in. sheet of cast tool plate from [Midwest Steel Supply](https://www.midweststeelsupply.com/store/castaluminumplateatp5) or [OnlineMetals](https://www.onlinemetals.com/en/buy/aluminum/0-25-aluminum-plate-cast/pid/7808). Please refer to the [dimensioned drawing](https://github.com/machineagency/jubilee/wiki/Parts-to-Machine-(or-buy)#the-bed-plate) for hole features.
 
 #### Purchasing Options
 
