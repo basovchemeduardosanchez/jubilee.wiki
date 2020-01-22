@@ -1,6 +1,6 @@
 Purchased parts for Jubilee are broken down into multiple shopping lists
 * (Current) Jubilee V2
-  * [V2 Frame Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1RrKvSjlSwJJhJ7NcbSV6iJUv0X0/edit#gid=0) (~$1550)
+  * [V2 Frame Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1RrKvSjlSwJJhJ7NcbSV6iJUv0X0/edit#gid=0) (~$1540)
   * [V2 2x Direct Drive Extruder Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1RrKvSjlSwJJhJ7NcbSV6iJUv0X0/edit#gid=1147514731) (~$200 per tool)
 * (Deprecated) Jubilee V1
   * [V1 Frame Shopping List](https://docs.google.com/spreadsheets/d/1gq5yLxlfPtb3yrGsuXR_ZLhAFGB77CzGvfcWYyYIvT4/edit#gid=0) (~$1550)
