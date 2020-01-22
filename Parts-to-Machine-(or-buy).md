@@ -32,4 +32,5 @@ The purchase options are as follows.
 ### The Crossbar
 The crossbar carries the X-axis rail and the tool carriage. The current revision is made from a 6mm thick plain-weave carbon fiber panel. Because the crossbar length is relatively short, and because Jubilee is not currently fully-enclosed, it does not experience warping issues from thermal expansion when the system heats up. Fully-enclosed systems will need their crossbars to be made from a different material that thermally expands more evenly with the attached X-rail when heated.
 
-This part can be made for $50-$60 from cncmadness.com. Simply email them with an attached [DXF file](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/machined_parts/crossbar/crossbar_6mm_for_350mm_mgn12_rail.DXF) to request that this part be made out of **6mm carbon fiber plain-weave**.
+#### Purchasing Options
+* This part can be made for $50-$60 from cncmadness.com. Simply email them with an attached [V2 DXF file](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/machined_parts/crossbar/crossbar_6mm_for_400mm_mgn12_rail.DXF) to request that this part be made out of **6mm carbon fiber plain-weave**.
