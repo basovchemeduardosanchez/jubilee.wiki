@@ -10,7 +10,7 @@ The [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1R
 ### Bed Options
 * MIC6 Aluminum Plate with embedded magnets
     * this is the default in the V2 shopping list.
-* MIC6 Aluminum Plate BYOM (Bring your own magnets) style
+* MIC6 Aluminum Plate BYOM (Bring your own magnets) Style
     * This plate has pockets for magnets, but you will need to supply your own magnets
 * Plain MIC6 Aluminum Plate
     * this is especially handy for non-printing applications.
