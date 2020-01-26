@@ -5,7 +5,7 @@ Most parts will work with the following print settings:
 * 6 perimeter layers (This is especially critical for parts that have heat-set inserts)
 * 20% infill
 * printable in the provided orientations
-* outer layer first
+* outer perimeter layer first
 * 2-3mm brim recommended, but not required
 
 However, exceptions do exist! Please check the breakdown below for exceptions.
