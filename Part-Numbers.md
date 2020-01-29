@@ -7,4 +7,41 @@ Within a company, part numbers help teams communicate with each other. Jubilee's
 * **Specificity.** Jubilee's parts are manufactured and sold by a variety of parties. Having part numbers stamped on these parts helps Jubilee builders understand where their parts came from and whether or not there are differences between vendors. As the project builds a relationship with manufacturers, Jubilee builders will be able to request machined parts by a specifying the part number. Finally, Jubilee has a variety of alternate/upgraded parts. If Jubilee builders are troubleshooting issues with their machine, folks in the community can get a sense of "what version" of Jubilee is having this issue by asking for part numbers.
 
 * **Part Configurability.** Some of Jubilee's 3D-modeled parts (like the tool posts) are parametric and have a variety of configurations. Giving these configurations unique part numbers helps Jubilee builders identify exactly what configuration of a part they have.
+
 ## Part Numbering Scheme
+The part numbering scheme is as follows:
+
+**[subassembly] - [part id + params] - [revision] - [fab process + material] - [who fabricated it]**
+
+For 3D printed parts, only the short numbering scheme will be used.
+
+**[subassembly] - [part id + params] - [revision]**
+
+Here's the breakdown of what these mean.
+
+* **[subassembly]** what lowest-level subassembly does this belong to?
+    * 00 top level assembly
+    * 01 corexy frame assembly
+    * 02 toolchanger elastic lock
+    * 03 electronics back panel
+    * 04 side panels
+    * 05 toolchanger carriage
+    * 06 Z axis assembly
+* **[part id + params]** 3-9 characters. (Uppercase) letters and numbers only. Try to keep these around 3 characters while the rest are reserved for parameters. Here are some common ones.
+    * **EXT409** -- extrusion of length 409mm
+    * **CRO** -- crossbar
+    * **BED** -- bed plate
+* **[revision]** two digits increasing from 0
+* **[fab process + material]**
+    * **M**achined
+        * 60**61** aluminum
+        * **K**100**S** aluminum cast tool plate
+        * **M**IC**6** aluminum cast tool plate
+        * **A**TP**5** aluminum cast tool plate
+    * 3D**P**rinted
+    * **L**aser cut
+* **[who fabricated it]** Optional if a machinist puts their logo on it. Here are some common ones
+    * **MIS**umi
+    * **713**Maker
+    * **S**ee**M**e**C**NC
+    * **M**andala **R**ose **W**orks
