@@ -16,47 +16,53 @@ Other materials, such as PETG, may also work. We welcome feedback on various mat
 
 
 ## Frame Printed Parts and Quantities
-* 1x [back_z_panel.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/back_z_panel.STL)
-* 2x [belt_clasp.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/belt_clasp.STL)
-* 1x [compact_leadscrew_retainer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/compact_leadscrew_retainer.STL)
-* 4x [corner_foot_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/corner_foot_plate.STL)
-* 1x [front_left_bed_coupling_lift.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/front_left_bed_coupling_lift.STL)
-* 1x [front_left_z_panel.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/front_left_z_panel.STL)
-* 1x [front_right_bed_coupling_lift.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/front_right_bed_coupling_lift.STL)
-* 1x [front_right_z_panel.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/front_right_z_panel.STL)
-* 1x [left_corner_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/left_corner_plate.STL)
+* 3x [z_thrust_bearing_spacer.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/z_thrust_bearing_spacer.STL)
+* 1x [back_z_motor_plate.STL](https://github.com/machineagency/jubilee/blob/dev/new_folder_structure/frame/fabrication_exports/3d_printed_parts/frame/back_z_motor_plate.STL)
+* 1x [front_left_z_motor_plate.STL](https://github.com/machineagency/jubilee/blob/dev/new_folder_structure/frame/fabrication_exports/3d_printed_parts/frame/front_left_z_motor_plate.STL)
+* 1x [front_right_z_motor_plate.STL](https://github.com/machineagency/jubilee/blob/dev/new_folder_structure/frame/fabrication_exports/3d_printed_parts/frame/front_right_z_motor_plate.STL)
+* 2x [belt_clasp.STL](https://github.com/machineagency/jubilee/blob/dev/new_folder_structure/frame/fabrication_exports/3d_printed_parts/frame/belt_clasp.STL)
+* 1x [front_left_leadscrew_retainer.STL](https://github.com/machineagency/jubilee/blob/dev/new_folder_structure/frame/fabrication_exports/3d_printed_parts/frame/front_left_leadscrew_retainer.STL)
+* 1x [front_right_leadscrew_retainer.STL](https://github.com/machineagency/jubilee/blob/dev/new_folder_structure/frame/fabrication_exports/3d_printed_parts/frame/front_right_leadscrew_retainer.STL)
+* 1x [back_leadscrew_retainer.STL](https://github.com/machineagency/jubilee/blob/dev/new_folder_structure/frame/fabrication_exports/3d_printed_parts/frame/back_leadscrew_retainer.STL)
+* 1x [back_right_foot.STL](https://github.com/machineagency/jubilee/blob/dev/new_folder_structure/frame/fabrication_exports/3d_printed_parts/frame/back_right_foot.STL)
+* 1x [back_left_foot.STL](https://github.com/machineagency/jubilee/blob/dev/new_folder_structure/frame/fabrication_exports/3d_printed_parts/frame/back_left_foot.STL)
+* 1x [front_right_foot.STL](https://github.com/machineagency/jubilee/blob/dev/new_folder_structure/frame/fabrication_exports/3d_printed_parts/frame/front_right_foot.STL)
+* 1x [front_left_foot.STL](https://github.com/machineagency/jubilee/blob/dev/new_folder_structure/frame/fabrication_exports/3d_printed_parts/frame/front_left_foot.STL)
+* 1x [front_left_bed_coupling_lift.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/front_left_bed_coupling_lift.STL)
+* 1x [front_right_bed_coupling_lift.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/front_right_bed_coupling_lift.STL)
+* 1x [back_bed_coupling_lift.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/back_bed_coupling_lift.STL)
+* 1x [left_motor_plate.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/left_motor_plate.STL)
+* 1x [right_motor_plate.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/right_motor_plate.STL)
+* 1x [left_motor_corner_plate_spacer.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/left_motor_corner_bracket_spacer.STL)
+* 1x [right_motor_corner_plate_spacer.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/right_motor_corner_bracket_spacer.STL)
+* 1x [left_double_pulley_corner_bracket.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/left_double_pulley_corner_bracket.STL)
     * print with support material
-* 1x [left_motor_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/left_motor_plate.STL)
-* 4x [printed_pulley_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/printed_pulley_spacer.STL)
-* 1x [rear_bed_coupling_lift.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/rear_bed_coupling_lift.STL)
-* 1x [right_corner_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/right_corner_plate.STL)
+* 1x [right_double_pulley_corner_bracket.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/right_double_pulley_corner_bracket.STL)
     * print with support material
-* 1x [right_motor_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/right_motor_plate.STL)
-* 1x [short_motor_corner_plate_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/short_motor_corner_plate_spacer.STL)
-* 2x [small_leadscrew_retainer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/small_leadscrew_retainer.STL)
-* 1x [tall_motor_corner_plate_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/tall_motor_corner_plate_spacer.STL)
-* 3x [z_thrust_bearing_spacer.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/z_thrust_bearing_spacer.STL)
+* 4x [printed_pulley_spacer.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/printed_pulley_spacer.STL)
+
+These links are still broken.
 
 ### Extruder-Specific Frame Parts
-* 1x [ooze_wiper.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/tools/direct_drive_bondtech_groovemount_extruder/ooze_wiper.STL) *per tool*
-* 1x [tool_cable_management_bracket.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/tools/direct_drive_bondtech_groovemount_extruder/tool_cable_management_bracket.STL) *per tool*
-* 1x [parking_post_base_55mm.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/tools/direct_drive_bondtech_groovemount_extruder/parking_post_base_55mm.STL) *per tool*
-* 1x [tool_holder_55mm.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/tools/direct_drive_bondtech_groovemount_extruder/tool_holder_55mm.STL) *per tool*
+* 1x [ooze_wiper.STL] *per tool*
+* 1x [tool_cable_management_bracket.STL] *per tool*
+* 1x [parking_post_base_55mm.STL] *per tool*
+* 1x [tool_holder_55mm.STL] *per tool*
 
 ## Toolchanger Parts and Quantities
-* 1x [carriage_back_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_back_plate.STL)
-* 1x [carriage_center_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_center_plate.STL)
-* 1x [carriage_coupler_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_coupler_plate.STL)
-* 1x [carriage_pulley.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_pulley.STL)
-* 1x [fixed_half_pulley.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/fixed_half_pulley.STL)
-* 1x [floating_half_pulley.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/floating_half_pulley.STL)
+* 1x [carriage_back_plate.STL]
+* 1x [carriage_center_plate.STL]
+* 1x [carriage_coupler_plate.STL]
+* 1x [carriage_pulley.STL]
+* 1x [fixed_half_pulley.STL]
+* 1x [floating_half_pulley.STL]
     * print with support material
-* 1x [lock_actuator_base_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/lock_actuator_base_plate.STL)
-* 1x [lock_actuator_motor_clip.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/lock_actuator_motor_clip.STL)
-* 1x [spring_guide_anchor_block.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/spring_guide_anchor_block.STL)
+* 1x [lock_actuator_base_plate.STL]
+* 1x [lock_actuator_motor_clip.STL]
+* 1x [spring_guide_anchor_block.STL]
 
 ## Fixture Parts and Quantities
-* 1x [coupling_plate_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/coupling_plate_pin_insertion_fixture.STL)
-* 1x [z_lift_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/z_lift_pin_insertion_fixture.STL)
-* 1x [z_lift_spring_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/z_lift_spring_pin_insertion_fixture.STL)
-* 8x [outer_frame_squaring_plate.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/assembly_fixtures/outer_frame_squaring_plate.STL)
+* 1x [coupling_plate_pin_insertion_fixture.STL]
+* 1x [z_lift_pin_insertion_fixture.STL]
+* 1x [z_lift_spring_pin_insertion_fixture.STL]
+* 8x [outer_frame_squaring_plate.STL]
