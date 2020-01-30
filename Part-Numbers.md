@@ -33,7 +33,7 @@ Here's the breakdown of what these mean.
     * 08 Z axis assembly
 * **[part id + params]** 3-9 characters. (Uppercase) letters and numbers only. Try to keep these around 3 characters while the rest are reserved for parameters. Here are some common ones.
     * **EXT409** -- extrusion of length 409mm
-    * **CRO** -- crossbar
+    * **CRS** -- crossbar
     * **BED** -- bed plate
 * **[revision]** two digits increasing from 0
 * **[fab process + material]**
@@ -43,9 +43,17 @@ Here's the breakdown of what these mean.
         * **M**IC**6** aluminum cast tool plate
         * **A**TP**5** aluminum cast tool plate
     * 3D**P**rinted
+        * **PL**A
+        * **PE**TG
+        * **C**arbon Fiber impregnated P**L**A
+        * **C**arbon Fiber impregnated P**E**TG
     * **L**aser cut
 * **[who fabricated it]** Optional if a machinist puts their logo on it. Here are some common ones
-    * **MIS**umi
+    * **M**i**SU**mi
     * **713**Maker
     * **S**ee**M**e**C**NC
     * **M**andala **R**ose **W**orks
+
+
+### Blacklisted Numbers/Letters
+Let's not use these letters: i, o
