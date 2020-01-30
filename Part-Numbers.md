@@ -48,7 +48,7 @@ Here's the breakdown of what these mean.
         * **C**arbon Fiber impregnated P**L**A
         * **C**arbon Fiber impregnated P**E**TG
     * **L**aser cut
-* **[who fabricated it]** Optional if a machinist puts their logo on it. Here are some common ones
+* **[who fabricated it]** This can be an open field in the scheme that can be used by the machinist. Otherwise, here are some defaults.
     * **M**i**SU**mi
     * **713**Maker
     * **S**ee**M**e**C**NC
