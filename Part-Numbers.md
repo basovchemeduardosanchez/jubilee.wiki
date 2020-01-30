@@ -13,7 +13,7 @@ The part numbering scheme is as follows:
 
 **[subassembly] - [part id + params] - [revision] - [fab process + material] - [who fabricated it]**
 
-For 3D printed parts, only the short numbering scheme will be used.
+For 3D printed parts, only the short numbering scheme will be embedded on the part.
 
 **[subassembly] - [part id + params] - [revision]**
 
