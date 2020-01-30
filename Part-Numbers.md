@@ -21,15 +21,16 @@ Here's the breakdown of what these mean.
 
 * **[subassembly]** what lowest-level subassembly does this belong to?
     * 00 top level assembly
-    * 01 corexy frame assembly
     * 02 motor corner plates
     * 03 double pulley corner plates
     * 04 toolchanger elastic lock assembly
     * 05 electronics back panel
     * 06 side panels
-    * 07 toolchanger carriage
-    * 08 Z axis assembly
+    * 07 toolchanger carriage component assembly
     * 09 Build Plate Assembly
+    * ?? Lower Frame Assembly
+    * 01 corexy frame assembly
+    * 08 Z axis assembly
 * **[part id + params]** 3-9 characters. (Uppercase) letters and numbers only. Try to keep these around 3 characters while the rest are reserved for parameters. Here are some common ones.
     * **EXT409** -- extrusion of length 409mm
     * **CRO** -- crossbar
