@@ -20,18 +20,19 @@ For 3D printed parts, only the short numbering scheme will be embedded on the pa
 
 Here's the breakdown of what these mean.
 
-* **[subassembly]** what lowest-level subassembly does this belong to?
+* **[subassembly]** what lowest-level subassembly does this belong to? This subassembly should also have a set of instructions.
     * 00 top level assembly
-    * 02 motor corner plates
-    * 03 double pulley corner plates
-    * 04 toolchanger elastic lock assembly
-    * 05 electronics back panel
-    * 06 side panels
-    * 07 toolchanger carriage component assembly
-    * 09 Build Plate Assembly
+    * ?? motor corner plates
+    * ?? double pulley corner plates
+    * ?? toolchanger elastic lock assembly
+    * ?? electronics back panel
+    * ?? side panels
+    * ?? toolchanger carriage component assembly
+    * ?? Build Plate Assembly
     * ?? Lower Frame Assembly
-    * 01 corexy frame assembly
-    * 08 Z axis assembly
+    * ?? Crossbar Assembly
+    * ?? corexy frame assembly
+    * ?? Z axis assembly
 * **[part id + params]** 3-9 characters. (Uppercase) letters and numbers only. Try to keep these around 3 characters while the rest are reserved for parameters. Here are some common ones.
     * **EXT409** -- extrusion of length 409mm
     * **CRS** -- crossbar
