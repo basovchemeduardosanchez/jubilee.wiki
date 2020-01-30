@@ -14,7 +14,7 @@ The instructions must be completed sequentially from *Section 1* to *Section 3*.
 
 #### Section I
 * [Outer Frame Assembly and Alignment](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/outer_frame_assembly_and_alignment.pdf)
-* [Motor Plate Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/motor_plate_assembly.pdf)
+* [Motor Plate Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/motor_plate_assembly.pdf) or [Aluminum Motor Plate Assembly](https://github.com/machineagency/jubilee/blob/master/frame/upgrades/aluminum_corner_plates/assembly_instructions/machined_motor_plate_assembly_instructions.PDF)
 * [Double Pulley Corner Plate Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/double_pulley_corner_plate_assembly.pdf)
 * [Toolchanger Lock Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/toolchanger_mechanism/toolchanger_lock_assembly_instructions.pdf)
 * [Toolchanger Carriage Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/toolchanger_mechanism/toolchanger_lock_assembly_instructions.pdf)
