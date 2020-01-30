@@ -62,7 +62,6 @@ These links are still broken.
 * 1x [spring_guide_anchor_block.STL]
 
 ## Fixture Parts and Quantities
-* 1x [coupling_plate_pin_insertion_fixture.STL]
-* 1x [z_lift_pin_insertion_fixture.STL]
-* 1x [z_lift_spring_pin_insertion_fixture.STL]
-* 8x [outer_frame_squaring_plate.STL]
+* 1x [coupling_plate_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/tools/assembly_fixtures/coupling_plate_pin_insertion_fixture.STL)
+* 1x [z_lift_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/tools/assembly_fixtures/z_lift_pin_insertion_fixture.STL)
+* 8x [outer_frame_squaring_plate.STL](https://github.com/machineagency/jubilee/blob/master/tools/assembly_fixtures/outer_frame_squaring_plate.STL)
