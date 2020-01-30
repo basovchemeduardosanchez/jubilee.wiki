@@ -55,5 +55,5 @@ Here's the breakdown of what these mean.
     * **M**andala **R**ose **W**orks
 
 
-### Blacklisted Numbers/Letters
+### Blacklisted Letters
 Let's not use these letters: i, o
