@@ -46,8 +46,8 @@ These links are still broken.
 ### Extruder-Specific Frame Parts
 * 1x [ooze_wiper.STL](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/ooze_wiper.STL) *per tool*
 * 1x [tool_cable_management_bracket.STL](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/tool_cable_management_bracket.STL) *per tool*
-* 1x [parking_post_base_55mm.STL] *per tool*
-* 1x [tool_holder_55mm.STL] *per tool*
+* 1x [parking_post_base_55mm.STL](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tool_posts/configurable_tool_post/fabrication_exports/parking_post_base_55mm.STL) *per tool*
+* 1x [tool_holder_55mm.STL](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tool_posts/configurable_tool_post/fabrication_exports/tool_holder_55mm.STL) *per tool*
 
 ## Toolchanger Parts and Quantities
 * 1x [carriage_back_plate.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_back_plate.STL)
