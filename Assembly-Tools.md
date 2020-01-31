@@ -1,7 +1,7 @@
 ## Safety Equipment
 Wear protective eyewear while working with hand tools, especially while soldering, cutting springs, and using the arbor press
 
-## Tools
+## Assembly Tools
 The following tools/extra-materials are required for assembling Jubilee:
 * Calipers, [cheap](https://www.amazon.com/Neiko-01407A-Electronic-Digital-Stainless/dp/B000GSLKIW/ref=sxin_3_ac_d_pm?ac_md=2-0-VW5kZXIgJDI1-ac_d_pm&keywords=calipers&pd_rd_i=B000GSLKIW&pd_rd_r=592b929c-da5c-4aba-9aae-2bc4f840c814&pd_rd_w=hVis4&pd_rd_wg=cuK8x&pf_rd_p=02e79b16-eab7-4369-852f-d04a58a4d9b5&pf_rd_r=K94MCVTW009GH618J119&psc=1&qid=1571461252) or [fancy](https://www.amazon.com/Mitutoyo-500-196-30-Advanced-Measuring-Resolution/dp/B00IG46NL2/ref=sr_1_3?keywords=calipers&qid=1571461252&sr=8-3). Both work.
 * [Budget Soldering Iron](https://www.amazon.com/Weller-SP40NUS-40-Watt-Soldering-Iron/dp/B00B3SG6UQ/ref=sr_1_34?keywords=soldering+iron&qid=1571342294&sr=8-34) for installing heat-set inserts
@@ -19,3 +19,6 @@ The following tools/extra-materials are required for assembling Jubilee:
 * 1 pair [hard wire cutters](https://www.mcmaster.com/59445a45) for cutting spring guide and wire rope. Note that cutting these parts with conventional wire cutters will destroy the wire cutters.
 * blue medium-strength threadlock such as [Permmatex Threadlocker Blue](https://www.amazon.com/Permatex-24200-Medium-Strength-Threadlocker/dp/B0002UEMZ2/ref=sr_1_8?keywords=blue+threadlock&qid=1571328549&sr=8-8)
 * A flat surface to assemble the frame. A kitchen granite countertop is ideal, but a table will work too.
+
+## Maintenance/Calibration Tools
+* 1 [USB Microscope](https://www.amazon.com/Jiusion-Magnification-Endoscope-Microscope-Compatible/dp/B06WD843ZM/ref=sxin_0_ac_d_pm?ac_md=1-0-VW5kZXIgJDI1-ac_d_pm&keywords=usb+microscope&pd_rd_i=B06WD843ZM&pd_rd_r=1811b325-b820-4b6f-9fce-a85e8a277f10&pd_rd_w=MMazw&pd_rd_wg=RWvMx&pf_rd_p=02e79b16-eab7-4369-852f-d04a58a4d9b5&pf_rd_r=X51ES1ATDR7SC9P0JS8A&psc=1&qid=1571593016) for nozzle calibration
