@@ -17,11 +17,11 @@ The [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1R
 ### Crossbar Options
 * **Default:** 6mm Carbon Fiber Crossbar
     * Light and stiff. This option is for extremely fast rapid movement and ideal for printing materials that do not require a heated chamber.
-    * ~60 grams
+    * ~140 grams
     * Top Speed: 20000 - 30000 mm/min.
 * **[Coming Soon]** Aluminum Crossbar
     * a pocketed aluminum crossbar, enabling the machine to carry heavier tools and operate at higher temperatures without warping.
-    * ~140 grams
+    * ?? grams
     * Top Speed: 15000 - 20000 mm/min.
 
 ## Tools
