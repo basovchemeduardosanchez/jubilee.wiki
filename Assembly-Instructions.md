@@ -17,7 +17,7 @@ The instructions must be completed sequentially from *Section 1* to *Section 3*.
 * [Default Motor Plate Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/motor_plate_assembly.pdf) or [Aluminum Motor Plate Assembly](https://github.com/machineagency/jubilee/blob/master/frame/upgrades/aluminum_corner_plates/assembly_instructions/machined_motor_plate_assembly_instructions.PDF)
 * [Double Pulley Corner Plate Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/double_pulley_corner_plate_assembly.pdf)
 * [Toolchanger Lock Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/toolchanger_mechanism/toolchanger_lock_assembly_instructions.pdf)
-* [Toolchanger Carriage Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/toolchanger_mechanism/toolchanger_lock_assembly_instructions.pdf)
+* [Toolchanger Carriage Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/toolchanger_mechanism/toolchanger_carriage_assembly_instructions_draft.pdf)
 * [Default Crossbar Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/crossbar_assembly.pdf) or [Aluminum Crossbar Assembly]
 * [Build Plate Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/build_plate_assembly.pdf)
 * [Duet 2 Back Panel Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/duet2_electronics_panel_assembly.pdf) or [Duet 3 Back Panel Assembly]
