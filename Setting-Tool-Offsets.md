@@ -41,6 +41,13 @@ This page discusses the usb microscope method as it is more generalizeable acros
 
 USB Microscopes are now fairly cheap. We use [this microscope](https://www.amazon.com/Jiusion-Magnification-Endoscope-Microscope-Compatible/dp/B06WD843ZM/ref=sxin_0_ac_d_pm?ac_md=1-0-VW5kZXIgJDI1-ac_d_pm&keywords=usb+microscope&pd_rd_i=B06WD843ZM&pd_rd_r=1811b325-b820-4b6f-9fce-a85e8a277f10&pd_rd_w=MMazw&pd_rd_wg=RWvMx&pf_rd_p=02e79b16-eab7-4369-852f-d04a58a4d9b5&pf_rd_r=X51ES1ATDR7SC9P0JS8A&psc=1&qid=1571593016) ($22) for calibration.
 
+### The General Idea
+Our goal is to have the active tips of all tool move to the same position in the real world when commanded to move to the same position. Our coupling is **repeatable**, so the a single tool will be picked up in a consistent fashion. But all tools will be assembled slightly differently, so their "pickup" locations will likely all be different. We must dial in a constant offset setting for each tool such that they match each other.
+
+To calibrate the tools against each other. We need a way to measure __the differences in positions between tools.__ One way to do that is with a usb microscope pointed upwards to take pictures of nozzles in the same commanded position and then correcting this position by eye until the nozzles overlap each other. In practice, we can get XY nozzle alignment that's __better than 0.05mm__ using this method across tools.
+
+To make this work, we need to ensure that the usb microscope position remains absolutely fixed to the frame when we change tools. The default usb microscope is pretty bad at doing this, so we made a better one that you can download and print.
+
 ### Notes
 The main idea is that we will use the first tool's X/Y location as a reference (or datum) and calibrate the remaining tools relative to the first tool's location.
 
