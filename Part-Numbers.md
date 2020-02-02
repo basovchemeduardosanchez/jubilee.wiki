@@ -18,6 +18,10 @@ For 3D printed parts, only the short numbering scheme will be embedded on the pa
 
 **[subassembly] - [part id + params] - [revision]**
 
+Here are a couple examples:
+* 041-CRS-02-M61-MRW
+    * Is the aluminum crossbar from the alternate crossbar subassembly in the design's second revision and machined from 6061 aluminum, and manufactured by Mandala Rose Works.
+
 Here's the breakdown of what these mean.
 
 * **[subassembly]** what lowest-level subassembly does this belong to? This subassembly should also have a set of instructions.
