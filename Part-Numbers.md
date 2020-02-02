@@ -56,6 +56,7 @@ Here's the breakdown of what these mean.
         * **PE**TG
         * **C**arbon Fiber impregnated P**L**A
         * **C**arbon Fiber impregnated P**E**TG
+        * Other materials will get numbers or letters, depending on what's left.
     * **L**aser cut
 * **[who fabricated it]** This can be an open field in the scheme that can be used by the machinist. Otherwise, here are some defaults.
     * **M**i**SU**mi
