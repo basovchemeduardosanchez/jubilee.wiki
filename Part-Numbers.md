@@ -60,8 +60,9 @@ Here's the breakdown of what these mean.
     * **M**andala **R**ose **W**orks
 
 
-### Blacklisted Letters
-Let's not use these letters: i, o
+### Extra Rules
+* Let's not use the letters **I** and **O** as they can be confused with numbers
+* All letters should be capitalized
 
 ## Using Part Numbers
 Part numbers can be useful! Part numbers are set to be embedded on 3D printed parts in the next few weeks. The location of this embedding should be in a place where you can read it after it's been installed on the machine. The result is that you can cross-reference your exact version of a part with any future versions to see if you need improvements. We can also troubleshoot on the Discord Server discussing problems related to your exact part models.
