@@ -22,17 +22,19 @@ Here's the breakdown of what these mean.
 
 * **[subassembly]** what lowest-level subassembly does this belong to? This subassembly should also have a set of instructions.
     * 00 top level assembly
-    * ?? motor corner plates
-    * ?? double pulley corner plates
-    * ?? toolchanger elastic lock assembly
-    * ?? electronics back panel
-    * ?? side panels
-    * ?? toolchanger carriage component assembly
-    * ?? Build Plate Assembly
-    * ?? Lower Frame Assembly
-    * ?? Crossbar Assembly
-    * ?? corexy frame assembly
-    * ?? Z axis assembly
+    * 01 Outer Frame Assembly
+    * 02 Default Motor Plate Assembly
+    * 03 Double Pulley Corner Plate Assembly
+    * 04 Default Crossbar Assembly
+    * 041 Aluminum Crossbar Assembly
+    * 05 toolchanger elastic lock assembly
+    * 06 toolchanger carriage component assembly
+    * 07 Magnetic Build Plate Assembly
+    * 08 Duet2 Electronics Back Panel Assembly
+    * 09 Side Panels Assembly
+    * 10 Lower Frame Assembly
+    * 11 CoreXY Frame Assembly
+    * 12 Z axis assembly
 * **[part id + params]** 3-9 characters. (Uppercase) letters and numbers only. Try to keep these around 3 characters while the rest are reserved for parameters. Here are some common ones.
     * **EXT409** -- extrusion of length 409mm
     * **CRS** -- crossbar
