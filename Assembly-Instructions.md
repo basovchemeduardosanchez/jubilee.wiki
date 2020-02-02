@@ -19,7 +19,7 @@ The instructions must be completed sequentially from *Section 1* to *Section 3*.
 * [Default Crossbar Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/crossbar_assembly.pdf) or [Aluminum Crossbar Assembly]
 * [Toolchanger Lock Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/toolchanger_mechanism/toolchanger_lock_assembly_instructions.pdf)
 * [Toolchanger Carriage Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/toolchanger_mechanism/toolchanger_carriage_assembly_instructions_draft.pdf)
-* [Build Plate Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/build_plate_assembly.pdf)
+* [Magnetic Build Plate Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/build_plate_assembly.pdf)
 * [Duet 2 Back Panel Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/duet2_electronics_panel_assembly.pdf) or [Duet 3 Back Panel Assembly]
 * [Side Panels Assembly]
 
