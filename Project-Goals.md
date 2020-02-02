@@ -2,10 +2,13 @@ The Jubilee project is intended to provide an open-source, extensible motion pla
 
 ![](img/jubilee_splash.png)
 
-Jubilee is designed to be easy to assemble such that machine builders of all skill levels can enjoy the capabilities of automatic toolchanging. The design is kept as simple as possible without sacrificing performance or reliability.
+Jubilee, as designed, is intended to be straightforward to assemble and readily extensible such that machine builders of all skill levels can enjoy the capabilities of automatic toolchanging. The design is kept as simple as possible without sacrificing performance or reliability.
 
 ## A Common Tool Library via a New Open Standard
 Jubilee's toolchanger is designed to be compatible with E3D's tool plates with the intent of establishing a library of interchangeable tools across a range of printers. Striving for a common standard makes the most of community efforts to create new heads since a tool's target hardware is broad, not specific.
+
+## One Size Fits Most
+We recognize that Jubilee, as designed, can't quite accommodate everyone's particular tastes, from size requirements to control boards. We welcome others to customize the design files to their liking and share their Modified Jubilees (aka _Modulees_) or Jubilee-inspired machines.
 
 # Design Objectives
 Jubilee is designed following a number of design objectives which we list here.
