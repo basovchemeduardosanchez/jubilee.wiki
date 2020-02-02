@@ -31,6 +31,7 @@ Here's the breakdown of what these mean.
     * 06 toolchanger carriage component assembly
     * 07 Magnetic Build Plate Assembly
     * 08 Duet2 Electronics Back Panel Assembly
+    * 081 Duet3 Electronics Back Panel Assembly
     * 09 Side Panels Assembly
     * 10 Lower Frame Assembly
     * 11 CoreXY Frame Assembly
