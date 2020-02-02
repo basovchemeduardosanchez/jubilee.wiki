@@ -19,6 +19,13 @@ Jubilee is designed according to a design principle that we like to call *fabric
 
 Think of it as a specific flavor of *design-for-manufacturing* where the manufacturer is a single person, someone who may not have access to milling and turning machines or the knowledge of how to use them. This person also shouldn't need the fine motor skills of an experienced craftsperson to assemble parts.
 
+## Usability and Extensibility
+* Maintain a consistent _Conceptual Model_ of the project across all content sources
+    * Parts should be referred to consistently in the BOM, instructions, and when engaging people on chat channels.
+* Minimize _Cognitive Overhead_, the thinking burden placed on the user to understand how something maps to the other.
+    * Assembly instructions should be broken down step-by-step in a way that seems logically consistent. (In video editing terms, no _jump cuts_.)
+    * Assembly instructions should be stylized consistently
+
 ## Other Objectives
 Apart from fabricatability, here's a few other principles that we adhered to:
 * *separation of concerns*. functionality for a specific tool type should be completely separate from the system that provides motion.
