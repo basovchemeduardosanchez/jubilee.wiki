@@ -5,6 +5,7 @@ For the mechanical assembly, all subassemblies are detailed with step-by-step vi
 * [How to install Heat-Set Inserts via the *Plate Press* Technique](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/)
 * [How to use an Arbor Press]
 * Tip: print this [Fastener Reference Sheet](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/vitamin_reference_sheet.pdf) at 100% scale for an easy sanity check.
+* [How to crimp Molex Connectors](https://www.youtube.com/watch?v=8jcfD1UW8SE)
 
 ### Frame Assembly Instructions
 The instructions must be completed sequentially from *Section 1* to *Section 3*. Instructions in the same section don't depend on each other, so they can be done at the same time with a friend.
