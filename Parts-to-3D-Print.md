@@ -1,5 +1,5 @@
 Most parts will work with the following print settings:
-* PLA
+* PLA (Two PETG exceptions exist! See below)
 * 0.4mm nozzle
 * No supports
 * 0.2mm layer height
