@@ -1,5 +1,6 @@
 Most parts will work with the following print settings:
 * PLA
+* 0.4mm nozzle
 * No supports
 * 0.2mm layer height
 * 6 perimeter layers (This is especially critical for parts that have heat-set inserts)
