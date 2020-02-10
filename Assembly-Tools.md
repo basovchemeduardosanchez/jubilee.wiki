@@ -17,7 +17,7 @@ The following tools/extra-materials are required for assembling Jubilee:
 * 1 pair of [25-50-75 Blocks](https://www.amazon.com/BL-25-50-75-Pair-Precision-Steel-Blocks/dp/B002HIYZJU) or [123 Blocks](https://www.amazon.com/HFS-BLOCKS-PRECISION-HARDENED-0-0002/dp/B00OYK6G78/ref=sr_1_1_sspa?keywords=123+blocks&qid=1571328931&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExUUU3V0czWVdMMDU4JmVuY3J5cHRlZElkPUEwMDU4MTQ1M1A1MkU1NUhCNllUTiZlbmNyeXB0ZWRBZElkPUEwMzIzODAzMlZETzI1TkVRMjE1VCZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=) for squaring the frame
 * 1 pair [conventional wire cutters](https://www.mcmaster.com/59445a45)
 * 1 pair [hard wire cutters](https://www.mcmaster.com/59445a45) for cutting spring guide and wire rope. Note that cutting these parts with conventional wire cutters will destroy the wire cutters.
-* blue medium-strength threadlock such as [Permmatex Threadlocker Blue](https://www.amazon.com/Permatex-24200-Medium-Strength-Threadlocker/dp/B0002UEMZ2/ref=sr_1_8?keywords=blue+threadlock&qid=1571328549&sr=8-8)
+* blue medium-strength threadlock such as [Permmatex Threadlocker Blue](https://www.amazon.com/Permatex-24200-Medium-Strength-Threadlocker/dp/B0002UEMZ2/ref=sr_1_8?keywords=blue+threadlock&qid=1571328549&sr=8-8) or [Vibra-Tite](https://www.amazon.com/gp/product/B0088YEGXM/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 * A flat surface to assemble the frame. A kitchen granite countertop is ideal, but a table will work too.
 
 ## Maintenance/Calibration Tools
