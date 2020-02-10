@@ -1,4 +1,4 @@
-All of Jubilee's "custom" parts are set to have part numbers. These will be embedded in a shortened form on the parts themselves where possible.
+All of Jubilee's "custom" parts are set to have part numbers. These are embedded in a shortened form in a discrete location on the part that is still visible when the part is installed in the machine.
 
 <p align="center">
   <img width="400" src="img/part_number_example.PNG">
