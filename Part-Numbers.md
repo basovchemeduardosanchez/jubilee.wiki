@@ -1,6 +1,8 @@
 All of Jubilee's "custom" parts are set to have part numbers. These will be embedded in a shortened form on the parts themselves where possible.
 
-![](img/part_number_example.PNG)
+<p align="center">
+  <img width="460" src="img/part_number_example.PNG">
+</p>
 
 ## Why Part Numbers?
 Within a company, part numbers help teams communicate with each other. Jubilee's design isn't tied to any company, so part numbers serve a slightly different purpose.
