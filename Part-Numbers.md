@@ -1,7 +1,7 @@
 All of Jubilee's "custom" parts are set to have part numbers. These will be embedded in a shortened form on the parts themselves where possible.
 
 <p align="center">
-  <img width="460" src="img/part_number_example.PNG">
+  <img width="400" src="img/part_number_example.PNG">
 </p>
 
 ## Why Part Numbers?
