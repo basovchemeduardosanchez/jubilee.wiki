@@ -31,11 +31,27 @@ Set the IP Address to __192.168.1.3__. (You can also change it to whatever you l
 
 Exit this window and the control panel. 
 
-You're setup! Power up the machine, open a browser, and navigate to the machine's ip address ([this page](http://192.168.1.2) if you used the same ip address).
+You're setup! Power up the machine, open a browser, and navigate to the machine's ip address: 192.168.1.2 ([this page](http://192.168.1.2) if you used the same ip address).
 
 ## on Mac
 
-TODO: _add how to set network config for usb-to-ethernet dongle on MacOS_
+If you have a usb-to-ethernet dongle, plug it in now.
+
+Open the System Preferences. Select _Network_ and click on _USB/10/1000/LAN_.
+
+Use the following settings: 
+
+Configure IPv4: Manually 
+
+IP address: __192.168.1.3__ 
+
+Subnet Mask: __255.255.255.0__ 
+
+Router: leave blank 
+
+Exit this window and the system preferences. 
+
+You're setup! Power up the machine, open a browser, and navigate to the machine's ip address 192.168.1.2 ([this page](http://192.168.1.2) if you used the same ip address).
 
 ## on Ubuntu:
 If you have a usb-to-ethernet dongle, plug it in now.
