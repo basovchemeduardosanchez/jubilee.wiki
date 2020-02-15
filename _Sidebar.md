@@ -39,7 +39,7 @@
 ## Extending Jubilee
 * [Guidelines for Extension](https://github.com/machineagency/jubilee/wiki/Guidelines-for-Extension)
 ### Extruder Tools
-* [Bondtech Direct-Drive Extruder]
+* [Bondtech Direct-Drive Extruder](https://github.com/machineagency/jubilee/wiki/Bondtech-Direct-Drive-Extruder)
 * [E3D Hemera]
 ### Plotting Tools
 * [Passive Pen Tool]
