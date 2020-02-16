@@ -44,14 +44,6 @@ Other materials, such as PETG, may also work. We welcome feedback on various mat
     * print with support material
 * 4x [printed_pulley_spacer.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/printed_pulley_spacer.STL)
 
-These links are still broken.
-
-### Extruder-Specific Frame Parts
-* 1x [ooze_wiper.STL](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/ooze_wiper.STL) *per tool*
-* 1x [tool_cable_management_bracket.STL](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/tool_cable_management_bracket.STL) *per tool*
-* 1x [parking_post_base_55mm.STL](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tool_posts/configurable_tool_post/fabrication_exports/parking_post_base_55mm.STL) *per tool*
-* 1x [tool_holder_55mm.STL](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tool_posts/configurable_tool_post/fabrication_exports/tool_holder_55mm.STL) *per tool*
-
 ## Toolchanger Parts and Quantities
 * 1x [carriage_back_plate.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_back_plate.STL)
 * 1x [carriage_center_plate.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/toolchanger/toolchange_carriage/carriage_center_plate.STL)
@@ -64,7 +56,13 @@ These links are still broken.
 * 1x [lock_actuator_motor_clip.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/lock_actuator_motor_clip.STL)
 * 1x OPTTIONAL [spring_guide_anchor_block.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/toolchanger/toolchanger_locking_mechanism/spring_guide_anchor_block.STL)
 
-## Fixture Parts and Quantities
+### Extruder-Specific Frame Parts
+* 1x [ooze_wiper.STL](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/ooze_wiper.STL) *per tool*
+* 1x [tool_cable_management_bracket.STL](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/tool_cable_management_bracket.STL) *per tool*
+* 1x [parking_post_base_47mm.STL](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tool_posts/configurable_tool_post/fabrication_exports/parking_post_base_47mm.STL) *per tool*
+* 1x [tool_holder_47mm.STL](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tool_posts/configurable_tool_post/fabrication_exports/tool_holder_47mm.STL) *per tool*
+
+## Assembly Fixtures Parts and Quantities
 * 1x [coupling_plate_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/tools/assembly_fixtures/coupling_plate_pin_insertion_fixture.STL)
 * 1x [z_lift_pin_insertion_fixture.STL](https://github.com/machineagency/jubilee/blob/master/tools/assembly_fixtures/z_lift_pin_insertion_fixture.STL)
 * 8x [outer_frame_squaring_plate.STL](https://github.com/machineagency/jubilee/blob/master/tools/assembly_fixtures/outer_frame_squaring_plate.STL)
