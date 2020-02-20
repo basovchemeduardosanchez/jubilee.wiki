@@ -27,7 +27,7 @@ Other materials, such as PETG, may also work. We welcome feedback on various mat
 * 1x [back_leadscrew_retainer.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/back_leadscrew_retainer.STL)
 * 1x [back_right_foot.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/back_right_foot.STL)
     * 2 perimeter layers is sufficient
-* 1x [back_left_foot.STL](https://github.com/machineagency/jubilee/blob/master/fabrication_exports/3d_printed_parts/frame/back_left_foot.STL)
+* 1x [back_left_foot.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/back_left_foot.STL)
     * 2 perimeter layers is sufficient
 * 1x [front_right_foot.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/front_right_foot.STL)
     * 2 perimeter layers is sufficient
