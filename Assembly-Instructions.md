@@ -35,6 +35,7 @@ The instructions must be completed sequentially from *Section 1* to *Section 3*.
 Tools may be assembled out-of-order at any time.
 
 * [E3D V6/Volcano Direct Drive Assembly]
+    * [Tool Parking Post](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tool_posts/configurable_tool_post/assembly_instructions/parking_post_assembly_instructions.pdf)
 * [Passive Pen Tool Assembly]
 
 ## Electronics
