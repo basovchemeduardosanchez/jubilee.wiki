@@ -33,6 +33,7 @@ Here's the breakdown of what these mean.
     * 01 Outer Frame Assembly
     * 02 Default Motor Plate Assembly
     * 03 Double Pulley Corner Plate Assembly
+    * 031 Aluminum Double Pulley Corner Plate Assembly
     * 04 Default Crossbar Assembly
     * 041 Aluminum Crossbar Assembly
     * 05 toolchanger elastic lock assembly
