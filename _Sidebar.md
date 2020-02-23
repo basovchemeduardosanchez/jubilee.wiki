@@ -48,6 +48,7 @@
 
 ## Troubleshooting
 * [Common 3D Printing Problems](https://github.com/machineagency/jubilee/wiki/Common-3D-Printing-Problems)
+* [Inconsistent Tool Pickup](https://github.com/machineagency/jubilee/wiki/Inconsistent-Tool-Pickup)
 
 ## Contributing
 * [Flagging Issues](https://github.com/machineagency/jubilee/wiki/Issues)
