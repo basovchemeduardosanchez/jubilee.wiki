@@ -24,3 +24,5 @@ After adjusting the parking post location, do the following:
 
 ## Other Notes
 Every time you disassemble/reassemble the machine's xy moving components, you should check to ensure that tools are being picked up consistently.
+
+This issue has been discussed in and is related to Github issues [#43](https://github.com/machineagency/jubilee/issues/43) and [#44](https://github.com/machineagency/jubilee/issues/44)
