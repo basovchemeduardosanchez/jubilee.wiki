@@ -14,3 +14,6 @@ In the image above, the silky gold filament looks fine, but the marble filament 
 Ensure that the Parking Post is set correctly
 1. Pick up the tool
 2. With your hand physically wiggle it. Did it wiggle? Did it click or make any audible noise? A properly engaged tool should feel extremely solid and should not wiggle at all.
+
+## Other Notes
+Every time you disassemble/reassemble the machine's xy moving components, you should check to ensure that tools are being picked up consistently.
