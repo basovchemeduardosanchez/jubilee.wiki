@@ -21,7 +21,7 @@ Jubilee has two stable versions. V1 was the original design, released on Thingiv
 
 ### Mechanical Motion System Design
 * Designed such that the Z-axis can be adjusted to your liking with no changes to the XY frame or toolchanging setup.
-* Core-XY layout for high-speed printing. Rapids of 20000mm/min up to 30000 mm/min with metal motor plates for added cooling.
+* Core-XY layout for high-speed printing. Rapids of between 20000mm/min and 30000 mm/min depending on XY stepper motors and heatsinking options.
 * [Flush-Form CoreXY Belt Pattern](http://wiki.doublejumpelectric.com/index.php?title=Flush-Form_CoreXY_Design). Upper and lower belts are laid out directly on top of each other, and belts only travel perpendicular to the frame. Belt-tensioning is done conveniently with two set-screws that adjust the motor locations along slots.
 * Designed with [Exact-Constraint machine-design principles](https://hackaday.com/2019/09/11/books-you-should-read-exact-constraint-machine-design-using-kinematic-principles/)
 * Kinematically coupled bed plate
@@ -30,21 +30,23 @@ Jubilee has two stable versions. V1 was the original design, released on Thingiv
 * Metric fasteners everywhere.
 * Documented with a comprehensive BOM and set of assembly instructions.
 
-
 #### Tool-Changing
 * Automatic Toolchanging System compatible with E3D tool plates
 * Sensored, torque-based locking system will lock down tool plates with a constant locking torque.
 
-#### 3D Printing
+### 3D Printing
 * Stellar print quality with direct-drive extruders. Jubilee can compete with systems at the $5K price range.
 * Multicolor Printing possible *without* the need for a prime tower made possible by firmware-driven purge and wipe commands between tool changes. (This feature requires quite a bit of tuning to get working.)
 * Slicer-agnostic. All the complexity of juggling tools is handled at the GCode firmware script level. Slicers need only change to a new tool by invoking a *T0*, *T1*, etc. command.
 
-#### Extensibility
+### Extensibility
 * User Extensible! Jubilee can accommodate custom tools and custom bed plates for specialized 3D-printing and uses beyond 3D printing. (See the Extending section)
 
-#### Testing
+### Testing
 * Cycle-tested. Jubilee has performed thousands of toolchanges flawlessly.
 
-#### Legal
+### Pricing
+* both Jubilee V1 and V2 frames cost ~$1540. The default extruder costs ~$200 each. We encourage community development for a wider spread of tools at different price points.
+
+### Legal
 * Completely Open-Source with a CC-BY license. Make use of the Jubilee design in ways that suit you. (STLs, STEPs, and original Solidworks assemblies are included.)
