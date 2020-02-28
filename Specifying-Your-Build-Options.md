@@ -20,7 +20,7 @@ The [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1R
     * ~140 grams
     * Top Speed: 15000 - 20000 mm/min.
 * **Default:** Aluminum Crossbar
-    * a pocketed aluminum crossbar, enabling the machine to carry heavier tools and operate at higher temperatures without warping.
+    * a pocketed aluminum crossbar, enabling the machine to carry heavier tools and operate at higher temperatures without warping. It is also substantially easier to assemble than the carbon fiber crossbar.
     * ~160 grams
     * Top Speed: 15000 - 20000 mm/min.
 
