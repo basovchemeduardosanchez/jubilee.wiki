@@ -24,6 +24,11 @@ The [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1R
     * ~160 grams
     * Top Speed: 15000 - 20000 mm/min.
 
+### XY Motor Options
+* **Default:** Stepper Online Motors
+* **Upgrade Coming Soon:** LDO 0.9 Nema 17 MAX Power Motors
+    * Part Number: LDO-42STH60-2004MAC(RC)
+
 ## Tools
 ### Extruder Options
 * The [Default Extruder](https://github.com/machineagency/jubilee/tree/master/cads/tools/direct_drive_bondtech_groovemount_extruder) can accommodate an E3D V6 (default) or Volcano nozzle without adjusting the heights of other components.
