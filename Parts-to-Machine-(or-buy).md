@@ -3,7 +3,7 @@ The following parts must be machined:
 * the [bed plate](https://github.com/machineagency/jubilee/tree/master/fabrication_exports/machined_parts/build_plate)
 * the [crossbar](https://github.com/machineagency/jubilee/tree/master/fabrication_exports/machined_parts/crossbar)
 
-However, some vendors can either machine these parts for you, or they now carry them as a stock part.
+However, some vendors can either machine these parts for you, or they now carry them as a stock part. Note that these parts are **already included** in the Jubilee Shopping List.
 
 ### The Twist Lock
 The twist lock shaft was modified to be compatible with the specifications presented in the [E3D ToolChanger](https://github.com/e3donline/ToolChanger). However, as it has slightly different features because the underlying system operates differently, it is a distinct part.
