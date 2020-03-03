@@ -34,7 +34,7 @@ The instructions must be completed sequentially from *Section 1* to *Section 3*.
 ### Tools
 Tools may be assembled out-of-order at any time.
 
-* [E3D V6/Volcano Direct Drive Assembly]
+* [E3D V6/Volcano Direct Drive Assembly](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/assembly_instructions/bondtech_groovemount_extruder_assembly_instructions.pdf)
     * [Tool Parking Post](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tool_posts/configurable_tool_post/assembly_instructions/parking_post_assembly_instructions.pdf)
 * [Passive Pen Tool Assembly]
 
