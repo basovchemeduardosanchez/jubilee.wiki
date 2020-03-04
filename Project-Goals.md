@@ -1,10 +1,13 @@
-The Jubilee project is intended to provide an open-source, extensible motion platform to anyone who puts the time into building one. It does so in two ways: (1) through a highly reliable toolchanging system and (2) through a hot-swappable bed platform. In this sense, Jubilee is not just a multimaterial 3D printer, but rather *an API for motion*, a platform extensible enough to solve a range of non-loadbearing automation applications.
+The Jubilee project is intended to provide an open-source, extensible motion platform to anyone who puts the time into building one. It does so in two ways: (1) through a highly reliable toolchanging system and (2) through a hot-swappable bed platform. In this sense, Jubilee isn't just a multimaterial 3D printer, but more so *an API for motion*, a platform extensible enough to solve a range of non-loadbearing automation applications.
 
 <p align="center">
   <img width="460" src="img/jubilee_splash.png">
 </p>
 
-Jubilee, as designed, is intended to be straightforward to assemble and readily extensible such that machine builders of all skill levels can enjoy the capabilities of automatic toolchanging. The design is kept as simple as possible without sacrificing performance or reliability.
+Jubilee's design is intended to be straightforward to assemble and readily extensible such that machine builders of all skill levels can enjoy the capabilities of automatic toolchanging. The design is kept as simple as possible without sacrificing performance or reliability. As the project grows, many of Jubilee's parts will get upgrades that either reduce machine maintenance or add features on top of the base Jubilee. See the [project timeline] and check in on Discord for all the "coming-soon" features!
+
+## A Reference Design
+Jubilee is intended to encapsulate a collection of good design practices from the community of open source machine designers. It is a reference design that showcases patterns and practices that work well for anyone designing high fidelity prototypes that make use of makerspace-like tooling. On that note, if you find inconsistencies and points of confusion, please submit an [issue](https://github.com/machineagency/jubilee/issues) or chat with fellow community builders on Discord.
 
 ## A Common Tool Library via a New Open Standard
 Jubilee's toolchanger is designed to be compatible with E3D's tool plates with the intent of establishing a library of interchangeable tools across a range of printers. Striving for a common standard makes the most of community efforts to create new heads since a tool's target hardware is broad, not specific.
