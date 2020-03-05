@@ -37,6 +37,7 @@
 * [Avoiding Loose Screws]
 
 ## Extending Jubilee
+* [Community Mods](https://github.com/machineagency/jubilee/wiki/Community-Mods)
 * [Guidelines for Extension](https://github.com/machineagency/jubilee/wiki/Guidelines-for-Extension)
 ### Extruder Tools
 * [Bondtech Direct-Drive Extruder](https://github.com/machineagency/jubilee/wiki/Bondtech-Direct-Drive-Extruder)
