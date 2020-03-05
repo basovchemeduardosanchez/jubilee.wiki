@@ -1,7 +1,7 @@
 The following parts must be machined:
-* the [twist lock shaft](https://github.com/machineagency/jubilee/tree/master/fabrication_exports/machined_parts/twist_lock)
-* the [bed plate](https://github.com/machineagency/jubilee/tree/master/fabrication_exports/machined_parts/build_plate)
-* the [crossbar](https://github.com/machineagency/jubilee/tree/master/fabrication_exports/machined_parts/crossbar)
+* the [twist lock shaft](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/machined_parts/twist_lock)
+* the [build plate](https://github.com/machineagency/jubilee/tree/master/frame/fabrication_exports/machined_parts/build_plate)
+* the [crossbar](https://github.com/machineagency/jubilee/tree/master/frame/fabrication_exports/machined_parts/crossbar)
 
 However, some vendors can either machine these parts for you, or they now carry them as a stock part. Note that these parts are **already included** in the Jubilee Shopping List.
 
