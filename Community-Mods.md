@@ -1,4 +1,4 @@
-## Community Tools
+## Tools
 
 ### Hemera Extruder Mounts
 * [Jubilee-Hemera-Tool-Mount](https://github.com/BryanHaven/Jubilee-Hemera-Tool-Mount/tree/master/STLs) by BryanHaven
