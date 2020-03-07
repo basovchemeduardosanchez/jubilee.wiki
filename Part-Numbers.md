@@ -46,6 +46,7 @@ Here's the breakdown of what these mean.
     * 11 CoreXY Frame Assembly
     * 12 Z axis assembly
     * 13 Tool Holder Assembly
+    * 14 Extruder-Based Tools and Additions
 * **[part id + params]** 3-9 characters. (Uppercase) letters and numbers only. Try to keep these around 3 characters while the rest are reserved for parameters. Here are some common ones.
     * **EXT409** -- extrusion of length 409mm
     * **CRS** -- crossbar
