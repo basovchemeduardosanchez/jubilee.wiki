@@ -44,7 +44,7 @@ Apart from fabricatability, here's a few other principles that we adhered to:
 * Dimensional accuracy should be achieved through (1) *exact constraint design principles*, (2) a reliable manufacturing process, or (3) measurement/alignment tools, but not through the motor skills or judgment of the assembler. 
     * As a restatement from above: where possible, parts should fit together *digitally*. That is, features where parts connect together should fully constrain both parts such that they do not require fine tuning to seat in their proper positions.
 
-# Shopping List Objectives
+## Shopping List Objectives
 * the shopping list should supports builders from many regions
 * the shopping list should be kept up-to-date with the latest stable version of Jubilee
 * the shopping list should be easy to maintain and kept up-to-date
