@@ -6,7 +6,7 @@
 * [Hemera-Mount-Jubilee](https://github.com/lukeslaboratory/HemeraMountJubilee) by lukeslaboratory
     * "Simple Repo for the Hemera Mount that uses the e3d toolchanger plates"
 
-## Extruder Ooze Control
+##E Extruder Ooze Control
 
 * [Long Ooze Wiper](https://github.com/HaythamB/Jubilee_9mm_MGN15_Conversion/tree/master/tools/long_ooze_wiper) by HaythamB
     * "A longer version of the default ooze wiper designed to fit a Hemera mount. Has 4 to 5.6 mm of clearance to the front Z-axis bed mount on Jubilee V2."
