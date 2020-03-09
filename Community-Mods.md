@@ -10,6 +10,8 @@
 
 * [Long Ooze Wiper](https://github.com/HaythamB/Jubilee_9mm_MGN15_Conversion/tree/master/tools/long_ooze_wiper) by HaythamB
     * "A longer version of the default ooze wiper designed to fit a Hemera mount. Has 4 to 5.6 mm of clearance to the front Z-axis bed mount on Jubilee V2."
+* [Ooze Blocker](https://github.com/HaythamB/Jubilee_9mm_MGN15_Conversion/tree/master/tools/ooze_blocker) by HaythamB
+    * "Simple ooze blocker for parking nozzles over 3mm high temperature silicone pieces. Prevents nozzle ooze during parked position, and just makes life a little bit easier when doing multi-material prints."
 
 ## Frame Mods
 * [Meanwell PSU Screw Terminal Cover](https://github.com/BryanHaven/Jubilee-Hemera-Tool-Mount/blob/master/STLs/Terminal%20Cover.STL) by BryanHaven
