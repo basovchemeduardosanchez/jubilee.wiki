@@ -27,7 +27,7 @@ The [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1R
 ### XY Motor Options
 * **Default:** Stepper Online Motors
 * **Upgrade Coming Soon:** LDO 0.9 Nema 17 MAX Power Motors
-    * Part Number: LDO-42STH60-2004MAC(RC)
+    * Part Number: LDO-42STH60-2004MAC(RC) [Spec Sheet](<files/LDO-42STH60-2004MAC(RC) RevB.PDF>)
 
 ## Tools
 ### Extruder Options
