@@ -1,5 +1,5 @@
 ## Kits
-All laser cut parts for Jubilee V1 are now offered as kits from [SeeMeCNC](seemecnc.com).
+All laser cut parts for Jubilee V1 and V2 are now offered by [SeeMeCNC](seemecnc.com).
 
 ## Laser Cutting Services
 Additionally, you can send the DXF files for all panels to a service that can laser cut things for you. Here's a [list of places](https://www.keebtalk.com/t/list-of-laser-cutting-services/2500) that can perform this service.
