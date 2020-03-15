@@ -1,6 +1,6 @@
 ### Getting Started
 * [Home](https://github.com/machineagency/jubilee/wiki)
-* [Feature Breakdown](https://github.com/machineagency/jubilee/wiki/Feature-Breakdown)
+* [Specs](https://github.com/machineagency/jubilee/wiki/Feature-Breakdown)
 
 ### Background
 * [Project Goals](https://github.com/machineagency/jubilee/wiki/Project-Goals)
