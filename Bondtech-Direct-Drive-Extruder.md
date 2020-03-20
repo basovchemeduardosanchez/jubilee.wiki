@@ -1,10 +1,10 @@
-This is the default extruder. It's compatible with both an E3D V6 and an E3D Volcano nozzle.
+This is the default extruder. It's compatible with both an E3D V6 and an E3D Volcano nozzle. This extruder will work with the fabrications specs below with nozzle temps up to 250C and a bed plate temperature up to 80C.
+
+Note: motor heatsinks are not optional! If you operate the motors without heatsinks, the tool plates will warp from the heat. Exposure to radiated heat from the nozzle and the bed is fine up to 80C
 
 ## Parts to Buy
 
 For a set of **two** extruders, all parts to buy are called out in [this spreadsheet](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1RrKvSjlSwJJhJ7NcbSV6iJUv0X0/edit#gid=1147514731) tab.
-
-Note: you **must** add the heatsinks to the motors, or the tool plates will warp from the heat. Exposure to radiated heat from the nozzle and the bed is fine up to 80C
 
 ## Assembly Tools
 * 1x [PTFE Tube Cutter](https://www.filastruder.com/collections/e3d-spare-parts-and-accessories/products/capricorn-tubing-cutter)
