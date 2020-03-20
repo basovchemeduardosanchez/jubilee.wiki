@@ -36,7 +36,7 @@ Some small-scale manufacturers and part vendors are either reselling Jubilee's h
     * [Assembled Twist Locks](https://www.lukeslab.online/shop/jubilee-twist-lock), and [pre-laser-cut Delrin components for the toolchanger only](https://www.lukeslab.online/shop/laser-cut-delrin-toolchanger-peices).
 * High Temp 3D
     * [Spring Guide](https://hightemp3d.com/collections/jubilee-and-toolchanger-stuff/products/sprint-guide-cut-to-length) cut to length
-    * [2020 Misumi Extrusions](https://hightemp3d.com/collections/misumi-stuff/products/misumi-extrusions-any-length-with-pre-tapped-option) cut to length.
+    * [Complete 2020 Misumi Extrusion Kits](https://hightemp3d.com/collections/jubilee-and-toolchanger-stuff/products/jubilee-extrusion-kit)
 
 
 ## Alternates
