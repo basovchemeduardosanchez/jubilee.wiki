@@ -1,5 +1,3 @@
-### This is most definitely a draft!
-
 This is the default extruder. It's compatible with both an E3D V6 and an E3D Volcano nozzle.
 
 ## Parts to Buy
