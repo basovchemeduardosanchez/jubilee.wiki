@@ -2,7 +2,7 @@ This is the default extruder. It's compatible with both an E3D V6 and an E3D Vol
 
 ## Parts to Buy
 
-For a set of two extruders, all parts to buy are called out in this spreadsheet tab.
+For a set of **two** extruders, all parts to buy are called out in [this spreadsheet](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1RrKvSjlSwJJhJ7NcbSV6iJUv0X0/edit#gid=1147514731) tab.
 
 Note: you **must** add the heatsinks to the motors, or the tool plates will warp from the heat. Exposure to radiated heat from the nozzle and the bed is fine up to 80C
 
