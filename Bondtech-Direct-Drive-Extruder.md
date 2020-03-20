@@ -23,16 +23,22 @@ Note: you **must** add the heatsinks to the motors, or the tool plates will warp
 * 20% infill
 
 ### Parts and Special Settings
-* [Tool Plate]
+* [Blower Fan Shroud](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/blower_fan_shroud.STL)
+    * Print with support material
+* [Tool Plate](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/tool_plate.STL)
     * 100% infill (yeup, solid)
-* [Wedge Plate]
+* [Extruder Holder](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/bondtech_bmg_adaptor_plate.STL)
+* [Groovemount Clip](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/groovemount_clip.STL)
+* [Left Parking Wing](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/left_parking_wing.STL)
+* [Right Parking Wing](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/right_parking_wing.STL)
+* [Wedge Plate](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/v_groove_locking_plate.STL)
     * 0.1mm layer height
+* [Ooze Wiper](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/ooze_wiper.STL)
+* [Tool Cable Management Bracket](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/tool_cable_management_bracket.STL)
+* [Parking Post Base 47mm](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tool_posts/configurable_tool_post/fabrication_exports/parking_post_base_47mm.STL)
+* [Tool Holder 47mm](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tool_posts/configurable_tool_post/fabrication_exports/tool_holder_47mm.STL)
 
 ## Assembly Instructions
-* [Mechanical Assembly Instructions](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/assembly_instructions/bondtech_groovemount_extruder_assembly_instructions.pdf)
-
-### Preparing a V6 Nozzle
-
-### Preparing a Volcano Nozzle
-
+* [Tool Assembly Instructions](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/assembly_instructions/bondtech_groovemount_extruder_assembly_instructions.pdf)
+* [Parking Post Assembly Instructions](https://github.com/machineagency/jubilee/tree/master/tools/jubilee_tools/tool_posts/configurable_tool_post/assembly_instructions)
 
