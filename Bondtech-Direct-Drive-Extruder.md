@@ -18,7 +18,7 @@ Note: you **must** add the heatsinks to the motors, or the tool plates will warp
 * No supports
 * 0.2mm layer height
 * 6 perimters
-* 20% infill
+* 20% infill (any pattern)
 
 ### Parts and Special Settings
 * [Blower Fan Shroud](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/blower_fan_shroud.STL)
