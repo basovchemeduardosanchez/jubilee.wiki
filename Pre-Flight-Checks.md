@@ -1,3 +1,5 @@
+**This is most definitely an unfinished draft!**
+
 ## 1. Config Checks
 Since the config file supports a couple hardware configurations, check the following:
 ### Toolchanger Lock Motor
