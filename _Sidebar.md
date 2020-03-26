@@ -22,7 +22,7 @@
 
 ### Tuning Jubilee
 * [Connecting to Jubilee](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee)
-* [Pre-Flight Checks]
+* [Pre-Flight Checks](https://github.com/machineagency/jubilee/wiki/Pre-Flight-Checks)
 * [Dialing in Parking Post Locations]
 * [Bed Heater Tuning](https://github.com/machineagency/jubilee/wiki/Bed-Heater-Tuning)
 * [Extruder Heater Tuning](https://github.com/machineagency/jubilee/wiki/Extruder-Heater-Tuning)
