@@ -26,6 +26,10 @@ The Jubilee coordinate system is defined like this:
         StepperX (Stepper 0) and StepperY (Stepper 1)
         Coordinate Frame placed at the origin on the corner of the bed plate
    
+X and Y are oriented such that 0,0 is in the corner of the usable (300x300) build plate region. The choice of origin is such that you can change the parking post locations of tools without having to work with negative values.
+
+If the Z axis seems confusing, imagine it from the bed's perspective. Here, the bed is fixed and the XY frame moves up and down. When Z increases, the XY frame and attached tool get further away. When Z decreases, the XY frame and attached tool get closer.
+
 To make sure you wired your stepper motors correctly, we will "baby-step" your stepper motors 1mm in the positive X, Y, and Z directions.
 
 To enable movement before homing, type this:
