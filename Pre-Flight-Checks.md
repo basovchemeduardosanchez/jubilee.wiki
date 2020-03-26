@@ -35,3 +35,4 @@ To enable movement before homing, type this:
     TODO: finish writing this or actually write a script with GIFs to show the expected output....
     
 ## 3. Checking Limit Switches
+Before homing, we must ensure that the machine limit switches are plugged in.
