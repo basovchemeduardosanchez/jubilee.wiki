@@ -1,14 +1,14 @@
 ## Kits
-All laser cut parts for Jubilee V1 are now offered as kits from [SeeMeCNC](seemecnc.com).
+All laser cut parts for Jubilee V1 and V2 are now offered by [SeeMeCNC](seemecnc.com).
 
 ## Laser Cutting Services
-Additionally, you can send the DXF files for all panels to a service that can laser cut things for you. Here's a [list of places](https://www.keebtalk.com/t/list-of-laser-cutting-services/2500) that can perform this service.
+You can send DXF files for all panels to a service that can laser cut parts for you. Here's a [list of places](https://www.keebtalk.com/t/list-of-laser-cutting-services/2500) that can perform this service.
 
 
 ## Laser Cutter Hardware Requirements
 You will need at least a 40W CO2 laser cutter to cut through 1.57mm (1/16th in.) Delrin and 3mm (~1/8th in.) Acrylic in a single pass. For lower power lasers, multiple passes are needed. Also ensure that your fumes are being extracted properly as cutting Delrin releases small amounts of formaldehyde. You will also need a laser bed that can accommodate a 24x24 piece of sheet stock.
 
-### Notes on File Types
+## Notes on DXF File Types
 Two types of file versions are available:
 * [offset](https://github.com/machineagency/jubilee/tree/master/frame/fabrication_exports/laser_cut_parts/offset)
 * [original](https://github.com/machineagency/jubilee/tree/master/frame/fabrication_exports/laser_cut_parts/original)

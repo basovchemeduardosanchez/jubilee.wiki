@@ -1,12 +1,12 @@
-## Getting Started
+### Getting Started
 * [Home](https://github.com/machineagency/jubilee/wiki)
-* [Feature Breakdown](https://github.com/machineagency/jubilee/wiki/Feature-Breakdown)
+* [Specs](https://github.com/machineagency/jubilee/wiki/Feature-Breakdown)
 
-## Background
+### Background
 * [Project Goals](https://github.com/machineagency/jubilee/wiki/Project-Goals)
 * [Part Numbers](https://github.com/machineagency/jubilee/wiki/Part-Numbers)
 
-## Building Jubilee
+### Building Jubilee
 * [Specifying Your Build Options](https://github.com/machineagency/jubilee/wiki/Specifying-Your-Build-Options)
 * [Getting Parts](https://github.com/machineagency/jubilee/wiki/Getting-Parts)
     * [Parts to Buy](https://github.com/machineagency/jubilee/wiki/Parts-to-Buy)
@@ -14,44 +14,45 @@
     * [Parts to Laser-Cut](https://github.com/machineagency/jubilee/wiki/Parts-to-Laser-Cut)
     * [Parts to Machine (or buy)](https://github.com/machineagency/jubilee/wiki/Parts-to-Machine-(or-buy))
 
-### Assembly Instructions
+#### Assembly Instructions
 * [Assembly Tools](https://github.com/machineagency/jubilee/wiki/Assembly-Tools)
 * [Assembly Instructions](https://github.com/machineagency/jubilee/wiki/Assembly-Instructions)
 * [Wiring](https://github.com/machineagency/jubilee/wiki/Wiring)
 * [Configuring the Duet Controller](https://github.com/machineagency/jubilee/wiki/Configuring-the-Duet-Controller)
 
-## Tuning Jubilee
+### Tuning Jubilee
 * [Connecting to Jubilee](https://github.com/machineagency/jubilee/wiki/Connecting-to-Jubilee)
+* [Pre-Flight Checks](https://github.com/machineagency/jubilee/wiki/Pre-Flight-Checks)
 * [Dialing in Parking Post Locations]
 * [Bed Heater Tuning](https://github.com/machineagency/jubilee/wiki/Bed-Heater-Tuning)
 * [Extruder Heater Tuning](https://github.com/machineagency/jubilee/wiki/Extruder-Heater-Tuning)
 * [Setting Tool Offsets](https://github.com/machineagency/jubilee/wiki/Setting-Tool-Offsets)
 
-## Using Jubilee
+### Using Jubilee
 * [Using Jubilee for 3D Printing](https://github.com/machineagency/jubilee/wiki/Using-Jubilee-for-3D-Printing)
 
-## Maintenance
+### Maintenance
 * [General Maintenance](https://github.com/machineagency/jubilee/wiki/General-Maintenance)
 * [Tool Plate Disc Replacement]
 * [Twist Lock Pin Replacement]
 * [Avoiding Loose Screws]
 
-## Extending Jubilee
+### Extending Jubilee
 * [Community Mods](https://github.com/machineagency/jubilee/wiki/Community-Mods)
 * [Guidelines for Extension](https://github.com/machineagency/jubilee/wiki/Guidelines-for-Extension)
-### Extruder Tools
+#### Extruder Tools
 * [Bondtech Direct-Drive Extruder](https://github.com/machineagency/jubilee/wiki/Bondtech-Direct-Drive-Extruder)
 * [E3D Hemera]
-### Plotting Tools
+#### Plotting Tools
 * [Passive Pen Tool]
-### Custom Bed Plates
+#### Custom Bed Plates
 * [Magnetic Bed]
 
-## Troubleshooting
+### Troubleshooting
 * [Common 3D Printing Problems](https://github.com/machineagency/jubilee/wiki/Common-3D-Printing-Problems)
 * [Inconsistent Tool Pickup](https://github.com/machineagency/jubilee/wiki/Inconsistent-Tool-Pickup)
 
-## Contributing
+### Contributing
 * [Flagging Issues](https://github.com/machineagency/jubilee/wiki/Issues)
 * [Adding to the Wiki](https://github.com/machineagency/jubilee/wiki/Adding-to-the-Wiki)
 * [Adding a Shopping List]

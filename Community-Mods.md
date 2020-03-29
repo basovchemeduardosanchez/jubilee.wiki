@@ -17,3 +17,13 @@
 * [Meanwell PSU Screw Terminal Cover](https://github.com/BryanHaven/Jubilee-Hemera-Tool-Mount/blob/master/STLs/Terminal%20Cover.STL) by BryanHaven
 * [Jubilee_9mm_MGN15_Conversion](https://github.com/HaythamB/Jubilee_9mm_MGN15_Conversion) by HaythamB
     * "A simple repository of upgraded components to switch the Jubilee toolchanger to 9mm Gates 2GT belts, toothed and smooth idlers, and 20T pulleys, running on MGN15 rails on Y and MGN12 rails on X"
+* [Jubilee PanelDue7i Case - dual color](https://www.thingiverse.com/thing:4222324) by HaythamB
+    * "A quick remix of the case to include the Jubilee project 'logo' and some color on the reset button actuator."
+
+## Software Mods
+* [Install OpenCV](https://github.com/DanalEstes/installOpenCV)
+    * Comprehensive installer for OpenCV on Raspbian (raspberry Pi). Does NOT install virtualized.
+* [Duet Web API](https://github.com/DanalEstes/DuetWebAPI)
+    * Python interface to Duet RepRap V2 or V3 firmware.
+* [TAMV](https://github.com/DanalEstes/TAMV)
+    * TAMV = Tool Align Machine Vision for Duet based tool changing 3D printers.

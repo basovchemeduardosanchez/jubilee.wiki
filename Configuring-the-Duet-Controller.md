@@ -5,6 +5,6 @@ Configuring a "Jubilee" style machine on the Duet controller is a matter of simp
 
 Unplug the Duet2's MicroSD card and plug it into your computer.
 
-Open the SD card's file system. Overwrite all files in the *sys* and *macros* folders with Jubilee's [sys](https://github.com/machineagency/jubilee/tree/dev/new_folder_structure/software/duet_config_files/duet2/sys) and [macros](https://github.com/machineagency/jubilee/tree/dev/new_folder_structure/software/duet_config_files/duet2/macros) folder contents from the repository.
+Open the SD card's file system. Overwrite all files in the *sys* and *macros* folders with Jubilee's [sys](https://github.com/machineagency/jubilee/tree/master/software/duet_config_files/duet2/sys) and [macros](https://github.com/machineagency/jubilee/tree/master/software/duet_config_files/duet2/macros) folder contents from the repository.
 
 Remove the MicroSD card from your computer and plug it back into Jubilee's Duet controller. Jubilee is now ready to be powered on.
