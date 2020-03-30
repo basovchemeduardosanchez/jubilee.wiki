@@ -1,4 +1,5 @@
 **This page is a draft and definitely not finished yet**
+
 The goal is to set the XYZ offset values per nozzle such that all nozzles are aligned relative to each other. In other words, if we start at location (a,b,c) with *Tool-0*, change to any other tool, and return to location (a,b,c), the nozzle tips should be in more-or-less the exact same spot. In practice we can align tools within 0.02mm of each other in XY using the method below.
 
 ## Part 1: Measuring Z offsets
