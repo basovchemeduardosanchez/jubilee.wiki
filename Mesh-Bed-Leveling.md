@@ -15,7 +15,9 @@ Next execute the probing with
     
     G29
     
-When the process completes, a window with a heightmap should pop up.
+When the process completes, a window with a heightmap should pop up that looks something like this:
+
+![](img/mesh_bed_compensation.PNG)
 
 After inspecting and closing the window, you must still apply the mesh bed compensation. The best place to do this is in the **homez.g** file. At the very beginning of the file, add
     
