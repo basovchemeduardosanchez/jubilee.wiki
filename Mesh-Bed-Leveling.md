@@ -1,5 +1,8 @@
 Most beds aren't perfectly flat, but software measurement and compensation can account for an imperfect bed with Mesh Bed Leveling. This process collects a series of height points along a grid pattern overlayed on your bed and then applies a linear interpolation between heights such that XY movement also causes some small corrective movement in Z.
 
+## ZProbe Offset Assumption
+In a single-extruder setup, mesh bed compensation is usually defined where the ZProbe has some XY offset from the extruder tip. Since Jubilee can change tools, we will instead collect the height map assuming a virtual tool that is directly on top of the ZProbe. In other words, we assume *no* offset during the point collection process. When we calculate tool offsets per-tool later, we will measure the offset from the virtual tool (aka: the ZProbe) and apply them there.
+
 ## Instructions
 Ensure that **all tools are put away** and that **all axes are homed**. Then unapply any existing Mesh offset with
     
