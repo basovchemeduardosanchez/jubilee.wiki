@@ -1,6 +1,7 @@
 ### Getting Started
 * [Home](https://github.com/machineagency/jubilee/wiki)
 * [Specs](https://github.com/machineagency/jubilee/wiki/Feature-Breakdown)
+* [Frame Layout](https://github.com/machineagency/jubilee/wiki/Frame-Layout)
 
 ### Background
 * [Project Goals](https://github.com/machineagency/jubilee/wiki/Project-Goals)
