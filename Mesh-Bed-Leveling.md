@@ -1,8 +1,28 @@
-## Probe Offset
-Before mesh bed leveling you will need to know the probe offset from the tool. The default tool's probe offset is shown below.
+Most beds aren't perfectly flat, but software measurement and compensation can account for an imperfect bed with Mesh Bed Leveling. This process collects a series of height points along a grid pattern overlayed on your bed and then applies a linear interpolation between heights such that XY movement also causes some small corrective movement in Z.
 
-![](img/default_extruder_probe_offset.PNG)
+## Instructions
+Ensure that **all tools are put away** and that **all axes are homed**. Then unapply any existing Mesh offset with
+    
+    M561
+    
+From here, define the grid dimensions and number of points with
+    
+    M557 X10:290 Y10:290 P6
+    
+The above command tells the machine to probe 36 pts (6 x 6) within the square formed by corner coordinates (10, 10) and (290, 290). We do not recommend increasing the square size. However, you can increase the number of points per axis if you like. The process will simply take longer with marginal gains.
 
-Note that if you are using a different style of tool, this nominal offset will be different.
+Next execute the probing with
+    
+    G29
+    
+When the process completes, a window with a heightmap should pop up.
 
-**TODO: Finish writing this..**
+After inspecting and closing the window, you must still apply the mesh bed compensation. The best place to do this is in the **homez.g** file. At the very beginning of the file, add
+    
+    M561
+    
+and at the very end of the file, add
+    
+    G29 S1
+    
+Doing so cancels existing offsets before running the 3-point bed leveling process and then applies them as soon as the 3-point leveling process is finished.
