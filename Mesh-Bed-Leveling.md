@@ -19,7 +19,7 @@ When the process completes, a window with a heightmap should pop up that looks s
 
 ![](img/mesh_bed_compensation.PNG)
 
-After inspecting and closing the window, you must still apply the mesh bed compensation. The best place to do this is in the **homez.g** file. At the very beginning of the file, add
+After inspecting and closing the window, the settings will be saved to the SD card, but you must still tell the machine to *apply* the mesh bed compensation. The best place to do this is in the **homez.g** file. At the very beginning of the file, add
     
     M561
     
