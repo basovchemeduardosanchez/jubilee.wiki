@@ -14,6 +14,8 @@
     * "Simple ooze blocker for parking nozzles over 3mm high temperature silicone pieces. Prevents nozzle ooze during parked position, and just makes life a little bit easier when doing multi-material prints."
 
 ## Frame Mods
+* [Springloaded Tool Post Demo](https://www.youtube.com/watch?v=SeC3bWgSqpk) by @MiasmicTruth on Discord.
+    * This modification ensures that the tool is pushing into the coupling when it is locked in.
 * [Meanwell PSU Screw Terminal Cover](https://github.com/BryanHaven/Jubilee-Hemera-Tool-Mount/blob/master/STLs/Terminal%20Cover.STL) by BryanHaven
 * [Jubilee_9mm_MGN15_Conversion](https://github.com/HaythamB/Jubilee_9mm_MGN15_Conversion) by HaythamB
     * "A simple repository of upgraded components to switch the Jubilee toolchanger to 9mm Gates 2GT belts, toothed and smooth idlers, and 20T pulleys, running on MGN15 rails on Y and MGN12 rails on X"
