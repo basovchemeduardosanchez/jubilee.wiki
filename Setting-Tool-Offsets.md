@@ -36,7 +36,7 @@ TODO: FINISH THIS PART.
 ## Measuring XY offsets
 Here, when the carriage is empty, we assume a "virtual tool" that sits directly on top of the ZProbe location. The goal is to find the XY offset from tool to ZProbe as shown in the image below.
 
-![](img/nozzle_alignment.PNG)
+![](img/default_extruder_probe_offset.PNG)
 
 Note that it is not sufficient to simply take the values from the CAD model as shown above. Each tool is assembled slightly differently, so these values need to be measured on the actual tool itself.
 
