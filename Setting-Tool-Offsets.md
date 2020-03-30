@@ -34,22 +34,16 @@ TODO: FINISH THIS PART.
 
 
 ## Measuring XY offsets
-Here, when the carriage is empty, we assume a "virtual tool" that sits directly on top of the ZProbe location. The goal is to find the XY offset from tool to ZProbe as shown in the image below.
+The goal is to find the XY offset from tool to ZProbe as shown in the image below.
 
 ![](img/default_extruder_probe_offset.PNG)
 
-Note that it is not sufficient to simply take the values from the CAD model as shown above. Each tool is assembled slightly differently, so these values need to be measured on the actual tool itself.
+But wait!! Sadly it is not sufficient to simply snag the values from the CAD model like above. Each tool is assembled slightly differently, so these values need to be measured on the actual tool itself.
 
-To start, we will get a measurement from 
+Fret not! This process is very straightforward to do with a cheap USB Microscope. 
 
-For extruders there are two ways of measuring tool offsets
-* by [printing a Vernier scale](https://www.thingiverse.com/thing:2847643)
-* using a usb microscope
-
-This page discusses the usb microscope method as it is more generalizeable across tools.
 ### Measuring and Setting Offsets with a USB Microscope
-
-USB Microscopes are now fairly cheap. We use [this microscope](https://www.amazon.com/Jiusion-Magnification-Endoscope-Microscope-Compatible/dp/B06WD843ZM/ref=sxin_0_ac_d_pm?ac_md=1-0-VW5kZXIgJDI1-ac_d_pm&keywords=usb+microscope&pd_rd_i=B06WD843ZM&pd_rd_r=1811b325-b820-4b6f-9fce-a85e8a277f10&pd_rd_w=MMazw&pd_rd_wg=RWvMx&pf_rd_p=02e79b16-eab7-4369-852f-d04a58a4d9b5&pf_rd_r=X51ES1ATDR7SC9P0JS8A&psc=1&qid=1571593016) ($22) for calibration.
+We use [this microscope](https://www.amazon.com/Jiusion-Magnification-Endoscope-Microscope-Compatible/dp/B06WD843ZM/ref=sxin_0_ac_d_pm?ac_md=1-0-VW5kZXIgJDI1-ac_d_pm&keywords=usb+microscope&pd_rd_i=B06WD843ZM&pd_rd_r=1811b325-b820-4b6f-9fce-a85e8a277f10&pd_rd_w=MMazw&pd_rd_wg=RWvMx&pf_rd_p=02e79b16-eab7-4369-852f-d04a58a4d9b5&pf_rd_r=X51ES1ATDR7SC9P0JS8A&psc=1&qid=1571593016) ($22) for calibration.
 
 ### The General Idea
 Our goal is to have the active tips of all tool move to the same position in the real world when commanded to move to the same position. Our coupling is **repeatable**, so the a single tool will be picked up in a consistent fashion. But all tools will be assembled slightly differently, so their "pickup" locations will likely all be different. We must dial in a constant offset setting for each tool such that they match each other.
