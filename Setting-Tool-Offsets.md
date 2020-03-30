@@ -1,6 +1,7 @@
 **This page is a draft and definitely not finished yet**
+The goal is to set the XYZ offset values per nozzle such that all nozzles are aligned relative to each other. In other words, if we start at location (a,b,c) with *Tool-0*, change to any other tool, and return to location (a,b,c), the nozzle tips should be in more-or-less the exact same spot. In practice we can align tools within 0.02mm of each other in XY using the method below.
 
-## Measuring Z offsets
+## Part 1: Measuring Z offsets
 This guide shows you how to set the tool height from the bed such that the lowest tip of the tool touches the bed at Z=0.
 
 ### Note:
@@ -32,6 +33,14 @@ TODO: FINISH THIS PART.
 
 
 ## Measuring XY offsets
+Here, when the carriage is empty, we assume a "virtual tool" that sits directly on top of the ZProbe location. The goal is to find the XY offset from tool to ZProbe as shown in the image below.
+
+![](img/nozzle_alignment.PNG)
+
+Note that it is not sufficient to simply take the values from the CAD model as shown above. Each tool is assembled slightly differently, so these values need to be measured on the actual tool itself.
+
+To start, we will get a measurement from 
+
 For extruders there are two ways of measuring tool offsets
 * by [printing a Vernier scale](https://www.thingiverse.com/thing:2847643)
 * using a usb microscope
