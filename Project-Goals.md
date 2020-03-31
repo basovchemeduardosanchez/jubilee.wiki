@@ -35,13 +35,12 @@ Think of it as a specific flavor of *design-for-manufacturing* where the manufac
     * Assembly instructions should be stylized consistently
 * Separation of Concerns
     * as applied to Control Software. Jubilee should be "slicer agnostic." Complexities such as changing tools should be encapsulated by the firmware and tool change macros.
-    * as applied to *Interface* and *Application*. Custom applications (within reason) should be possible without modifying the design of the frame. Tools and bed plates should be the primary components that merit redesign while the frame remains mostly unchanged.
+    * as applied to separating *application* from *motion interface*. Custom applications (within reason) should be possible without modifying the design of the motion system. Tools and bed plates should be the primary components that merit redesign while the frame remains mostly unchanged.
 
 ## Other Objectives
 Apart from fabricatability, here's a few other principles that we adhered to:
-* *separation of concerns*. functionality for a specific tool type should be completely separate from the system that provides motion.
 * 3D printed parts should minimize the use of support material
-* 3D printed parts should avoid features requiring support material where dimensional accuracy is required
+* 3D printed parts should avoid features that require support material where dimensional accuracy is required
 * 3D printed parts should be simple enough to print correctly on a broad range of affordable (under $1000) printers.
 * the hardware design should be reproducible to the same level of fidelity by both novice and expert without relying on knowledge outside the documentation. External references are OK, however.
 * Dimensional accuracy should be achieved through (1) *exact constraint design principles*, (2) a reliable manufacturing process, or (3) measurement/alignment tools, but not through the motor skills or judgment of the assembler. 
