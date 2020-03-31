@@ -33,8 +33,9 @@ Think of it as a specific flavor of *design-for-manufacturing* where the manufac
 * Minimize _Cognitive Overhead_, the thinking burden placed on the user to understand how something maps to the other.
     * Assembly instructions should be broken down step-by-step in a way that seems logically consistent. (In video editing terms, no _jump cuts_.)
     * Assembly instructions should be stylized consistently
-* Separation of Concerns as applied to Control Software
-    * Jubilee should be "slicer agnostic." Complexities such as changing tools should be encapsulated by the firmware and tool change macros.
+* Separation of Concerns
+    * as applied to Control Software. Jubilee should be "slicer agnostic." Complexities such as changing tools should be encapsulated by the firmware and tool change macros.
+    * as applied to *Interface* and *Application*. Custom applications (within reason) should be possible without modifying the design of the frame. Tools and bed plates should be the primary components that merit redesign while the frame remains mostly unchanged.
 
 ## Other Objectives
 Apart from fabricatability, here's a few other principles that we adhered to:
