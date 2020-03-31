@@ -3,6 +3,7 @@ For the mechanical assembly, all subassemblies are detailed with step-by-step vi
 
 ### Pre-requisite Knowledge
 * [How to install Heat-Set Inserts via the *Plate Press* Technique](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/)
+* [Working with Inside Corner Brackets]
 * [How to use an Arbor Press]
 * Tip: print this [Fastener Reference Sheet](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/vitamin_reference_sheet.pdf) at 100% scale for an easy sanity check.
 * [How to crimp Molex Connectors](https://www.youtube.com/watch?v=8jcfD1UW8SE)
