@@ -2,4 +2,4 @@
 
 More details on wiring Coming Soon!
 
-For starters, check out the [Duet2's Dozuki documentation](https://duet3d.dozuki.com/Guide/2.)+Wiring+your+Duet/9) for wiring a generic machine.
+For starters, check out the [Duet2's Dozuki documentation](https://duet3d.dozuki.com/Guide/2.\)+Wiring+your+Duet/9) for wiring a generic machine.
