@@ -40,3 +40,10 @@ To enable movement before homing, type this:
     
 ## 3. Checking Limit Switches
 Before homing, we must ensure that the machine limit switches are plugged in.
+
+### On a Duet 2
+The Duet2 features one LED per endstop. Pushing the limit switch, should cause these lights to turn off until the switch is released.
+    
+    GIF Here
+    
+Check the X, Y, Z, and E0 (technically the U) axis switches now by pressing them with your hand and ensuring that the corresponding lights blink.
