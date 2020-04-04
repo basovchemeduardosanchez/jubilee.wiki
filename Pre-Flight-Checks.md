@@ -22,9 +22,7 @@ The Config file assumes a Jubilee setup with two extruders. If you start with on
 ## 2. Checking Direction of Movement
 The Jubilee coordinate system is defined like this:
     
-    PICTURE HERE with
-        StepperX (Stepper 0) and StepperY (Stepper 1)
-        Coordinate Frame placed at the origin on the corner of the bed plate
+![](/img/xy_origin_reference.PNG)
    
 X and Y are oriented such that 0,0 is in the corner of the usable (300x300) build plate region. The choice of origin is such that you can change the parking post locations of tools without having to work with negative values.
 
