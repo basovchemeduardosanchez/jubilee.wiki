@@ -9,7 +9,7 @@ If you are using the StepperOnline Toolchanger Lock Motor (pn: 14HS13-0804S-PG5)
     M906 U900 I60                           ; StepperOnline U motor current and idle motor percentage. Do not lower idle current.
     
     
-If you are using the LDO Toolchanger Lock Motor (pn: ???), the settings for that motor should look like this:
+If you are using the LDO Toolchanger Lock Motor (pn: LDO-28STH32-0674APG14(JVU)), the settings for that motor should look like this:
     
     M92 U30.578                             ; Steps/deg for U from (200 * 4 * 13.76)/360
     M906 U670 I60                           ; LDO U motor current and idle motor percentage. Do not lower idle current.
