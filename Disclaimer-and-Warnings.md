@@ -1,0 +1,1 @@
+Warning! Jubilee requires mains electricity, either 120V or 220V depending on your country of operation. Working with mains electricity can be dangerous and we are in no way responsible for any form of injury or death related to use or misuse of these source files and instructions.
