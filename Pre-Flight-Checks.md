@@ -26,7 +26,7 @@ The Jubilee coordinate system is defined like this:
    
 X and Y are oriented such that 0,0 is in the corner of the usable (300x300) build plate region. The choice of origin is such that you can change the parking post locations of tools without having to work with negative values.
 
-If the Z axis seems confusing, imagine it from the bed's perspective. Here, the bed is fixed and the XY frame moves up and down. When Z increases, the XY frame and attached tool get further away. When Z decreases, the XY frame and attached tool get closer.
+Z increases when the bed gets farther away from the XY gantry. If the Z axis seems confusing, imagine it from the bed's perspective. Here, the bed is fixed and the XY frame moves up and down. When Z increases, the XY frame and attached tool get further away. When Z decreases, the XY frame and attached tool get closer. At Z=0, the nozzle tip is touching the bed.
 
 To make sure you wired your stepper motors correctly, we will "baby-step" your stepper motors 1mm in the positive X, Y, and Z directions.
 
