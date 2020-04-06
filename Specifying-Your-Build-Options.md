@@ -17,7 +17,7 @@ The [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1R
 ### Crossbar Options
 * **Deprecated:** 6mm Carbon Fiber Crossbar
     * Light and stiff. This option was part of the original design, made by requesting a [custom DXF](https://github.com/machineagency/jubilee/tree/master/frame/fabrication_exports/machined_parts/crossbar) from CNCMadness and installing four press-fit [composite inserts](https://www.mcmaster.com/93918a102). Assembly Instructions remain on the wiki.
-    * ~140 grams
+    * ~140 grams + 20 grams with inserts
     * Top Speed: 15000 - 20000 mm/min.
 * **Default:** Aluminum Crossbar
     * a pocketed aluminum crossbar, enabling the machine to carry heavier tools and operate at higher temperatures without warping. It is also substantially easier to assemble than the carbon fiber crossbar.
