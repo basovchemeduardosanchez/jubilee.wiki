@@ -27,7 +27,16 @@ The instructions must be completed sequentially from *Section 1* to *Section 3*.
 
 #### Section 2
 * [Lower Frame Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/lower_frame_assembly.pdf)
-* [CoreXY Frame Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/corexy_frame_assembly_instructions.pdf)
+* [CoreXY Frame Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/corexy_frame_assembly_instructions.pdf): This assembly can be particularly challenging, so links to instructional videos are below.
+    * [03 Carriage Center Installation](https://youtu.be/4dDEeGjjYc8)
+    * [04 Y Rail Assembly](https://youtu.be/cdLz84XV2EM)
+    * [05 Plate Installation](https://youtu.be/qILBMwtMxlk)
+    * [06 Y Rail Installation](https://youtu.be/seu1Uwjbq0I)
+    * [07 Plate Installation](https://youtu.be/v65LMde2QNw)
+    * [08 Crossbar Adjustment](https://youtu.be/dLEzAO9RLmA)
+    * [08 Crossbar Installation](https://youtu.be/8J8ZPFDeBZc)
+    * [09 Carriage Back Installation](https://youtu.be/WobgT8zh9s4)
+
 
 #### Section 3
 * [Z Axis Assembly](https://github.com/machineagency/jubilee/blob/master/frame/assembly_instructions/frame/z_axis_assembly.pdf)
