@@ -17,7 +17,7 @@ Other materials, such as PETG, may also work. We welcome feedback on various mat
 
 
 ## Frame Printed Parts and Quantities
-* 1x [x_limit_trigger.STL](https://github.com/machineagency/jubilee/blob/master/frame/upgrades/aluminum_crossbar/fabrication_exports/stls/x_limit_trigger.STL)
+* 1x [x_limit_trigger.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/x_limit_trigger.STL)
 * 3x [z_thrust_bearing_spacer.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/z_thrust_bearing_spacer.STL)
 * 1x [back_z_motor_plate.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/back_z_motor_plate.STL)
 * 1x [front_left_z_motor_plate.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/front_left_z_motor_plate.STL)
