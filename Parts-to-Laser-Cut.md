@@ -22,9 +22,6 @@ If you are unsure, using the offset files is probably your best bet.
 ## Delrin Laser-Cut Parts and Quantities
 ### 1/16th in. Delrin
 * 2x Cinch Plate
-* 2x Back Pulley Reinforcement Plate
-* 2x Crossbar Pulley Reinforcement Plate
-* 2x Motor Pulley Reinforcement Plate
 
 ### 1/8th in. Delrin
 * 2x Compression Flexure *per tool*
