@@ -29,8 +29,8 @@ For a set of **two** extruders, all parts to buy are called out in [this spreads
 * [Groovemount Clip](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/groovemount_clip.STL)
 * [Left Parking Wing](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/left_parking_wing.STL)
 * [Right Parking Wing](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/right_parking_wing.STL)
-* [Wedge Plate](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/v_groove_locking_plate.STL)
-    * 0.1mm layer height
+* [Wedge Plate](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/base_tool/fabrication_exports/wedge_plate.STL)
+    * 0.1mm layer height. *This is critical*
 * [Ooze Wiper](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/ooze_wiper.STL)
 * [Tool Cable Management Bracket](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tools/extruders/direct_drive_bondtech_groovemount_extruder/fabrication_exports/tool_cable_management_bracket.STL)
 * [Parking Post Base 47mm](https://github.com/machineagency/jubilee/blob/master/tools/jubilee_tools/tool_posts/configurable_tool_post/fabrication_exports/parking_post_base_47mm.STL)
