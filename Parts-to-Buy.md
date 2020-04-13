@@ -40,7 +40,6 @@ Some small-scale manufacturers and part vendors are either reselling Jubilee's h
     * [Mandala Rose Works Jubilee crossbar](https://hightemp3d.com/collections/jubilee-and-toolchanger-stuff/products/jubilee-crossbar)
     * [Jubilee twist lock](https://hightemp3d.com/collections/jubilee-and-toolchanger-stuff/products/twist-lock-for-toolchanger)
     * [M3 Heat-set inserts](https://hightemp3d.com/collections/jubilee-and-toolchanger-stuff/products/a-bag-of-m3-thread-inserts-high-quality-for-the-jubilee)
-    * [8mm polished steel balls for coupling](https://hightemp3d.com/collections/jubilee-and-toolchanger-stuff/products/polished-8-mm-steel-ball-with-m3-thread)
 * [Mandala Rose Works](https://www.mandalaroseworks.com/jubilee)
     * [Jubilee crossbar](https://www.mandalaroseworks.com/jubilee/crossbar)
 
