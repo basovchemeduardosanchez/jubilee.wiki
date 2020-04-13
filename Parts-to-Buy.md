@@ -37,6 +37,11 @@ Some small-scale manufacturers and part vendors are either reselling Jubilee's h
 * High Temp 3D
     * [Spring Guide](https://hightemp3d.com/collections/jubilee-and-toolchanger-stuff/products/sprint-guide-cut-to-length) cut to length
     * [Complete 2020 Misumi Extrusion Kits](https://hightemp3d.com/collections/jubilee-and-toolchanger-stuff/products/jubilee-extrusion-kit)
+    * [Mandala Rose Works Jubilee Crossbar](https://hightemp3d.com/collections/jubilee-and-toolchanger-stuff/products/jubilee-crossbar)
+    * [Jubilee Twist lock](https://hightemp3d.com/collections/jubilee-and-toolchanger-stuff/products/twist-lock-for-toolchanger)
+    * [M3 Heat-set inserts](https://hightemp3d.com/collections/jubilee-and-toolchanger-stuff/products/a-bag-of-m3-thread-inserts-high-quality-for-the-jubilee)
+    * [8mm polished steel balls for coupling](https://hightemp3d.com/collections/jubilee-and-toolchanger-stuff/products/polished-8-mm-steel-ball-with-m3-thread)
+    * 
 
 
 ## Alternates
