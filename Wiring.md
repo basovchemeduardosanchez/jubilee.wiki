@@ -3,7 +3,7 @@
 ## Duet 2 + Duex5 Wiring
 ### Motors
 
-![](files/duet2_motor_wiring_diagram.png)
+![](files/duet2_motor_wiring.png)
 
 * [Full PDF of Motor Wiring Diagram](files/duet2_motor_wiring_diagram.pdf)
 
