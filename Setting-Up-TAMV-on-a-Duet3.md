@@ -93,7 +93,6 @@ You'll get a welcoming message from Danal, and the script will prompt you for a 
 1. Launch a terminal window into your home directory (if you don't already have one open from the last step). Make sure you're actually in the home location "/home/_username_" e.g. ```cd/home/pi```
 
 2. Run the following command to clone the repo to the local folder:
-
 ```git clone https://github.com/DanalEstes/DuetWebAPI.git```
 ![Cloning repo](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/03-DuetWebAPI/01.PNG)
 
@@ -101,7 +100,6 @@ You'll get a welcoming message from Danal, and the script will prompt you for a 
 1. Launch a terminal window into your home directory (if you don't already have one open from the last step). Make sure you're actually in the home location "/home/_username_" e.g. ```cd/home/pi```
 
 2. Run the following command to clone the repo to the local folder:
-
 ```git clone https://github.com/DanalEstes/TAMV.git```
 ![Cloning repo](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/04-TAMV/01.PNG)
 
