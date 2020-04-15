@@ -134,7 +134,9 @@ Preliminary steps
 1. Run TAMV with no arguments. This MUST be on a VNC session, not ssh (because you have to see the graphic image). 
 
 ```cd ```
+
 ```cd TAMV```
+
 ```./TAMV.py```
 
 2. It will mount Tool0 and ask you to jog the tool over the camera. 
