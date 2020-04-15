@@ -1,5 +1,8 @@
 ##Useful Links
-[Set up headless Raspberry Pi VNC](https://scruss.com/blog/2017/06/12/headless-raspberry-pi-vnc-useful-resolution/)
+
+1. [Set up headless Raspberry Pi VNC](https://scruss.com/blog/2017/06/12/headless-raspberry-pi-vnc-useful-resolution/)
+2. [VNC Viewer for Windows (freeware)](https://www.realvnc.com/en/connect/download/viewer/)
+3. [PuTTY SSH client for Windows (freeware)](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
 #Installation steps:
 ## 0. What you'll need before you start
