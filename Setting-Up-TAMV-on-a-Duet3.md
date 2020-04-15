@@ -6,7 +6,7 @@
 
 # Installation steps:
 1. [Enable boot to desktop and VNC for your Raspberry Pi](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#1-enable-boot-to-desktop-and-vnc-for-your-raspberry-pi)
-2. [Connect to Pi using VNC Viewer on Windows](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#2-connect-to-pi-using-vnc-viewer-on-windows)
+2. [Connect to the Raspberry Pi using VNC Viewer on Windows](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#2-connect-to-the-raspberry-pi-using-vnc-viewer-on-windows)
 3. [Install the OpenCV libraries and dependencies](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#3-install-the-opencv-libraries-and-dependencies)
 4. [Install the DuetWebAPI library](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#4-install-the-duetwebapi-library)
 5. [Install the TAMV library](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#5-install-the-tamv-library)
@@ -54,7 +54,7 @@
 
 1.12. Once you're done, reboot the Raspberry Pi!
 
-## 2. Connect to Pi using VNC Viewer on Windows
+## 2. Connect to the Raspberry Pi using VNC Viewer on Windows
 ## 3. Install the OpenCV libraries and dependencies
 ## 4. Install the DuetWebAPI library
 ## 5. Install the TAMV library
