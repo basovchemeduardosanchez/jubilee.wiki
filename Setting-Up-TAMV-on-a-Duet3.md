@@ -1,9 +1,9 @@
 # Overview
-*** TAMV = Tool Alignment with Machine Vision. **
+* TAMV = Tool Alignment with Machine Vision. 
 
 Fully automated process that uses a camera to calculate 'G10 Xnnn Ynnn' commands that go in your config.g to correctly set the X Y alignment for correct tool-to-tool behavior when printing. 
 
-*** ZTATP = Z Tool Align with Touch Plate.**
+* ZTATP = Z Tool Align with Touch Plate.
 
 Fully automated process that uses a touch plate to calculate 'G10 Znnn' commands that go in your config.g to correctly set the Z alignment for tool-to-tool correct behavior when printing. It also sets the bed-to-tool-zero spacing! 
 
