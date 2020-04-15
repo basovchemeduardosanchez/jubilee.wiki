@@ -103,6 +103,7 @@ You'll get a welcoming message from Danal, and the script will prompt you for a 
 1. Launch a terminal window into the directory where TAMV is installed. Assuming you are still in your home directory from the prior step, use ```cd TAMV```
 
 2. Run the following command to clone the repo to the local folder:
+
 ```wget https://raw.githubusercontent.com/DanalEstes/DuetWebAPI/master/DuetWebAPI.py```
 
 ## _(pending) Webcam mounting and TAMV preparation_
