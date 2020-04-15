@@ -15,4 +15,15 @@ Fully automated process that uses a camera to calculate 'G10 Xnnn Ynnn' commands
 
 ## Installation
 
-Follow the installation steps for TAMV [here](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3).  Stop after "Install DuetWebAPI library". 
+Follow the installation steps for TAMV [here](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3).  Stop after "Install the DuetWebAPI library". 
+
+## Wiring
+
+* ZTATP requires a conductive touchplate that is fixed to the bed that can be reached by BOTH the nozzle on each and every tool, and by theZ-Probe. This can be slightly (a few mm) above or below the actual printable surface of the bed. 
+* The touch plate must be grounded, to any ground in the Duet system. 
+
+* There are two ways to wire the nozzles:
+  * Each nozzle has a wire, leading back to a "Y" harness that leads them all into 'io5.in' (or any other endstop connector, if you change the script. 
+  * OR
+  * You can arrange any number of "spring" mechanisms that contact the nozzle *just before* the nozzle contacts the touchplate. 
+
