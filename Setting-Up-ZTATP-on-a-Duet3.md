@@ -27,3 +27,30 @@ Follow the installation steps for TAMV [here](https://github.com/machineagency/j
   * OR
   * You can arrange any number of "spring" mechanisms that contact the nozzle *just before* the nozzle contacts the touchplate. 
 
+
+## Telling it where the touchplate is
+
+Edit the following in the beginning of the script:
+```
+################################
+# Edit these for your printer. #
+################################
+tl = [0,1]            # List of tools to be compared
+yc = 225              # Y line that will clear parked tools when moving in X
+
+xz = 288              # X coord of tool nozzle over flat plate to probe Z. 15x15mm area recommended.
+yz = 285              # Y coord of tool nozzle over flat plate to probe Z. 15x15mm area recommended.
+
+# Note: The particular probe command we use does NOT apply probe offsets. 
+xp = 253              # X coord of Z-Probe over flat plate to probe Z. 15x15mm area recommended.
+yp = 340              # Y coord of Z-Probe over flat plate to probe Z. 15x15mm area recommended.
+```
+
+Note: The printer MUST define Z with a PROBE in config.g.  Even if it is really an endstop switch, it is OK to define that as a probe. 
+
+## Running
+* No VNC or graphics needed. 
+* cd to the directory where TAMV was installed. 
+```./ZTATP.py```
+
+Everything is automated, the ultimate output is 
