@@ -21,7 +21,7 @@
 4. A VNC client of your choosing
 
 ## Enable boot to desktop and VNC for your Raspberry Pi
-1.Login via _SSH_ to your Raspberry Pi and and run the Raspberry Pi config tool using the command:
+1. Login via _SSH_ to your Raspberry Pi and and run the Raspberry Pi config tool using the command:
 
 ```sudo raspi-config```
 ![Running raspi-config](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/00-pi-setup/01.PNG)
