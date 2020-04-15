@@ -17,8 +17,9 @@
 ## What you'll need before you start
 1. A Raspberry Pi with a working installation of Raspbian, with an internet connection from the Pi
 2. Your SUDO user of choice (default is usually the "pi" user) and SUDO password (default is "raspberry") with SSH login
-3. An SSH client of your choosing
-4. A VNC client of your choosing
+3. An SSH client of your choosing, such as [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+4. A VNC client of your choosing, such as [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/)
+
 
 ## Enable boot to desktop and VNC for your Raspberry Pi
 1. Login via _SSH_ to your Raspberry Pi and and run the Raspberry Pi config tool using the command:
