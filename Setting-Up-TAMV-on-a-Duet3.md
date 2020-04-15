@@ -73,8 +73,40 @@
 ![Raspbian desktop](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/01-VNC-setup/05.PNG)
 
 ## 3. Install the OpenCV libraries and dependencies
+3.1. Launch a new "Terminal" process to access the CLI (Command Line Interface) of your Pi
+![Terminal window](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/02-opencv-install/01.PNG)
+
+### The terminal will launch into you "home" directory, which is "/home/_username_" under Linux. The following screenshots were for a user called "tamv", but generally you'll be seeing the "pi" user
+
+3.2. Run the following command from the prompt, which will clone the GitHub repo from Danal to the current folder you're in:
+```git clone https://github.com/DanalEstes/installOpenCV.git```
+![git clone scripts](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/02-opencv-install/02.PNG)
+
+3.3. Once the clone is done, you'll need to switch to the new folder using: ```cd installOpenCV``` and then run the installation script using: 
+```./installOpenCV.sh```
+
+3.4. You'll get a welcoming message from Danal, and the script will prompt you for a sudo password to start installing any updates, dependencies, and upgrades needed to get OpenCV on your machine. Be warned that this process should take anywhere from 45 minutes to an hour to complete, and make sure your Pi doesn't run out of power during this period, especially if you're running it off a battery source.
+![Run installation script](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/02-opencv-install/04.PNG)
+
+3.5. Go grab a coffee/tea/beer/nap until the process is done. It should complete without any warnings since Danal did a great job of setting this up for everyone!
+
+3.6. Once the process has been completed, do a little victory dance if you'd like.
+
 ## 4. Install the DuetWebAPI library
+4.1. Launch a terminal window into your home directory (if you don't already have one open from the last step). Make sure you're actually in the home location "/home/_username_" e.g. ```cd/home/pi```
+
+4.2. Run the following command to clone the repo to the local folder:
+```git clone https://github.com/DanalEstes/DuetWebAPI.git```
+![Cloning repo](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/03-DuetWebAPI/01.PNG)
+
 ## 5. Install the TAMV library
+5.1. Launch a terminal window into your home directory (if you don't already have one open from the last step). Make sure you're actually in the home location "/home/_username_" e.g. ```cd/home/pi```
+
+5.2. Run the following command to clone the repo to the local folder:
+```git clone https://github.com/DanalEstes/TAMV.git```
+![Cloning repo](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/04-TAMV/01.PNG)
+
+
 ## 6. Modify Python path variables to access DuetWebAPI from TAMV
 ## 7. _(pending) Webcam mounting and TAMV preparation_
 ## 8. _(pending) Running TAMV calibration for the first time_
