@@ -1,10 +1,10 @@
-##Useful Links
+## Useful Links
 
 1. [Set up headless Raspberry Pi VNC](https://scruss.com/blog/2017/06/12/headless-raspberry-pi-vnc-useful-resolution/)
 2. [VNC Viewer for Windows (freeware)](https://www.realvnc.com/en/connect/download/viewer/)
 3. [PuTTY SSH client for Windows (freeware)](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
-#Installation steps:
+# Installation steps:
 ## 0. What you'll need before you start
 0.1. A Raspberry Pi with a working installation of Raspbian, with an internet connection from the Pi
 0.2. Your SUDO user of choice (default is usually the "pi" user) and SUDO password (default is "raspberry")
