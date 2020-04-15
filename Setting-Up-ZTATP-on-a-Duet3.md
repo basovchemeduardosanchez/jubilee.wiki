@@ -15,4 +15,4 @@ Fully automated process that uses a camera to calculate 'G10 Xnnn Ynnn' commands
 
 ## Installation
 
-Follow the installation steps for TAMV [here](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3}
+Follow the installation steps for TAMV [here](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3).  Stop after "Install DuetWebAPI library". 
