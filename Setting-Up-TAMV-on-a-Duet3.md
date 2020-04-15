@@ -5,6 +5,15 @@
 3. [PuTTY SSH client for Windows (freeware)](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
 # Installation steps:
+1. [Enable boot to desktop and VNC for your Raspberry Pi](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#1-enable-boot-to-desktop-and-vnc-for-your-raspberry-pi)
+2. [Connect to Pi using VNC Viewer on Windows](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#2-connect-to-pi-using-vnc-viewer-on-windows)
+3. [Install the OpenCV libraries and dependencies](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#3-install-the-opencv-libraries-and-dependencies)
+4. [Install the DuetWebAPI library](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#4-install-the-duetwebapi-library)
+5. [Install the TAMV library](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#5-install-the-tamv-library)
+6. [Modify Python path variables to access DuetWebAPI from TAMV](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#6-modify-python-path-variables-to-access-duetwebapi-from-tamv)
+7. [_(pending)_ Webcam mounting and TAMV preparation](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#7-pending-webcam-mounting-and-tamv-preparation)
+8. [_(pending)_ Running TAMV calibration for the first time](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#8-pending-running-tamv-calibration-for-the-first-time)
+
 ## What you'll need before you start
 1. A Raspberry Pi with a working installation of Raspbian, with an internet connection from the Pi
 2. Your SUDO user of choice (default is usually the "pi" user) and SUDO password (default is "raspberry")
@@ -49,6 +58,6 @@
 ## 3. Install OpenCV libraries and dependencies
 ## 4. Install DuetWebAPI library
 ## 5. Install TAMV library
-## 6. Modifying Python path variables to access DuetWebAPI from TAMV
+## 6. Modify Python path variables to access DuetWebAPI from TAMV
 ## 7. _(pending)_ Webcam mounting and TAMV preparation
 ## 8. _(pending)_ Running TAMV calibration for the first time
