@@ -4,7 +4,9 @@
 2. Your SUDO user of choice (default is usually the "pi" user) and SUDO password (default is "raspberry")
 3. 
 ## 1. Enable boot to desktop and VNC for your Raspberry Pi
-Login via _SSH_ to your Raspberry Pi and and run the Raspberry Pi config tool using the command: ```sudo raspi-config```
+Login via _SSH_ to your Raspberry Pi and and run the Raspberry Pi config tool using the command: 
+```sudo raspi-config```
+[Running raspi-config](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/00-pi-setup/01.PNG)
 ## 2. Connect to Pi using VNC Viewer on Windows
 ## 3. Install OpenCV libraries and dependencies
 ## 4. Install DuetWebAPI library
