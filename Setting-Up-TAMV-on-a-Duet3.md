@@ -1,13 +1,43 @@
+##Useful Links
+[Set up headless Raspberry Pi VNC](https://scruss.com/blog/2017/06/12/headless-raspberry-pi-vnc-useful-resolution/)
+
 #Installation steps:
 ## 0. What you'll need before you start
-1. A Raspberry Pi with a working installation of Raspbian, with an internet connection from the Pi
-2. Your SUDO user of choice (default is usually the "pi" user) and SUDO password (default is "raspberry")
-3. 
+0.1. A Raspberry Pi with a working installation of Raspbian, with an internet connection from the Pi
+0.2. Your SUDO user of choice (default is usually the "pi" user) and SUDO password (default is "raspberry")
+
 ## 1. Enable boot to desktop and VNC for your Raspberry Pi
-Login via _SSH_ to your Raspberry Pi and and run the Raspberry Pi config tool using the command:
+1.1.Login via _SSH_ to your Raspberry Pi and and run the Raspberry Pi config tool using the command:
  
 ```sudo raspi-config```
+
 ![Running raspi-config](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/00-pi-setup/01.PNG)
+
+1.2. Select "3 Boot Options"
+![Boot Options](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/00-pi-setup/02.PNG)
+
+1.3. Select "Desktop / CLI"
+![Desktop/CLI](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/00-pi-setup/03.PNG)
+
+1.4. Select "Desktop"
+![Selecting desktop mode](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/00-pi-setup/04.PNG)
+
+1.5. Now from the main menu, select "5 Interfacing Options"
+![Interfacing options](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/00-pi-setup/05.PNG)
+
+1.6. Select "VNC"
+![VNC](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/00-pi-setup/06.PNG)
+
+1.7. Confirm that you would like to _enable_ VNC server by selecting "Yes"
+![Confirm VNC](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/00-pi-setup/07.PNG)
+
+1.8. You'll get a confirmation that the VNC server has been enabled
+![VNC enabled confirmation](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/00-pi-setup/08.PNG)
+
+1.9. Select the "7 Advanced Options" from the main menu
+1.10. Select "Resolution"
+1.11. Select "DMT Mode 16 1024x768" or any other resolution you'd like
+1.12. Once you're done, reboot the Raspberry Pi!
 ## 2. Connect to Pi using VNC Viewer on Windows
 ## 3. Install OpenCV libraries and dependencies
 ## 4. Install DuetWebAPI library
