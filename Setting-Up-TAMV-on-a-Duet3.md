@@ -124,14 +124,29 @@ You'll get a welcoming message from Danal, and the script will prompt you for a 
 
 ## _(pending) Webcam mounting and TAMV preparation_
 Preliminary steps
-1. Mount webcam somewhere fixed on the bed using gluestick/double sided tape
+1. Mount webcam somewhere fixed on the bed using gluestick/double sided tape OR on the frame in a spot where the nozzle of the tool can be positioned over the lens. 
 2. Shorten webcam focal distance to about an inch away from the lens (webcams are generally set up for longer focus distances so this would probably necessitate opening up the camera shell and manually turning a focus ring)
-3. Remove all E movements from all your tpost and tfree files on the Duet to enable cold-temp tool switching
-4. Clean up all heater blocks from gunk and filament blobs to enable correct nozzle circle detection in TAMV
-5. Make sure DuetWebAPI.py library can be accessed by the TAMV.py file
+3. Heat nozzles and clean up all nozzles from gunk and filament blobs to enable correct nozzle circle detection in TAMV. 
+4. Make sure they cool.  You don't want to 'drool' on the camera!
+5. Set tool active and standby temperatures to 0 before running TAMV.  Again to avoid drooling. 
 
 ## _(pending) Running TAMV calibration for the first time_
+1. Run TAMV with no arguments. This MUST be on a VNC session, not ssh (because you have to see the graphic image). 
+
+```cd ```
+```cd TAMV```
+```./TAMV.py```
+
+2. It will mount Tool0 and ask you to jog the tool over the camera. 
+3. Jog the tool to the camera, and adjust centering (rough), focus, etc, etc, so that there is a good view of the tool.
+3.5 Make a note of the X Y where the tool is over the camera, to make future runs faster. 
+4. Click back to the text window and press Ctrl+C one time.  
+
+Everything after that will be automatic. The final output is G10 statements, one per tool. 
+
 ## _(pending) Post calibration checklist_
 1. Remove webcam from build plate
-2. Restore tpost and tfree files on the Duet to your original versions before alignment
-3. Test print!
+2. Place the G10 commands in config.g 
+3. Print!
+
+Future runs: Supply that X Y you noted above ```./TAMV.py xxx yyy``` and TAMV will not prompt you at all. 
