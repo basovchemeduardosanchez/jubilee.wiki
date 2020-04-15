@@ -57,6 +57,21 @@
 1.12. Once you're done, reboot the Raspberry Pi!
 
 ## 2. Connect to the Raspberry Pi using VNC Viewer on Windows
+2.1. Launch VNC Viewer on your computer, and select "File" -> "New connection..."
+![New connection](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/01-VNC-setup/01.PNG)
+
+2.2 Enter the IP address or network name of your Raspberry Pi in the "VNC Server" field, and give this connection a name to identify it in the VNC viewer connection list
+![Server details](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/01-VNC-setup/02.PNG)
+
+2.3. Right-click on the new connection you've just created and select "Connect"
+![Connect](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/01-VNC-setup/03.PNG)
+
+2.4. You'll be connected to your Raspberry Pi and prompted for a username and password. Use your SUDO login credentials (most commonly the Pi user) and click "Log In"
+![Login to Pi](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/01-VNC-setup/04.PNG)
+
+2.5. Welcome to the Raspbian desktop! Your background and interface may vary depending on the version of Raspbian you have running on the Pi
+![Raspbian desktop](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/01-VNC-setup/05.PNG)
+
 ## 3. Install the OpenCV libraries and dependencies
 ## 4. Install the DuetWebAPI library
 ## 5. Install the TAMV library
