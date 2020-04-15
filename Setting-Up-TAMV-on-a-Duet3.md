@@ -8,8 +8,8 @@
 1. [Enable boot to desktop and VNC for your Raspberry Pi](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#enable-boot-to-desktop-and-vnc-for-your-raspberry-pi)
 2. [Connect to the Raspberry Pi using VNC Viewer on Windows](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#connect-to-the-raspberry-pi-using-vnc-viewer-on-windows)
 3. [Install the OpenCV libraries and dependencies](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#install-the-opencv-libraries-and-dependencies)
-4. [Install the DuetWebAPI library](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#install-the-duetwebapi-library)
-5. [Install the TAMV library](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#install-the-tamv-library)
+4. [Install the TAMV script](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#install-the-tamv-script)
+5. [Install the DuetWebAPI library](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#install-the-duetwebapi-library)
 6. [_(pending) Modify Python path variables to access DuetWebAPI from TAMV_](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#pending-modify-python-path-variables-to-access-duetwebapi-from-tamv)
 7. [_(pending) Webcam mounting and TAMV preparation_](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#pending-webcam-mounting-and-tamv-preparation)
 8. [_(pending) Running TAMV calibration for the first time_](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#pending-running-tamv-calibration-for-the-first-time)
@@ -84,29 +84,27 @@ _*****NOTE: The terminal will launch into your "home" directory, which is "/home
 3. Once the clone is done, you'll need to switch to the new folder using: ```cd installOpenCV``` and then run the installation script using: 
 ```./installOpenCV.sh```
 
-You'll get a welcoming message from Danal, and the script will prompt you for a sudo password to start installing any updates, dependencies, and upgrades needed to get OpenCV on your machine. Be warned that this process should take anywhere from 45 minutes to an hour to complete, and make sure your Pi doesn't run out of power during this period, especially if you're running it off a battery source.
+You'll get a welcoming message from Danal, and the script will prompt you for a sudo password to start installing any updates, dependencies, and upgrades needed to get OpenCV on your machine. Be warned that this process should take anywhere from 45 minutes to three hours to complete, and make sure your Pi doesn't run out of power during this period, especially if you're running it off a battery source.
 ![Run installation script](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/02-opencv-install/04.PNG)
 
-4. Go grab a coffee/tea/beer/nap until the process is done. It should complete without any warnings since Danal did a great job of setting this up for everyone!
+4. Go grab a coffee/tea/beer/nap until the process is done. It should complete without any RED errors (there will be YELLOW warnings, these are OK) since Danal did a great job of setting this up for everyone!
 
 5. Once the process has been completed, do a little victory dance if you'd like.
 
-## Install the DuetWebAPI library
-1. Launch a terminal window into your home directory (if you don't already have one open from the last step). Make sure you're actually in the home location "/home/_username_" e.g. ```cd/home/pi```
+## Install the TAMV script
+1. Launch a terminal window into your home directory (if you don't already have one open from the last step). Make sure you're actually in the home location and your prompt looks similar to this: "pi@duet3:~ $".  If not, enter ```cd```
 
-2. Run the following command to clone the repo to the local folder:
-```git clone https://github.com/DanalEstes/DuetWebAPI.git```
-![Cloning repo](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/03-DuetWebAPI/01.PNG)
-
-## Install the TAMV library
-1. Launch a terminal window into your home directory (if you don't already have one open from the last step). Make sure you're actually in the home location "/home/_username_" e.g. ```cd/home/pi```
-
-2. Run the following command to clone the repo to the local folder:
+2. Run the following command to clone the repo to a local folder:
 ```git clone https://github.com/DanalEstes/TAMV.git```
 ![Cloning repo](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/04-TAMV/01.PNG)
 
 
-## _(pending) Modify Python path variables to access DuetWebAPI from TAMV_
+## Install the DuetWebAPI library
+1. Launch a terminal window into the directory where TAMV is installed. Assuming you are still in your home directory from the prior step, use ```cd TAMV```
+
+2. Run the following command to clone the repo to the local folder:
+```wget https://raw.githubusercontent.com/DanalEstes/DuetWebAPI/master/DuetWebAPI.py```
+
 ## _(pending) Webcam mounting and TAMV preparation_
 Preliminary steps
 1. Mount webcam somewhere fixed on the bed using gluestick/double sided tape
