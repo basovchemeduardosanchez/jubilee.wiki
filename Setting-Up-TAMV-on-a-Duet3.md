@@ -149,6 +149,8 @@ Everything after that will be automatic. The final output is G10 statements, one
 ## _(pending) Post calibration checklist_
 1. Remove webcam from build plate
 2. Place the G10 commands in config.g 
-3. Print!
+3. If you have already manually aligned Z, time to print! 
 
-Future runs: Supply that X Y you noted above ```./TAMV.py xxx yyy``` and TAMV will not prompt you at all. 
+If not, take a look at the ZTATP script. (Wiki page coming soon)
+
+Future runs of TAMV: Supply that X Y you noted above ```./TAMV.py xxx yyy``` and TAMV will not prompt you at all. 
