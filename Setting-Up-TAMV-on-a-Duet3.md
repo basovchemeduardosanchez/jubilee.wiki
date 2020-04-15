@@ -5,7 +5,7 @@ Fully automated process that uses a camera to calculate 'G10 Xnnn Ynnn' commands
 
 * ZTATP = Z Tool Align with Touch Plate.
 
-Fully automated process that uses a touch plate to calculate 'G10 Znnn' commands that go in your config.g to correctly set the Z alignment for tool-to-tool correct behavior when printing. It also sets the bed-to-tool-zero spacing!  (Wiki page coming soon.)
+Fully automated process that uses a touch plate to calculate 'G10 Znnn' commands that go in your config.g to correctly set the Z alignment for tool-to-tool correct behavior when printing. It also sets the bed-to-tool-zero spacing!  Wiki Page [here](https://github.com/machineagency/jubilee/wiki/Setting-Up-ZTATP-on-a-Duet3)
 
 ### Requirements
 * Rasberry Pi 3B or 4B, with USB attached camera (no Picam at this time).
