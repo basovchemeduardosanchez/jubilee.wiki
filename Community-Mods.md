@@ -29,3 +29,4 @@
     * Python interface to Duet RepRap V2 or V3 firmware.
 * [TAMV](https://github.com/DanalEstes/TAMV)
     * TAMV = Tool Align Machine Vision for Duet based tool changing 3D printers.
+    * [Setting up TAMV on a Duet3](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3)
