@@ -13,6 +13,7 @@
 6. [_(pending) Modify Python path variables to access DuetWebAPI from TAMV_](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#pending-modify-python-path-variables-to-access-duetwebapi-from-tamv)
 7. [_(pending) Webcam mounting and TAMV preparation_](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#pending-webcam-mounting-and-tamv-preparation)
 8. [_(pending) Running TAMV calibration for the first time_](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#pending-running-tamv-calibration-for-the-first-time)
+9. [_(pending) Post calibration checklist_](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#post-calibration-checklist)
 
 ## What you'll need before you start
 1. A Raspberry Pi with a working installation of Raspbian, with an internet connection from the Pi
@@ -107,4 +108,15 @@ You'll get a welcoming message from Danal, and the script will prompt you for a 
 
 ## _(pending) Modify Python path variables to access DuetWebAPI from TAMV_
 ## _(pending) Webcam mounting and TAMV preparation_
+Preliminary steps
+1. Mount webcam somewhere fixed on the bed using gluestick/double sided tape
+2. Shorten webcam focal distance to about an inch away from the lens (webcams are generally set up for longer focus distances so this would probably necessitate opening up the camera shell and manually turning a focus ring)
+3. Remove all E movements from all your tpost and tfree files on the Duet to enable cold-temp tool switching
+4. Clean up all heater blocks from gunk and filament blobs to enable correct nozzle circle detection in TAMV
+5. Make sure DuetWebAPI.py library can be accessed by the TAMV.py file
+
 ## _(pending) Running TAMV calibration for the first time_
+## _(pending) Post calibration checklist_
+1. Remove webcam from build plate
+2. Restore tpost and tfree files on the Duet to your original versions before alignment
+3. Test print!
