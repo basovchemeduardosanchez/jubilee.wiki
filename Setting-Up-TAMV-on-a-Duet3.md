@@ -11,8 +11,8 @@
 4. [Install the DuetWebAPI library](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#4-install-the-duetwebapi-library)
 5. [Install the TAMV library](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#5-install-the-tamv-library)
 6. [Modify Python path variables to access DuetWebAPI from TAMV](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#6-modify-python-path-variables-to-access-duetwebapi-from-tamv)
-7. [_(pending)_ Webcam mounting and TAMV preparation](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#7-pending-webcam-mounting-and-tamv-preparation)
-8. [_(pending)_ Running TAMV calibration for the first time](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#8-pending-running-tamv-calibration-for-the-first-time)
+7. [_(pending) Webcam mounting and TAMV preparation_](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#7-pending-webcam-mounting-and-tamv-preparation)
+8. [_(pending) Running TAMV calibration for the first time_](https://github.com/machineagency/jubilee/wiki/Setting-Up-TAMV-on-a-Duet3#8-pending-running-tamv-calibration-for-the-first-time)
 
 ## What you'll need before you start
 1. A Raspberry Pi with a working installation of Raspbian, with an internet connection from the Pi
@@ -59,5 +59,5 @@
 ## 4. Install the DuetWebAPI library
 ## 5. Install the TAMV library
 ## 6. Modify Python path variables to access DuetWebAPI from TAMV
-## 7. _(pending)_ Webcam mounting and TAMV preparation
-## 8. _(pending)_ Running TAMV calibration for the first time
+## 7. _(pending) Webcam mounting and TAMV preparation_
+## 8. _(pending) Running TAMV calibration for the first time_
