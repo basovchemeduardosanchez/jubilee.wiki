@@ -53,4 +53,4 @@ Note: The printer MUST define Z with a PROBE in config.g.  Even if it is really 
 * cd to the directory where TAMV was installed. 
 ```./ZTATP.py```
 
-Everything is automated, the ultimate output is 
+Everything is automated, the ultimate output is G10 commands (containing only a Znnn) that should be placed in config.g. 
