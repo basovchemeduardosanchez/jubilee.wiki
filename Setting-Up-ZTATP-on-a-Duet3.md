@@ -28,7 +28,7 @@ Follow the installation steps for TAMV [here](https://github.com/machineagency/j
   * You can arrange any number of "spring" mechanisms that contact the nozzle *just before* the nozzle contacts the touchplate. 
 
 
-## Telling it where the touchplate is
+## Entering the coordinates of the touchplate
 
 Edit the following in the beginning of the script:
 ```
