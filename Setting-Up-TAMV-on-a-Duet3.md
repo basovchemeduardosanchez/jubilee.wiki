@@ -38,9 +38,13 @@
 ![VNC enabled confirmation](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/00-pi-setup/08.PNG)
 
 1.9. Select the "7 Advanced Options" from the main menu
+
 1.10. Select "Resolution"
+
 1.11. Select "DMT Mode 16 1024x768" or any other resolution you'd like
+
 1.12. Once you're done, reboot the Raspberry Pi!
+
 ## 2. Connect to Pi using VNC Viewer on Windows
 ## 3. Install OpenCV libraries and dependencies
 ## 4. Install DuetWebAPI library
