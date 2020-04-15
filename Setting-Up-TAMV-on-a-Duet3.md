@@ -76,7 +76,7 @@
 3.1. Launch a new "Terminal" process to access the CLI (Command Line Interface) of your Pi
 ![Terminal window](https://github.com/HaythamB/TAMV/blob/H2B/installation-guide/02-opencv-install/01.PNG)
 
-### The terminal will launch into your "home" directory, which is "/home/_username_" under Linux. The following screenshots were for a user called "tamv", but generally you'll be seeing the "pi" user
+_*****NOTE: The terminal will launch into your "home" directory, which is "/home/_username_" under Linux. The following screenshots were for a user called "tamv", but generally you'll be seeing the "pi" user_
 
 3.2. Run the following command from the prompt, which will clone the GitHub repo from Danal to the current folder you're in:
 
