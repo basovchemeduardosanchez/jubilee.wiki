@@ -18,6 +18,7 @@ To get a better sense of what's changing, here's a breakdown of the project vers
 
 ### 0.0.X to 0.0.Y
 * minor change(s)
+* tweaks to firmware config file
 * Updates for stock part compatibility
     * example: updating xy motion components to accept both Gates and Generic brand pulleys. 
 * less than $25US in new parts
