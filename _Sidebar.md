@@ -6,6 +6,7 @@
 ### Background
 * [Project Goals](https://github.com/machineagency/jubilee/wiki/Project-Goals)
 * [Part Numbers](https://github.com/machineagency/jubilee/wiki/Part-Numbers)
+* [Project Versions]
 
 ### Building Jubilee
 * [Specifying Your Build Options](https://github.com/machineagency/jubilee/wiki/Specifying-Your-Build-Options)
