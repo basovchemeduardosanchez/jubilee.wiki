@@ -27,6 +27,8 @@ TODO: write this
 
 ### Adding the Jubilee build plate to Prusa Slicer
 
+![Prusa Bed Model](https://github.com/erikmcclain/Jubilee-Mods/blob/master/wikipics/prusa_slicer_01.png)
+
 Add the files from the link below to a directory on your PC, note if you ever change the files path you will need to re-link the files in Prusa Slicer
 [https://github.com/machineagency/jubilee/tree/master/software/slicer_settings/prusa_slic3r/bed_rendering](https://github.com/machineagency/jubilee/tree/master/software/slicer_settings/prusa_slic3r/bed_rendering)
 
@@ -36,4 +38,4 @@ To add the files follow these steps.
 3.  Load the "Jubilee_Bed_Graphic.png" to "Texture"
 4.  Load the "Jubilee Prusa Plate.stl" to "Model" and press "OK"
 
-![Applying Prusa Bed Modle](https://github.com/erikmcclain/Jubilee-Mods/blob/master/wikipics/prusa_bed_how_to.png)
+![Applying Prusa Bed Model](https://github.com/erikmcclain/Jubilee-Mods/blob/master/wikipics/prusa_slicer_02.png)
