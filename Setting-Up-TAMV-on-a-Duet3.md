@@ -18,6 +18,8 @@ It is entirely possible that your tool change macros do not ensure this today, p
 
 * TAMV itself will always "manhattan move", that is move in square blocks, and will move X (only!) first, they Y (only!) as required to get FROM wherever the tool is after a Tx, TO the camera. 
 
+If (big IF) your tool change macros end with the tool at a 'safe Y', then 'Manhattan moves' will always prevent collisions. In fact, this form of move is best practice within your tool change macros. 
+
 Please read [this section]() for more information.
  
 
