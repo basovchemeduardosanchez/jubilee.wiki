@@ -22,7 +22,7 @@ It is entirely possible that your tool change macros do not ensure this today, p
 
 If (big IF) your tool change macros end with the tool at a 'safe Y', then 'Manhattan moves' will always prevent collisions. In fact, this form of move is best practice within your tool change macros. 
 
-Please read [this section]() for more information.
+Please read [this section](https://github.com/machineagency/jubilee/wiki/Avoiding-collisions-between-tools) for more information.
  
 
 ### Requirements
