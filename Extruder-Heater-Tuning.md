@@ -18,7 +18,7 @@ Where _x_ is the extruder's corresponding heater index. If you did not change th
 
 This procedure takes about 5 minutes and ramps the extruder heater up to 250C and then back down to near-ambient temperature. When the procedure is done, the console will report back with a message describing the heater parameters and listing any warnings.
 
-When the machine is done calibrating, enter (**Note**: M500 does not work with 6HC boards that are paired with the PI, you will need to manually enter this information into your config.g file)
+When the machine is done calibrating, enter (**Note**: M500 does not work currently (4/20/2020) with 6HC boards that are paired with the PI, you will need to manually enter this information into your config.g file)
 
     M500
 
@@ -30,7 +30,7 @@ Currently there is no software support in For Duet3 for remote boards like the 3
 1. Create a temporary wire harness to connect the tool in question directly to the 6HC board (save this harness for the future)
 2. Create a temporary heater entry that assigns the heater to the pins you used on the 6HC board
 3. Follow the standard procedure by running M303 Hx S250 where Hx will be the new temporary heater number 
-4. Manually add the tune to your config file (Ex. M307 H4 A452 C235 D5.5 V24.0)
+4. Manually add the tune to your config.g file (Ex. M307 H4 A452 C235 D5.5 V24.0)
 5. Replace the V parameter the board VIN voltage as reported by M122 B# (where # is the CAN address of the board) when the heater is operating.
 6. Return the wiring to normal and comment out the the temporary heater (you will want this for any time you add or modify a heater)
 
