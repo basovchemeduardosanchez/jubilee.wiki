@@ -10,7 +10,9 @@ Fully automated process that uses a touch plate to calculate 'G10 Znnn' commands
 ZTATP Wiki Page [here](https://github.com/machineagency/jubilee/wiki/Setting-Up-ZTATP-on-a-Duet3)
 
 ### Special note to AVOID MACHINE DAMAGE
-TAMV will move your tools around in ways that may be different than day-to-day printing. In particular, if your camera is anywhere beyond the Y coordinate of the parking stalls for other tools, collisions could occur. To ensure this does not happen, two things must be true:
+TAMV will move your tools around in ways that may be different than day-to-day printing. 
+
+In particular, if your camera is anywhere beyond the Y coordinate of the parking stalls for other tools, collisions could occur. To ensure this does not happen, two things must be true:
 
 * TAMV expects a tool change, as initiated by a T0 or T1 or so forth, will not cause a collision, *no matter where the tool is when the tool change initiates*.  
 
