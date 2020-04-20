@@ -13,7 +13,7 @@ to start an auto-tuning procedure. (Note, if you changed the heater index in you
 
 This procedure takes about 15-20 minutes and ramps the bed up to 100C and then back down to near-ambient temperature. Do not walk away from the printer at this time. Also, be warned that exceeding 130C will permanently damage the magnets in the magnetic build plate. When the procedure is done, the console will report back with a message describing the heater parameters and listing any warnings.
 
-When the machine is done calibrating, enter (**Note**: M500 does not work with 6HC boards that are paired with the PI, you will need to manually enter this information into your config.g file)
+When the machine is done calibrating, enter (**Note**: M500 does not work currently (4/20/2020) with 6HC boards that are paired with the PI, you will need to manually enter this information into your config.g file)
 
     M500
 
