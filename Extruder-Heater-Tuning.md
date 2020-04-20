@@ -8,7 +8,7 @@ You should (re)calibrate the extruder heater
 * if you replaced the temperature sensor
 
 ## Steps
-NOTE: 4/20/2020 The following method will work on normal boards but will not work without some extra steps on heaters attached to remote boards like the 3HC or Tool boards. Look for special instructions below.
+**NOTE: 4/20/2020 **The following method will work on normal boards but will not work without some extra steps on heaters attached to remote boards like the 3HC or Tool boards. Look for special instructions below.
 
 Open Jubilee's web page and navigate to the GCode Console. Tell Jubilee to pickup the extruder tool with the heater you wish to calibrate. Ensure that your extruder's heater and temperature sensor are plugged in and that the sensor is reading believable results. If the extruder is hot, wait for it to cool to an ambient temperature. Then enter:
 
@@ -25,7 +25,7 @@ When the machine is done calibrating, enter (**Note**: M500 does not work curren
 to save the tuning results to the config-override.g file on the SD card.
 
 
-##4/20/2020 Special instructions for remote boards:
+**4/20/2020 Special instructions for remote boards:**
 Currently there is no software support in For Duet3 for remote boards like the 3HC and Tool Boards. To Tune a heater that will be attached follow these additional steps.
 1. Create a temporary wire harness to connect the tool in question directly to the 6HC board (save this harness for the future)
 2. Create a temporary heater entry that assigns the heater to the pins you used on the 6HC board
