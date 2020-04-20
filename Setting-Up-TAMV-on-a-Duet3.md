@@ -9,6 +9,16 @@ Fully automated process that uses a touch plate to calculate 'G10 Znnn' commands
 
 ZTATP Wiki Page [here](https://github.com/machineagency/jubilee/wiki/Setting-Up-ZTATP-on-a-Duet3)
 
+### Special note to AVOID MACHINE DAMAGE
+TAMV will move your tools around in ways that may be different than day-to-day printing. In particular, if your camera is anywhere beyond the Y coordinate of the parking stalls for other tools, collisions could occur. To ensure this does not happen, two things must be true:
+
+* TAMV expects a tool change, as initiated by a T0 or T1 or so forth, will not cause a collision, *no matter where the tool is when the tool change initiates*.  It is entirely possible that your tool change macros do not ensure this today, particularly when a 'current tool' is beyond the Y line of the parking stalls at the moment a tool change is initiated.  
+
+* TAMV itself will always "manhattan move", that is move in square blocks, and will move X (only!) first, they Y (only!) as required to get FROM wherever the tool is after a Tx, TO the camera. Assuming your tool change macros leave tools at a "safe y", this will always work without collision. 
+
+Please read [this section]() for more information.
+ 
+
 ### Requirements
 * Rasberry Pi 3B or 4B, with USB attached camera (no Picam at this time).
 * Almost any webcam with auto-exposure and the ability to focus within a few centimeters of the lens will work. Logitech C270 is one that is known to have a threaded lens and a case that can be removed and replaced with a printed case. 
