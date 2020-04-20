@@ -8,7 +8,7 @@ You should (re)calibrate the extruder heater
 * if you replaced the temperature sensor
 
 ## Steps
-**NOTE: 4/20/2020 ** The following method will work on normal boards but will not work without some extra steps on heaters attached to remote boards like the 3HC or Tool boards. Look for special instructions below.
+**NOTE: 4/20/2020** The following method will work on normal boards but will not work without some extra steps on heaters attached to remote boards like the 3HC or Tool boards. Look for special instructions below.
 
 Open Jubilee's web page and navigate to the GCode Console. Tell Jubilee to pickup the extruder tool with the heater you wish to calibrate. Ensure that your extruder's heater and temperature sensor are plugged in and that the sensor is reading believable results. If the extruder is hot, wait for it to cool to an ambient temperature. Then enter:
 
