@@ -12,9 +12,11 @@ ZTATP Wiki Page [here](https://github.com/machineagency/jubilee/wiki/Setting-Up-
 ### Special note to AVOID MACHINE DAMAGE
 TAMV will move your tools around in ways that may be different than day-to-day printing. In particular, if your camera is anywhere beyond the Y coordinate of the parking stalls for other tools, collisions could occur. To ensure this does not happen, two things must be true:
 
-* TAMV expects a tool change, as initiated by a T0 or T1 or so forth, will not cause a collision, *no matter where the tool is when the tool change initiates*.  It is entirely possible that your tool change macros do not ensure this today, particularly when a 'current tool' is beyond the Y line of the parking stalls at the moment a tool change is initiated.  
+* TAMV expects a tool change, as initiated by a T0 or T1 or so forth, will not cause a collision, *no matter where the tool is when the tool change initiates*.  
 
-* TAMV itself will always "manhattan move", that is move in square blocks, and will move X (only!) first, they Y (only!) as required to get FROM wherever the tool is after a Tx, TO the camera. Assuming your tool change macros leave tools at a "safe y", this will always work without collision. 
+It is entirely possible that your tool change macros do not ensure this today, particularly when a 'current tool' is beyond the Y line of the parking stalls at the moment a tool change is initiated.  
+
+* TAMV itself will always "manhattan move", that is move in square blocks, and will move X (only!) first, they Y (only!) as required to get FROM wherever the tool is after a Tx, TO the camera. 
 
 Please read [this section]() for more information.
  
