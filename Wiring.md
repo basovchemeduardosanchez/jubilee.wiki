@@ -7,7 +7,7 @@ All wires needed for the frame are called out in the diagram below. This wiring 
 
 ![](img/duet2_frame_wiring.png)
 
-* [Full PDF of Motor Wiring Diagram](files/duet2_frame_wiring_diagram.pdf)
+* [Full PDF of Motor Wiring Diagram](files/duet2_frame_wiring.pdf)
 
 ### Tools
 Stay tuned for tool harness wiring and suggestions.
