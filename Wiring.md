@@ -4,6 +4,7 @@
 ### Frame
 
 All wires needed for the frame are called out in the diagram below.
+
 ![](img/duet2_frame_wiring.png)
 
 * [Full PDF of Motor Wiring Diagram](files/duet2_frame_wiring_diagram.pdf)
