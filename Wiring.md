@@ -3,7 +3,7 @@
 ## Duet 2 + Duex5 Wiring
 ### Frame
 
-All wires needed for the frame are called out in the diagram below.
+All wires needed for the frame are called out in the diagram below. This wiring configuration matches the existing config files.
 
 ![](img/duet2_frame_wiring.png)
 
