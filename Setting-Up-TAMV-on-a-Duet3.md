@@ -175,9 +175,10 @@ Future runs of TAMV: Supply that X Y you noted above ```./TAMV.py xxx yyy``` and
 
 ## _Updating To Latest_
 
-wget https://raw.githubusercontent.com/DanalEstes/DuetWebAPI/master/DuetWebAPI.py
+```wget https://raw.githubusercontent.com/DanalEstes/DuetWebAPI/master/DuetWebAPI.py```
 
-wget https://github.com/DanalEstes/TAMV/raw/master/TAMV.py
+```wget https://github.com/DanalEstes/TAMV/raw/master/TAMV.py```
 
-For features run ./TAMV.py -h
+For features rundown
+``` ./TAMV.py -h```
 
