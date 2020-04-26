@@ -174,6 +174,12 @@ If not, take a look at the ZTATP script. (Wiki page coming soon)
 Future runs of TAMV: Supply that X Y you noted above ```./TAMV.py xxx yyy``` and TAMV will not prompt you at all. 
 
 ## _Updating To Latest_
+First Remove old files
+`rm TAMV*`
+
+`rm DuetWeb*`
+
+Then re-downloaded the updates
 
 ```wget https://raw.githubusercontent.com/DanalEstes/DuetWebAPI/master/DuetWebAPI.py```
 
