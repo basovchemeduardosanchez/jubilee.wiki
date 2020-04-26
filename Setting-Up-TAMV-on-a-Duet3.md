@@ -182,9 +182,9 @@ First Remove old files
 
 Then re-downloaded the updates
 
-```wget https://raw.githubusercontent.com/DanalEstes/DuetWebAPI/master/DuetWebAPI.py```
+```wget -N https://raw.githubusercontent.com/DanalEstes/DuetWebAPI/master/DuetWebAPI.py```
 
-```wget https://github.com/DanalEstes/TAMV/raw/master/TAMV.py```
+```wget -N https://github.com/DanalEstes/TAMV/raw/master/TAMV.py```
 
 
 For features rundown
