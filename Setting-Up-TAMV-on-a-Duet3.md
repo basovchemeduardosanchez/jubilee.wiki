@@ -186,6 +186,17 @@ Then re-downloaded the updates
 
 ```wget https://github.com/DanalEstes/TAMV/raw/master/TAMV.py```
 
+En
+chmod 744 TAMV.py
+
+
 For features rundown
+
+`cd TAMV/`
+
 ``` ./TAMV.py -h```
 
+if you have an error such as "Permission denied"
+from the TAMV directory run 
+
+`chmod 744 TAMV.py`
