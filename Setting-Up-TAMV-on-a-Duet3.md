@@ -186,9 +186,6 @@ Then re-downloaded the updates
 
 ```wget https://github.com/DanalEstes/TAMV/raw/master/TAMV.py```
 
-En
-chmod 744 TAMV.py
-
 
 For features rundown
 
