@@ -175,6 +175,7 @@ Future runs of TAMV: Supply that X Y you noted above ```./TAMV.py xxx yyy``` and
 
 ## _Updating To Latest_
 First Remove old files
+`cd TAMV/`
 
 `rm TAMV*`
 
@@ -186,14 +187,14 @@ Then re-downloaded the updates
 
 ```wget -N https://github.com/DanalEstes/TAMV/raw/master/TAMV.py```
 
+Build the exe
+
+`chmod 744 TAMV.py`
 
 For features rundown
 
-`cd TAMV/`
-
 ``` ./TAMV.py -h```
 
-if you have an error such as "Permission denied"
-from the TAMV directory run 
 
-`chmod 744 TAMV.py`
+
+
