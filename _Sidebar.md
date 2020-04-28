@@ -32,6 +32,7 @@
 * [Setting Tool Offsets](https://github.com/machineagency/jubilee/wiki/Setting-Tool-Offsets)
 
 ### Using Jubilee
+* [Operating Conventions](https://github.com/machineagency/jubilee/wiki/Operating-Conventions)
 * [Using Jubilee for 3D Printing](https://github.com/machineagency/jubilee/wiki/Using-Jubilee-for-3D-Printing)
 
 ### Maintenance
