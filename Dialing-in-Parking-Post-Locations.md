@@ -17,7 +17,7 @@ This is a basic procedure to manually dial in parking post locations for tool on
 6. Line up the parking post on the rail to the tool in X.
 7. Slowly jog the carriage forward in Y until the tool starts engaging the parking dowel pins.
 8. Take a look to make sure everything is lined up: dowel pins, parking wings, etc.
-9. Jog the carriage further in Y until you've achieved a full lock. Depending on your tool mount, you may or may not have the tool actually touching the front of the extrusion that holds the parking posts.
+9. Jog the carriage further in Y until you've achieved a **full dock**. Depending on your tool mount, you may or may not have the tool actually touching the front of the extrusion that holds the parking posts.
 10. Adjust the position in X to your liking using the steppers (not by hand, we don't want to lose position).
 11. Once your tool and parking post are fully engaged and in the final position you want them to be, take a note of the X and Y values reported for the printer's current position in the web interface. This will be needed for the tpost and tfree macros for this specific tool and parking position.
 12. Tighten down the tee-nuts to lock in your X position for this tool.
