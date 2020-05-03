@@ -1,3 +1,7 @@
+## Assembly Tools
+* [T-Bar Tool](https://github.com/edskull/Jubilee-Mods) by edskull
+   * "to aid in setting offset between Carriage Faceplate and Twist Lock."
+
 ## Tools
 
 ### Hemera Extruder Mounts
