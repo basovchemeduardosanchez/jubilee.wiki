@@ -3,7 +3,7 @@
 This is a basic procedure to manually dial in parking post locations for tool on Jubilee. Please note that tool pickup and drop-off moves should be "Manhattan" style (a big move in Y until you're completely clear of any tools and parking posts, then a move in X) to avoid collisions with other tools or parking posts.
 
 ## What You'll Need
-1. A fully functional printer **tool lock and motion system** (ie it homes and moves properly in X, Y, Z, and tool lock axes, and all lock/unlock/tpost/tfree macros and files have been prepared and tested successfully)
+1. A fully functional printer **tool lock and motion system** (ie it homes and moves properly in X, Y, Z, and tool lock axes, and all lock/unlock/tpost/tfree macros and files have been updated to work for your machine)
 2. A **fully assembled tool post**, with the required fasteners/tee-nuts to attach it to the X frame member
 
 ## What To Do
