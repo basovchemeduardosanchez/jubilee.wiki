@@ -21,7 +21,7 @@ This is a basic procedure to manually dial in parking post locations for tool on
 10. Adjust the position in X to your liking using the steppers (not by hand, we don't want to lose position).
 11. Once your tool and parking post are fully engaged and in the final position you want them to be, take a note of the X and Y values reported for the printer's current position in the web interface. This will be needed for the tpost and tfree macros for this specific tool and parking position.
 12. Tighten down the tee-nuts to lock in your X position for this tool.
-13. Adjust your parking post Y wing/screws until you're satisfied that the tool is properly supported and parallel to the Y rails of your printer.
+13. Adjust your parking post height adjustment until you're satisfied that the tool is properly supported and parallel to the Y rails of your printer. Tighten down the screws for the height adjustment to lock it in.
 14. Unlock the tool from the carriage using the *tool unlock* macro (and not using a T-1 or Tx command).
 15. Jog the now decoupled carriage back in Y until it fully clears your tool(s) and parking post(s). Take a note of this value of Y position from the web interface, as this will be close to your final choice of "Tool Clearance Limit" for all of your _tfree_ files.
 16. Update the relevant tpost and tfree files for the tool you have just set up. Make sure you're always clearing tools in Y in tfree (the max value of Y from step 15 above) before the carriage performs any X movements. Also make sure you're fully clearing tools in Y with a tool actually locked on to the carriage (this value will change per tool, and also depends on the other tools mounted to your printer's parking posts - you have to tailor this to your build).
