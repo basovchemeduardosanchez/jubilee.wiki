@@ -9,7 +9,7 @@ This is a basic procedure to manually dial in parking post locations for tool on
 ## What To Do
 1. Power up your printer, and **home all axes**.
 2. Take your parking post assembly and loosely fasten it to the rail approximately where you want it; you should still be able to move the parking post around to adjust it in X and Y.
-2. Move your bed in Z such that any tools you're about to mount will fully clear the bed.
+2. Move your bed in Z such that any tools you're about to mount will fully clear the bed. Usually a value of Z50 or more is enough for this.
 3. Jog the carriage to somewhere close to the center of the printer bed.
 3. With tool T-1 selected (no tool), manually place your tool against the lock carriage, and lock the tool onto the carriage using the *tool lock* macro **(DO NOT SELECT A TOOL USING THE Tx COMMANDS - this is critical)**
 4. Jog the carriage to roughly where you want to end up across the X axis. Eyeball it, or use a measuring tape/ruler if you want to.
