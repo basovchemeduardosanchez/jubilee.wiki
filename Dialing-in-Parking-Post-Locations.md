@@ -1,6 +1,6 @@
 # Overview
 ## This is a WORK IN PROGRESS and the instructions will be updated soon. Use this procedure at your own risk.
-This is a basic procedure to manually dial in parking post locations for tool on Jubilee. Please note that tool pickup and drop-off moves should be "Manhattan" style (a big move in Y until you're completely clear of any tools and parking posts, then a move in X) to avoid collisions with other tools or parking posts.
+This is a basic procedure to manually dial in parking post locations for tool on Jubilee. Please note that tool pickup and drop-off moves should be "Manhattan" style (a big _negative_ move in the Y-axis until you're completely clear of any tools and parking posts, then a move in the X-axis) to avoid collisions with other tools or parking posts.
 
 ## What You'll Need
 1. A fully functional printer **tool lock and motion system** (ie it homes and moves properly in X, Y, Z, and tool lock axes, and all lock/unlock/tpost/tfree macros and files have been updated to work for your machine)
@@ -9,7 +9,7 @@ This is a basic procedure to manually dial in parking post locations for tool on
 ## What To Do
 1. Power up your printer, and **home all axes**.
 2. Take your parking post assembly and loosely fasten it to the rail approximately where you want it; you should still be able to move the parking post around to adjust it for X-axis position and parking post height.
-2. Move your bed in Z such that any tools you're about to mount will **fully clear the bed**. Usually a value of Z50 or more is enough for this.
+2. Move your build plate down in the Z-axis (positive _Z_ values) such that any tools you're about to mount will **fully clear the bed**. Usually a value of _Z50_ or more is enough for this.
 3. Jog the carriage to somewhere close to the center of the printer bed.
 3. With tool ***T-1*** selected (no active tool), manually place your tool against the lock carriage, and lock the tool onto the carriage using the ***tool lock*** macro **(Do not select a tool using the _Tx_ commands - this is critical)**
 4. Jog the carriage to roughly where you want to end up across the X-axis. Eyeball it, or use a measuring tape/ruler if you want to.
