@@ -45,8 +45,10 @@ Other materials, such as PETG, may also work. We welcome feedback on various mat
 * 1x [back_bed_coupling_lift.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/back_bed_coupling_lift.STL)
 * 1x [left_motor_plate.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/left_motor_plate.STL)
     * print from PETG
+    * an [aluminum version](https://www.mandalaroseworks.com/jubilee/stepperMounts) of this part is now available.
 * 1x [right_motor_plate.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/right_motor_plate.STL)
     * print from PETG
+    * an [aluminum version](https://www.mandalaroseworks.com/jubilee/stepperMounts) of this part is now available.
 * 1x [left_motor_corner_plate_spacer.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/left_motor_corner_bracket_spacer.STL)
 * 1x [right_motor_corner_plate_spacer.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/right_motor_corner_bracket_spacer.STL)
 * 1x [left_double_pulley_corner_bracket.STL](https://github.com/machineagency/jubilee/blob/master/frame/fabrication_exports/3d_printed_parts/frame/left_double_pulley_corner_bracket.STL)
