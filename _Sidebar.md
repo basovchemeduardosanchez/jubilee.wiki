@@ -20,6 +20,7 @@
 * [Assembly Tools](https://github.com/machineagency/jubilee/wiki/Assembly-Tools)
 * [Assembly Instructions](https://github.com/machineagency/jubilee/wiki/Assembly-Instructions)
 * [Wiring](https://github.com/machineagency/jubilee/wiki/Wiring)
+    * [Crimping](https://github.com/machineagency/jubilee/wiki/Crimping)
 * [Configuring the Duet Controller](https://github.com/machineagency/jubilee/wiki/Configuring-the-Duet-Controller)
 
 ### Tuning Jubilee
