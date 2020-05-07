@@ -12,6 +12,8 @@ All wires needed for the frame are called out in the diagram below. This wiring 
 ### Tools
 Stay tuned for tool harness wiring and suggestions.
 
+Check out the [Crimping page](https://github.com/machineagency/jubilee/wiki/Crimping) for photos of some of the connectors used when wiring Jubilee. 
+
 For starters, check out the [Duet2's Dozuki documentation](https://duet3d.dozuki.com/Guide/2.\)+Wiring+your+Duet/9) for wiring a generic machine.
 
 
