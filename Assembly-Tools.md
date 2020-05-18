@@ -1,3 +1,6 @@
+**This is the OLD OUT-OF-DATE WIKI!**
+Please see the [new wiki](https://jubilee3d.com/) from now on.
+
 ## Safety Equipment
 Wear protective eyewear while working with hand tools, especially while soldering, cutting springs, and using the arbor press
 
