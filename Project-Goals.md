@@ -1,3 +1,6 @@
+**This is the OLD OUT-OF-DATE WIKI!**
+Please see the [new wiki](https://jubilee3d.com/) from now on.
+
 The Jubilee project is intended to provide an open-source, extensible motion platform to anyone who puts the time into building one. It does so in two ways: (1) through a highly reliable toolchanging system and (2) through a hot-swappable bed platform. In this sense, Jubilee isn't just a multimaterial 3D printer, but more so *an API for motion*, a platform extensible enough to solve a range of non-loadbearing automation applications.
 
 <p align="center">
