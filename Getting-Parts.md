@@ -1,3 +1,6 @@
+**This is the OLD OUT-OF-DATE WIKI!**
+Please see the [new wiki](https://jubilee3d.com/) from now on.
+
 Jubilee consists of a collection of stock parts, 3D printed parts, laser-cut parts, and three machined parts. (Note: all machined parts can also be purchased by vendors specified in the shopping list.)
 
 ## Buying parts
