@@ -1,3 +1,6 @@
+**This is the OLD OUT-OF-DATE WIKI!**
+Please see the [new wiki](https://jubilee3d.com/) from now on.
+
 ![](https://media.discordapp.net/attachments/627991213726892033/629913026690285578/IMG_20190816_230747.jpg?width=893&height=670)
 
 ## Duet 2 + Duex5 Wiring
