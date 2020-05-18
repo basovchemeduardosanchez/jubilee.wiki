@@ -1,3 +1,6 @@
+**This is the OLD OUT-OF-DATE WIKI!**
+Please see the [new wiki](https://jubilee3d.com/) from now on.
+
 All of Jubilee's "custom" parts are set to have part numbers. These are embedded in a shortened form in a discrete location on the part that is still visible when the part is installed in the machine.
 
 <p align="center">
