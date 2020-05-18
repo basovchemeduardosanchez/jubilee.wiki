@@ -1,3 +1,7 @@
+**This is the OLD OUT-OF-DATE WIKI!**
+Please see the [new wiki](https://jubilee3d.com/) from now on.
+
+
 The [V2 Shopping List](https://docs.google.com/spreadsheets/d/1pRzBQxVzL9c4T9b1RrKvSjlSwJJhJ7NcbSV6iJUv0X0/edit#gid=0) assumes configuring Jubilee for 3D printing with two tool heads, but some alternate parts might be better for different use cases. All options are listed below, and options labeled as __default__ are present in this shopping list.
 
 ## Frame Configuration
