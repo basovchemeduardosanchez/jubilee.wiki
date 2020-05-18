@@ -1,3 +1,6 @@
+**This is the OLD OUT-OF-DATE WIKI!**
+Please see the [new wiki](https://jubilee3d.com/) from now on.
+
 ## Hardware
 For the mechanical assembly, all subassemblies are detailed with step-by-step visual instructions.
 
