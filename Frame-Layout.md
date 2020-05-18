@@ -1,3 +1,6 @@
+**This is the OLD OUT-OF-DATE WIKI!**
+Please see the [new wiki](https://jubilee3d.com/) from now on.
+
 Just a run-down of the main frame characteristics.
 
 
