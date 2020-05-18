@@ -1,3 +1,6 @@
+**This is the OLD OUT-OF-DATE WIKI!**
+Please see the [new wiki](https://jubilee3d.com/) from now on.
+
 ### This is a draft!
 
 The Jubilee project evolves over time to collect community feedback and improvements. For the most part, that's a good thing!
