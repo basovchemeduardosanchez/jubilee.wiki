@@ -1,3 +1,6 @@
+**This is the OLD OUT-OF-DATE WIKI!**
+Please see the [new wiki](https://jubilee3d.com/) from now on.
+
 These instructions assume you have a way to connect a MicroSD card to your computer, such as with an [adapter](https://www.amazon.com/s?k=micro+sd+card+adapter&ref=nb_sb_noss_2). If you do not have such a connection, you will need to establish an ethernet connection by applying the settings over the USB connection first and then uploading the config files over ethernet. Those instructions are [in Duet3d's documentation](https://duet3d.dozuki.com/Guide/1.\)+Getting+Connected+to+your+Duet/7). (Note that this second option is substantially more difficult.)
 
 ## Connecting and Uploading Files with a Duet2
