@@ -58,28 +58,28 @@ Please read [this section](https://github.com/machineagency/jubilee/wiki/Avoidin
 ## Enable boot to desktop and VNC for your Raspberry Pi
 1. Login via _SSH_ to your Raspberry Pi and and run the Raspberry Pi config tool using the command:
 ```sudo raspi-config```
-![Running raspi-config](https://github.com/HaythamB/TAMV/blob/master/installation-guide/00-pi-setup/01.PNG)
+![Running raspi-config](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/00-pi-setup/01.PNG)
 
 2. Select "3 Boot Options"
-![Boot Options](https://github.com/HaythamB/TAMV/blob/master/installation-guide/00-pi-setup/02.PNG)
+![Boot Options](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/00-pi-setup/02.PNG)
 
 3. Select "Desktop / CLI"
-![Desktop/CLI](https://github.com/HaythamB/TAMV/blob/master/installation-guide/00-pi-setup/03.PNG)
+![Desktop/CLI](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/00-pi-setup/03.PNG)
 
 4. Select "Desktop"
-![Selecting desktop mode](https://github.com/HaythamB/TAMV/blob/master/installation-guide/00-pi-setup/04.PNG)
+![Selecting desktop mode](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/00-pi-setup/04.PNG)
 
 5. Now from the main menu, select "5 Interfacing Options"
-![Interfacing options](https://github.com/HaythamB/TAMV/blob/master/installation-guide/00-pi-setup/05.PNG)
+![Interfacing options](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/00-pi-setup/05.PNG)
 
 6. Select "VNC"
-![VNC](https://github.com/HaythamB/TAMV/blob/master/installation-guide/00-pi-setup/06.PNG)
+![VNC](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/00-pi-setup/06.PNG)
 
 7. Confirm that you would like to _enable_ VNC server by selecting "Yes"
-![Confirm VNC](https://github.com/HaythamB/TAMV/blob/master/installation-guide/00-pi-setup/07.PNG)
+![Confirm VNC](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/00-pi-setup/07.PNG)
 
 8. You'll get a confirmation that the VNC server has been enabled
-![VNC enabled confirmation](https://github.com/HaythamB/TAMV/blob/master/installation-guide/00-pi-setup/08.PNG)
+![VNC enabled confirmation](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/00-pi-setup/08.PNG)
 
 9. Select the "7 Advanced Options" from the main menu
 
@@ -91,34 +91,34 @@ Please read [this section](https://github.com/machineagency/jubilee/wiki/Avoidin
 
 ## Connect to the Raspberry Pi using VNC Viewer on Windows
 1. Launch VNC Viewer on your computer, and select "File" -> "New connection..."
-![New connection](https://github.com/HaythamB/TAMV/blob/master/installation-guide/01-VNC-setup/01.PNG)
+![New connection](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/01-VNC-setup/01.PNG)
 
 2. Enter the IP address or network name of your Raspberry Pi in the "VNC Server" field, and give this connection a name to identify it in the VNC viewer connection list
-![Server details](https://github.com/HaythamB/TAMV/blob/master/installation-guide/01-VNC-setup/02.PNG)
+![Server details](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/01-VNC-setup/02.PNG)
 
 3. Right-click on the new connection you've just created and select "Connect"
-![Connect](https://github.com/HaythamB/TAMV/blob/master/installation-guide/01-VNC-setup/03.PNG)
+![Connect](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/01-VNC-setup/03.PNG)
 
 4. You'll be connected to your Raspberry Pi and prompted for a username and password. Use your SUDO login credentials (most commonly the Pi user) and click "Log In"
-![Login to Pi](https://github.com/HaythamB/TAMV/blob/master/installation-guide/01-VNC-setup/04.PNG)
+![Login to Pi](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/01-VNC-setup/04.PNG)
 
 5. Welcome to the Raspbian desktop! Your background and interface may vary depending on the version of Raspbian you have running on the Pi
-![Raspbian desktop](https://github.com/HaythamB/TAMV/blob/master/installation-guide/01-VNC-setup/05.PNG)
+![Raspbian desktop](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/01-VNC-setup/05.PNG)
 
 ## Install the OpenCV libraries and dependencies
 1. Launch a new "Terminal" process to access the CLI (Command Line Interface) of your Pi
-![Terminal window](https://github.com/HaythamB/TAMV/blob/master/installation-guide/02-opencv-install/01.PNG)
+![Terminal window](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/02-opencv-install/01.PNG)
 _*****NOTE: The terminal will launch into your "home" directory, which is "/home/_username_" under Linux. The following screenshots were for a user called "tamv", but generally you'll be seeing the "pi" user_
 
 2. Run the following command from the prompt, which will clone the GitHub repo from Danal to the current folder you're in:
 ```git clone https://github.com/DanalEstes/installOpenCV.git```
-![git clone scripts](https://github.com/HaythamB/TAMV/blob/master/installation-guide/02-opencv-install/02.PNG)
+![git clone scripts](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/02-opencv-install/02.PNG)
 
 3. Once the clone is done, you'll need to switch to the new folder using: ```cd installOpenCV``` and then run the installation script using: 
 ```./installOpenCV.sh```
 
 You'll get a welcoming message from Danal, and the script will prompt you for a sudo password to start installing any updates, dependencies, and upgrades needed to get OpenCV on your machine. Be warned that this process should take anywhere from 45 minutes to three hours to complete, and make sure your Pi doesn't run out of power during this period, especially if you're running it off a battery source.
-![Run installation script](https://github.com/HaythamB/TAMV/blob/master/installation-guide/02-opencv-install/04.PNG)
+![Run installation script](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/02-opencv-install/04.PNG)
 
 4. Go grab a coffee/tea/beer/nap until the process is done. It should complete without any RED errors (there will be YELLOW warnings, these are OK) since Danal did a great job of setting this up for everyone!
 
@@ -130,7 +130,7 @@ You'll get a welcoming message from Danal, and the script will prompt you for a 
 2. Run the following command to clone the repo to a local folder:
 
 ```git clone https://github.com/DanalEstes/TAMV.git```
-![Cloning repo](https://github.com/HaythamB/TAMV/blob/master/installation-guide/04-TAMV/01.PNG)
+![Cloning repo](https://raw.githubusercontent.com/HaythamB/TAMV-installation-guide/master/04-TAMV/01.PNG)
 
 
 ## Install the DuetWebAPI library
@@ -195,7 +195,3 @@ Build the exe
 For features rundown
 
 ``` ./TAMV.py -h```
-
-
-
-
